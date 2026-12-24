@@ -1,0 +1,49 @@
+# Known issues
+
+TantaSuite 0.1.7 is an **alpha**. Please read this before you install. The steps I take before a release are on the page [Verification](Verification).
+
+## What has been tried, and what has not
+
+| Part | In the game | On a test server, no game window | Outside the game, offline |
+|---|---|---|---|
+| The box and the setup | An earlier version, 0.1.7-alpha1 | TO CONFIRM | Yes |
+| Gambits 0.2.11 | Not this version | Ready-made lists of 0.2.0 only | Yes |
+| Squads 0.1.4 | No | Parts of earlier versions | Yes |
+| Camp 0.1.3 | An earlier version, 0.1.0 | Parts of earlier versions | Yes |
+| Wayfarers 0.1.5 | No | A few parts of an earlier version | Yes |
+| AP XI Radar 0.1.5 | An earlier version, 0.1.2 | It has no server part | Yes |
+| Tactician 0.2.4 | An earlier version: a call-out and mates who speak up | Version 0.2.1, in part | Yes |
+
+The versions in this release were tested outside the game only. "Offline" means with a stand-in for the game. It does not show how things look, feel or perform when you play. **TO CONFIRM:** update this table after the last test runs.
+
+In the build before this one, only Gambits with one healer was cleared for play. Everything newer needs testing.
+
+The setup was tried on made-up game folders. Not every job has been played.
+
+## All add-ons
+
+- Only for XI Forever Offline **v0.5.0**.
+- Only **New** mates can be taken. Classic mates and Trusts are left alone.
+- If two sessions in a row end within ten minutes of an add-on starting, TantaSuite does not start that add-on by itself the next time. Load it in the window to try again.
+
+## Known limits by add-on
+
+- **Gambits:** pull lines have not been tested. Nothing in the Gear tab was checked in the game.
+- **Squads:** changing all five mates with a preset takes five clicks. On a test server a mate sometimes stopped on the way while following after a recall. The cause is not known. If a mate walks oddly, switch **Move** off.
+- **Camp:** with Camp alone, healers cure in a fight only.
+- **Wayfarers:** a part of it can keep running for about two minutes after you unload it. Beyond 12 PNPCs some may stand still. World marks may stand in the wrong place.
+- **AP XI Radar:** no map pictures are included.
+- **Tactician:** your mates answer with written lines only. No online service can be connected. Ollama on your own PC was tried against a pretend one only.
+- **After you unload an add-on:** the add-on it replaced should come back by itself. TO CONFIRM, see [The window](The-window).
+
+## If something goes wrong
+
+1. Type `/suite safe`. Your mates go back to XI Forever.
+2. Look in `Ashita\config\addons\TantaSuite\errors.log`.
+3. If that is not enough, use [Rollback and remove](Rollback-and-remove).
+
+## Report a problem
+
+**TO CONFIRM:** where to report problems is not decided yet.
+
+Please say which version of TantaSuite and XI Forever you have, which add-ons were loaded, what you pressed and what you saw. Look through a log before you share it, and take out anything private. Do not send TantaSuite problems to the XI Forever team.

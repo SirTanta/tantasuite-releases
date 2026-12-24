@@ -1,0 +1,43 @@
+# Wayfarers (preview)
+
+**Meet the other adventurers of your world, and ask them along.** Version 0.1.5 in TantaSuite 0.1.7.
+
+Your world has PNPCs: player-like characters with white names and lives of their own. Wayfarers helps you find them and ask them to join you. They can say no, and they tell you why. When you part, they go back to what they were doing.
+
+> **This is a preview.** This version was tested outside the game only. It was tested with automatic tests on a PC, and a few parts on a test server. Alliances with PNPCs have never been tried in the game.
+
+GIF: wayfarers-finder.gif, finding a White Mage near your level and inviting
+
+## First steps
+
+1. Load **Wayfarers** in the TantaSuite window, or type `/wayfarers` once it is loaded.
+2. Open **Party Finder**. Look for a job, a level or a name.
+3. Press a PNPC and then **Invite**.
+4. On the page **Party**, press a name for the orders: **Follow**, **Stay**, **Attack**, **Stop attack**.
+
+## What it does
+
+- **Party Finder** and **Everywhere:** see who is near you, or who is online in every area. The Party Finder puts the PNPCs nearest to your level first. The role of a PNPC is that of its main job.
+- **Orders** and **waymarks** for the PNPCs with you. Up to 30 saved sets of marks.
+- **How a PNPC fights:** role, healing, buffs, weapon skills and where to stand, on the page of that PNPC.
+- **Alliance:** ask a whole PNPC party into your alliance, and let them go again. **Fill my alliance** asks PNPCs one by one, up to 18 with you.
+- **Join a Party:** ask to join a PNPC party at its camp. This means leaving your own party first.
+- **Full party in small fights:** takes six into a battlefield made for fewer. Off until you press it. It makes these fights much easier.
+
+## Good to know
+
+- Your own squad mates are not PNPCs. Wayfarers leaves them alone.
+- After you unload Wayfarers, a part of it can keep running for about **two minutes**.
+- Unloading takes back your orders and waymarks and lets the PNPC parties in your alliance go. PNPCs in your own party stay in it.
+- PNPC parties wait until the treasure pool is empty before they leave.
+- With more than 12 PNPCs some may stand still.
+- PNPCs cannot stay with you in Dynamis.
+- Marks shown in the game world may stand in the wrong place. This was never checked in the game.
+- If the tab says **Wayfarers is installed twice**, run the Uninstall of the separate Wayfarers and restart the game server.
+
+## More
+
+This page is a summary. Every button and setting is explained on the pages of the add-on itself:
+
+- [The Wayfarers wiki](https://github.com/SirTanta/wayfarers-releases/wiki) (not public yet)
+- [Wayfarers, releases](https://github.com/SirTanta/wayfarers-releases) (not public yet)

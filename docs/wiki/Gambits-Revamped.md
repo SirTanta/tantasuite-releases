@@ -1,0 +1,62 @@
+# Gambits Revamped
+
+**Tell each mate what to do and when, one line at a time.** Version 0.2.11 in TantaSuite 0.1.7.
+
+A gambit is one line: a target, a condition and an action, such as "Ally under 50% HP: Cure". Your mate goes down the list and does the first line that fits.
+
+> This version was tested outside the game only, on a stand-in for the game.
+
+GIF: gambits-activate.gif, activating the squad and stopping again
+
+## First steps
+
+1. Load **Gambits** in the TantaSuite window.
+2. Pick a mate in the bar at the top.
+3. Look at the list. Ready-made lists come with every job.
+4. Press **Activate**. From then on the lines decide what that mate casts and uses, and when.
+5. Press **Stop** or **Deactivate Gambits Revamped**, or unload Gambits, and XI Forever plays the mate again. This also works in a fight.
+
+## What it does
+
+- Every gambit has its own switch. **OFF means never.**
+- Lines for spells, songs, abilities, weapon skills and medicine.
+- Lines that place a mate, for example behind the foe or in the caster line. Pull lines are there but have not been tested.
+- A Thief and a Samurai stand side by side behind the monster, close enough to hit it.
+- When another add-on, such as Camp, has the walking of a mate, Gambits says so.
+- A New mate with no line about where to stand keeps the distance of the job in a fight.
+- **Import from XI Forever** brings one of your own Rule Sets, or a share code, in as a new list with every gambit OFF.
+- The mates you picked are picked again after a login.
+- With [Tactician](Tactician) loaded, it can offer lines for the monster you fight. They are not saved in your list.
+
+You can also ask in party chat, for example "can i get a regen?". The mate who can cast it does so, or says why not. TO CONFIRM after the server test.
+
+XI Forever goes on doing the rest for a mate: joining the fight, resting and food, unless a line of yours says otherwise.
+
+## Gear
+
+The **Gear** tab is part of Gambits. There is no separate Gear add-on to install.
+
+- Sets for the right moment, with a piece picker, search and details.
+- Gear of your **mates** changes stats only, never how they look. Weapons, set bonuses, augments and max HP and MP do not change.
+- Your **own** gear can swap too, from your sets or your own GearSwap file. A switch says which one dresses you.
+
+None of the Gear tab has been checked in the game.
+
+## Good to know
+
+- It runs **New** mates only. Classic mates stay with XI Forever.
+- If the older, separate Gambits Revamped is still switched on, this one does nothing until it is off. See [Install](Install).
+- If nobody acts and the tab shows **Let them act**, your squad was told to stand still. Press it once.
+- Turning a mate to face something is not offered for New mates.
+- **Report a problem** in Options opens a page of the separate Gambits Revamped, not one for TantaSuite.
+
+## The separate Gambits Revamped
+
+The older, separate edition has its own window and its own installer: [gambits-revamped-releases](https://github.com/SirTanta/gambits-revamped-releases). Use one of the two, not both.
+
+## More
+
+This page is a summary. Every button and setting is explained on the pages of the add-on itself:
+
+- [The Gambits Revamped wiki](https://github.com/SirTanta/gambits-revamped-releases/wiki) (not public yet)
+- [Gambits Revamped, releases](https://github.com/SirTanta/gambits-revamped-releases)
