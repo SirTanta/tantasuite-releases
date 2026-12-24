@@ -7,12 +7,12 @@ TantaSuite 0.1.7 is an **alpha**. Please read this before you install. The steps
 | Part | In the game | On a test server, no game window | Outside the game, offline |
 |---|---|---|---|
 | The box and the setup | An earlier version, 0.1.7-alpha1 | TO CONFIRM | Yes |
-| Gambits 0.2.11 | Not this version | Ready-made lists of 0.2.0 only | Yes |
+| Gambits 0.2.12 | Not this version | Ready-made lists of 0.2.0 only | Yes |
 | Squads 0.1.4 | No | Parts of earlier versions | Yes |
 | Camp 0.1.3 | An earlier version, 0.1.0 | Parts of earlier versions | Yes |
 | Wayfarers 0.1.5 | No | A few parts of an earlier version | Yes |
 | AP XI Radar 0.1.5 | An earlier version, 0.1.2 | It has no server part | Yes |
-| Tactician 0.2.4 | An earlier version: a call-out and mates who speak up | Version 0.2.1, in part | Yes |
+| Tactician 0.2.6 | An earlier version: a call-out and mates who speak up | Version 0.2.1, in part | Yes |
 
 The versions in this release were tested outside the game only. "Offline" means with a stand-in for the game. It does not show how things look, feel or perform when you play. **TO CONFIRM:** update this table after the last test runs.
 

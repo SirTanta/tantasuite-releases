@@ -1,6 +1,6 @@
 # Chat services and your key
 
-**TO CONFIRM before publishing: this page describes Tactician 0.2.4. Check it against the final build.**
+**TO CONFIRM before publishing: this page describes Tactician 0.2.6. Check it against the final build.**
 
 ## The short answer
 
@@ -50,12 +50,11 @@ GIF: tactician-people.gif, saying hi to a townsperson
 
 ## Get XI Forever's squad chat back
 
-Switching Talk off does not switch squad chat on again. Do one of these:
+Talk gives it back by itself: when you switch Talk off, when you unload Tactician, in safe mode and when TantaSuite ends. After a crash or a logout with Talk on, it comes back at your next login with Tactician loaded. If you had squad chat off yourself, it stays off.
 
-- Press **Turn squad chat on** on the Talk page.
-- Type `!squad chat on`.
+If it is still off, press **Turn squad chat on** on the Talk page, or type `!squad chat on`.
 
-After a crash or a logout with Talk on, squad chat can still be off. The same two ways bring it back.
+This is tested outside the game only.
 
 ## XI Forever's own chat helpers
 
