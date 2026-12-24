@@ -72,7 +72,7 @@ Keep the unpacked folder. To go back, type `/suite safe` in the game, or use **R
 | Camp Revamped | [camp-revamped-releases](https://github.com/SirTanta/camp-revamped-releases) (not public yet) | [wiki](https://github.com/SirTanta/camp-revamped-releases/wiki) (not public yet) |
 | Wayfarers | [wayfarers-releases](https://github.com/SirTanta/wayfarers-releases) (not public yet) | [wiki](https://github.com/SirTanta/wayfarers-releases/wiki) (not public yet) |
 | Tactician (TantaTac) | [tantatac-releases](https://github.com/SirTanta/tantatac-releases) (not public yet) | [wiki](https://github.com/SirTanta/tantatac-releases/wiki) (not public yet) |
-| XI Radar, the separate program | [xi-radar](https://github.com/SirTanta/xi-radar) | |
+| XI AP Radar, the separate program | [xi-radar](https://github.com/SirTanta/xi-radar) | |
 | AP XI Radar, the add-on | TO CONFIRM (not public yet) | TO CONFIRM (not public yet) |
 
 ## Credit and licence
