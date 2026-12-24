@@ -21,7 +21,6 @@ GIF: gambits-activate.gif, activating the squad and stopping again
 - Every gambit has its own switch. **OFF means never.**
 - Lines for spells, songs, abilities, weapon skills and medicine.
 - Lines that place a mate, for example behind the foe or in the caster line. Pull lines are there but have not been tested.
-- A Thief and a Samurai stand side by side behind the monster, close enough to hit it.
 - When another add-on, such as Camp, has the walking of a mate, Gambits says so.
 - A New mate with no line about where to stand keeps the distance of the job in a fight.
 - **Import from XI Forever** brings one of your own Rule Sets, or a share code, in as a new list with every gambit OFF.
