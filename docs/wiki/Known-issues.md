@@ -14,29 +14,7 @@ TantaSuite 0.1.8 is an **alpha**. Please read this before you install. The steps
 | AP XI Radar 0.1.10 | An earlier version, 0.1.2 | It has no server part | Yes |
 | Tactician 0.2.15 | An earlier version: a call-out and mates who speak up | Yes | Yes |
 
-On a test server means the real server of XI Forever v0.5.0 with mates and monsters. On v0.5.7 the server starts with TantaSuite in it, and that is all that has run there: no mate, no fight.
-
-On a test server means the real server of XI Forever v0.5.0 with mates and monsters. On v0.5.7 the server starts with TantaSuite in it, and that is all that has run there: no mate, no fight.
-
-On a test server means the real server of XI Forever v0.5.0 with mates and monsters. On v0.5.7 the server starts with TantaSuite in it, and that is all that has run there: no mate, no fight.
-
-On a test server means the real server of XI Forever v0.5.0 with mates and monsters. On v0.5.7 the server starts with TantaSuite in it, and that is all that has run there: no mate, no fight.
-
-On a test server means the real server of XI Forever v0.5.0 with mates and monsters. On v0.5.7 the server starts with TantaSuite in it, and that is all that has run there: no mate, no fight.
-
-On a test server means the real server of XI Forever v0.5.0 with mates and monsters. On v0.5.7 the server starts with TantaSuite in it, and that is all that has run there: no mate, no fight.
-
-On a test server means the real server of XI Forever v0.5.0 with mates and monsters. On v0.5.7 the server starts with TantaSuite in it, and that is all that has run there: no mate, no fight.
-
-On a test server means the real server of XI Forever v0.5.0 with mates and monsters. On v0.5.7 nothing has run yet: I compared its files and ran the offline tests with them.
-
-On a test server means the real server of XI Forever v0.5.0 with mates and monsters. On v0.5.7 nothing has run yet: I compared its files and ran the offline tests with them.
-
-On a test server means the real server of XI Forever v0.5.0 with mates and monsters. On v0.5.7 nothing has run yet: I compared its files and ran the offline tests with them.
-
-On a test server means the real server of XI Forever v0.5.0 with mates and monsters. On v0.5.7 nothing has run yet: I compared its files and ran the offline tests with them.
-
-On a test server means the real server of XI Forever v0.5.0 with mates and monsters. On v0.5.7 nothing has run yet: I compared its files and ran the offline tests with them.
+**What was tried on which version.** XI Forever v0.5.0: on a test server, the real server with mates, PNPCs and fights, without the game's window. XI Forever v0.5.7: I compared the files, ran the offline tests with them, and started its server with TantaSuite in it. No mate and no fight ran there. The table is about v0.5.0.
 
 The versions in this release were tested outside the game only. "Offline" means with a stand-in for the game. It does not show how things look, feel or perform when you play.
 

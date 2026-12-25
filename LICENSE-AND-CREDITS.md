@@ -34,9 +34,10 @@ Each add-on brings its own NOTICE. In short:
 ## AP XI Radar
 
 - A fan project built on the ideas of **AP Radar** by **Apnea**. It is not made by or affiliated with Apnea or Square Enix.
-- The map calibration comes from AP Radar's `map.ini`. The numbers are the work of Apnea and of the players who measured the maps. AP Radar says about itself: "ApRadar 3 (c)2006-2010 ApneaSoft All rights reserved." No other licence was found for it, and none is claimed. The GPL-3.0 is the licence of my own work.
-- The NM list comes in part from AP Radar 3. Monster, placeholder and object tables were made from the data of the XI Forever Offline server v0.5.0.
-- No map pictures are included. The optional Remapster maps are by the [Remapster project](https://github.com/AkadenTK/remapster_maps), CC BY-SA 4.0.
+- AP XI Radar began as a replacement for AP Radar 3 and keeps its spirit and many of its features. Thank you, Apnea.
+- **No numbers or names of AP Radar are in this release.** Earlier test versions held map numbers and names of notorious monsters that came with AP Radar 3. They were taken out in 0.1.10, because no licence for them was found. Without them it has no zone maps.
+- The names of the areas and the tables of monsters, notorious monsters, placeholders and objects were made by my own tools from the data of the XI Forever Offline server v0.5.0 (GPL-3.0) alone.
+- No map pictures are included, and this version cannot show any.
 
 ## Not included
 

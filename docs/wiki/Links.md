@@ -18,7 +18,6 @@
 - [LandSandBoat](https://github.com/LandSandBoat/server), GPL-3.0
 - [Phoenix](https://github.com/phoenixffxi/Phoenix), GPL-3.0, built on LandSandBoat
 - XI Forever Offline, GPL-3.0, built on Phoenix.
-- [Remapster maps](https://github.com/AkadenTK/remapster_maps), CC BY-SA 4.0, optional maps for the radar
 
 ## Licence
 

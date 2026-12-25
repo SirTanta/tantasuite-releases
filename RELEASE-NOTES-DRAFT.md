@@ -4,7 +4,7 @@ For XI Forever Offline **v0.5.0** and **v0.5.7** (starts on a v0.5.7 server, not
 
 **v0.5.7: do not update past it yet. v0.5.8 is not supported.**
 
-> **This is an alpha.** It is for people who like to try things early and know that some of it is unfinished. The setup keeps a copy of every file it changes, and one button takes everything back.
+> **This is an alpha.** It is for people who like to try things early and know that some of it is unfinished. The setup keeps a copy of every file it changes, so there is a way back. It can refuse that way after an update of XI Forever or when a copy is damaged; **Remove everything** takes TantaSuite out then.
 
 ## Where it comes from
 
@@ -27,7 +27,7 @@ Every add-on has its own story and its own thanks, on its page: [GambitsRevamped
 | Wayfarers: filling an alliance, also from other areas | On a test server |
 | All add-ons loaded together | On a test server in parts, and offline side by side |
 
-A test server here means the real game server of XI Forever with mates and monsters, but without the game's window.
+**What ran where.** XI Forever v0.5.0: on a test server, with mates and fights, without the game's window. v0.5.7: the files were compared, the offline tests ran with them, and the server was started with TantaSuite in it. Nothing was played there. Nobody has played this version in the game yet.
 
 ## Not tested, or not seen in the game
 
@@ -143,7 +143,7 @@ This is the first public version. This part is for the few who had the test buil
 - **You are on v0.5.8 or newer:** please wait for my next version. Do not copy older files over your game: its database would not fit them.
 - **You start new and want v0.5.7:** XI Forever keeps its older releases. Take both packages of the release v0.5.7, `xi-forever-offline-v0.5.7-win64.zip` from [the launcher's releases](https://github.com/Hurami89/xi-forever-offline/releases) and `xi-forever-offline-server-v0.5.7-win64.zip` from [the server's releases](https://github.com/Hurami89/xi-forever-offline-server/releases). Unpack the first into a new, empty folder. Put what is inside the second one's folder into a folder named `server` in there, so that `server\xi_map.exe` exists. Then start `XI Forever Offline.exe`: its setup takes a server that is already there and does not download the newest one. Do not press Update afterwards. *I read this in their launcher's code. I have not tried it.*
 
-If you update by accident, take TantaSuite out with **Remove everything** in its setup. If you ever had my older, separate Gambits Revamped or Wayfarers: after an update **Back to how it was before TantaSuite** is refused, because it would switch them on again, and they are made for v0.5.0.
+If you update by accident, take TantaSuite out with **Remove everything** in its setup. The other ways back can be refused then: the setup never leaves an older TantaSuite, or my older, separate Gambits Revamped or Wayfarers, on a version they do not know.
 
 What is different on v0.5.7, with or without TantaSuite: all your mates are New ones, a call and a fall have one timer together, and a fallen mate comes back by itself when the time is up.
 
@@ -157,7 +157,7 @@ Found a problem? [Open an issue](https://github.com/SirTanta/tantasuite-releases
 
 ## Files, source and licence
 
-- `TantaSuite-0.1.8.zip` is the download. SHA-256: `73cf8544f42748b75bede78e0e005a34a3d7e80b39ae519336ee60e9fb8a969e`
-- `TantaSuite-0.1.8-source.zip` is the complete source of it. SHA-256: `4beb38cde7262703f29ca7622fbfe7f4f6ef76d3fadf84aea87b17ccd18dcf99`
+- `TantaSuite-0.1.8.zip` is the download. SHA-256: `e34a65e4a0524d6148a5f68db5c9d36c0bbe21b775cb44277f99a16a9bc87c9f`
+- `TantaSuite-0.1.8-source.zip` is the complete source of it. SHA-256: `4eae652786642868364087f0f914f53e5e8012fde78c9497e9ebcdb8ba478f38`
 
 Both are under the GPL-3.0. What was taken from where stands in the NOTICE of each part and on the page [licence and credits](https://github.com/SirTanta/tantasuite-releases/blob/main/LICENSE-AND-CREDITS.md). Final Fantasy XI belongs to Square Enix. This is an unofficial fan project.
