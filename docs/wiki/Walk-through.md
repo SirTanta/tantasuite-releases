@@ -27,9 +27,10 @@
 
 **Stay on the version you have.** TantaSuite 0.1.8 installs on v0.5.0 and on v0.5.7, and refuses every other one.
 
-- **You are on v0.5.0:** stay there for now. The Update button of XI Forever's launcher always takes the newest version, which is v0.5.8 at the moment. I know of no button there that gives you v0.5.7.
+- **You are on v0.5.0:** stay there. TantaSuite was tested most on it. The Update button of XI Forever's launcher always takes the newest version, v0.5.8 at the moment, and not v0.5.7. **Do not unpack v0.5.7 over your game by hand:** the files would be new, but your database would stay the old one. Only the Update button converts it.
 - **You are on v0.5.7:** do not press Update until I say that a newer version works.
 - **You are on v0.5.8 or newer:** please wait for my next version. Do not copy older files over your game: its database would not fit them.
+- **You start new and want v0.5.7:** XI Forever keeps its older releases. Take both packages of the release v0.5.7, `xi-forever-offline-v0.5.7-win64.zip` from [the launcher's releases](https://github.com/Hurami89/xi-forever-offline/releases) and `xi-forever-offline-server-v0.5.7-win64.zip` from [the server's releases](https://github.com/Hurami89/xi-forever-offline-server/releases). Unpack the first into a new, empty folder. Put what is inside the second one's folder into a folder named `server` in there, so that `server\xi_map.exe` exists. Then start `XI Forever Offline.exe`: its setup takes a server that is already there and does not download the newest one. Do not press Update afterwards. *I read this in their launcher's code. I have not tried it.*
 
 If you update by accident, take TantaSuite out with **Remove everything** in its setup. If you ever had my older, separate Gambits Revamped or Wayfarers: after an update **Back to how it was before TantaSuite** is refused, because it would switch them on again, and they are made for v0.5.0.
 
