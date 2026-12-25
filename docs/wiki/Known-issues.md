@@ -18,6 +18,10 @@ On a test server means the real server of XI Forever v0.5.0 with mates and monst
 
 On a test server means the real server of XI Forever v0.5.0 with mates and monsters. On v0.5.7 nothing has run yet: I compared its files and ran the offline tests with them.
 
+On a test server means the real server of XI Forever v0.5.0 with mates and monsters. On v0.5.7 nothing has run yet: I compared its files and ran the offline tests with them.
+
+On a test server means the real server of XI Forever v0.5.0 with mates and monsters. On v0.5.7 nothing has run yet: I compared its files and ran the offline tests with them.
+
 The versions in this release were tested outside the game only. "Offline" means with a stand-in for the game. It does not show how things look, feel or perform when you play.
 
 This version has not been played in the game yet, so expect rough edges.
