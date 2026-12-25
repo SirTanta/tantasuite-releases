@@ -33,7 +33,7 @@ This is the first public release, so this part describes everything. The part af
 **The add-ons.** Each has complete notes of its own.
 - **[Gambits Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Gambits-Revamped) 0.2.16:** tell each mate what to do and when, one line at a time, for spells, songs, abilities, weapon skills, medicine and places to stand. Every line has its own switch, and OFF means never. The **Gear** tab wears sets for you. Gear changes numbers only, never the look.
 - **[Squads Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Squads-Revamped) 0.1.4:** call, dismiss and recall your mates, saved squads, a profile for each mate, Attack my target and Stop, bot players into your squad, and job changes.
-- **[Camp Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Camp-Revamped) 0.1.7:** pick a spot. Your mates hold it, pull what you ticked, fight there, and rest between fights.
+- **[Camp Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Camp-Revamped) 0.1.8:** pick a spot. Your mates hold it, pull what you ticked, fight there, and rest between fights.
 - **[Wayfarers](https://github.com/SirTanta/tantasuite-releases/wiki/Wayfarers) 0.1.7 (preview):** find the PNPCs of your world, let them join you, fill a party or an alliance, and give orders and waymarks.
 - **[AP XI Radar](https://github.com/SirTanta/tantasuite-releases/wiki/AP-XI-Radar) 0.1.6:** a map of what is around you, a hunt list with respawn times, alerts, and a radar over the game.
 - **[Tactician](https://github.com/SirTanta/tantasuite-releases/wiki/Tactician) 0.2.10 (TantaTac in the setup):** what a monster is weak to, lines for Gambits to match, skillchains, camps for your level, and mates who answer in party chat.
@@ -67,6 +67,7 @@ This is the first public release, so this part describes everything. The part af
 - Radar: on screens higher than 1080 lines the words over the game were far too large.
 - A mate played by XI Forever who had to wait for a spell kept one of yours from casting it at once when you asked in party chat.
 - My add-on and XI Forever's own could run together for a moment when the game was stuck. On a full disk XI Forever's stays on, and TantaSuite says why.
+- At a camp, a mate whose gambit put the mate far from the monster was pulled back after 20 seconds and went to and fro, with the weapon away and out again. Now the mate stays there. Tested offline; the test server run is TO CONFIRM.
 - XI Forever's squad chat could stay off after Tactician was unloaded. It comes back by itself at the next load.
 
 **Not tried yet.** Nothing of this version was played in the game. Sneak Attack and Trick Attack at a camp, and changing area or logging out while PNPCs are on their way to you, were not tried on a test server either.
@@ -79,6 +80,7 @@ This is the first public release, so this part describes everything. The part af
 - Tactician: your mates answer with written lines only. No online chat service can be connected, and there is no key to enter.
 - AP XI Radar: no map pictures are included.
 - Not every job has been played.
+- Gambits: after **Recall all**, the Gambits tab can say in red that there are no gambits for a mate's job, until that mate is back. It is only the sentence: nothing is lost. I will fix it in the next version.
 - Before you change a mate's job: if you have not unlocked the mate's present job yourself, the mate cannot go back to it until you have. That is XI Forever's rule.
 
 More: [Known issues](https://github.com/SirTanta/tantasuite-releases/wiki/Known-issues).
