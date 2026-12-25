@@ -4,7 +4,7 @@
 
 ## Where it comes from
 
-SquadsRevamped begins from the **squad code of XI Forever Offline**, which made squad mates possible in the first place. Party presets go back to an idea that Dragus posted in their Discord. My part is the page that brings it together, the walking, and recalling everybody at once. Your mates themselves are XI Forever's.
+SquadsRevamped begins from the **squad code of XI Forever Offline**. Squad mates are their work, and calling, fighting, jobs and merits are still done by XI Forever's own functions. The rules of a saved squad, the order of Call all, how a mate's numbers are read, and many of the words are code and text from theirs, changed by me. Their party presets, which my saved squads follow, name Dragus for the idea. My part is the page that brings it together, the choice for each mate of who does the walking, the recall with its record, and the switches for the waits.
 
 The full list: [licence and credits](https://github.com/SirTanta/tantasuite-releases/blob/main/LICENSE-AND-CREDITS.md).
 

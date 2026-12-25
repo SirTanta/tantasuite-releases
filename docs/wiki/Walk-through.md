@@ -1,0 +1,136 @@
+# Your first evening with TantaSuite
+
+**Not released. A draft.** For XI Forever Offline **v0.5.0** and **v0.5.7 (TO CONFIRM)**. This page takes you from the download to one useful thing with each add-on, and back out again. Plan about half an hour. You can stop after any part.
+
+> **This is an alpha.** Some of it is unfinished: [Known issues](Known-issues). That is why step 2 is a backup.
+
+**The path:** 1 Download, 2 Back up, 3 Install, 4 Tick, 5 First look, 6 One add-on at a time, 7 The way back
+
+## 1. Download and check
+
+1. Take `TO CONFIRM.zip` from the [release page](https://github.com/SirTanta/tantasuite-releases/releases). All six add-ons are in it. You choose later which ones you want.
+2. Check that the file arrived whole. Press the Windows key, type `powershell`, press Enter, and type this line with your own folder in it:
+
+   `Get-FileHash "$env:USERPROFILE\Downloads\TO CONFIRM.zip"`
+
+   The long number has to be the same as the SHA-256 on the release page. Capital or small letters do not matter. If it is another one, delete the file and download it again.
+3. Unpack the **whole** ZIP into a folder of its own, for example `TantaSuite` on your desktop. Keep that folder: the way back is in it.
+
+## 2. Back up your game
+
+1. Open the XI Forever launcher. Go to **SYSTEM**, then **GM and testing**, and press **Back up database now**. You do not need a GM account for that button.
+2. Look into the folder `backups` inside your XI Forever Offline folder. There is a new file with today's date.
+
+This matters most if you also move from v0.5.0 to v0.5.7: XI Forever's update changes the database, and my Rollback does not take that back. Back up first, then update XI Forever, then go on here. (The place of the button was read on v0.5.0. On v0.5.7: TO CONFIRM.)
+
+## 3. Install
+
+![A drawing of the setup window, not a screenshot.](media/setup-install.gif)
+
+1. Close the game. Press **STOP** in the launcher, then close the launcher. Do this yourself every time.
+2. In the unpacked folder start **TantaSuite Setup.bat**.
+3. Look at the top line. It should say that XI Forever was found, with its version. If it names the wrong folder, press **Other folder...** and choose the one with `XI Forever Offline.exe`.
+4. All six add-ons stand on **ON**. New to this? Leave **Gambits** and **Squads** on and switch the others **OFF** for now. You can add them any day by running the setup again.
+5. Press **Install selected**, read what it says, confirm, and wait for **Done**.
+
+If you had XI Forever's own Gambits in your start list: mine and theirs cannot run together, so the setup takes theirs out while mine is installed. Rollback puts it back.
+
+## 4. Tick it in the launcher
+
+1. Start the launcher. Open **OPTIONS**, then **Addons**.
+2. **TantaSuite_Core** has to be ticked. Tick the add-ons you want beside it. If the launcher was open before, press **Refresh** first.
+3. Start the game.
+
+## 5. The first look in the game
+
+![A drawing with made-up mates, not a screenshot.](media/window-tabs.gif)
+
+1. Log in with your character and call your squad as you always do.
+2. A small **TantaSuite** button is on the screen. Press it, or type `/suite`. The window opens, with one tab for each add-on.
+3. Nothing happens to your mates yet. Every add-on waits until you tell it to begin.
+
+**Remember this one line:** `/suite safe` lets go of everything at once, and XI Forever plays your mates again. `/suite safe off` brings it back.
+
+## 6. One add-on at a time
+
+Take one, get it to do one thing, then look at the next. This order works well:
+
+### gambitsrevamped
+
+TO CONFIRM: this part is being written.
+
+### Squads: call your squad, and send it home
+
+You need at least one squad mate. None yet? Type `!squad new Bob WAR` in the chat. Stand in a town or in a quiet place.
+
+1. Press the small **TantaSuite** button, or type `/suite`. The window opens. Choose the tab **Squads**. No such tab? Open **+ Add-ons** and press **Load** beside SquadsRevamped.
+   *You see one row for each of your mates, with name, job and level.*
+2. Press **Call all**.
+   *The line under the buttons says who is on the way. If somebody stays home, it says why.*
+3. Wait a few seconds.
+   *Your mates stand beside you. Their rows show HP and MP, and their portraits stand in the bar above the list.*
+4. Press **Dismiss all**.
+   *Your mates go home. If you have to wait before the next call, the row says how long.*
+
+That was it. Your mates walked and fought as XI Forever plays them, because you have not switched **Move** on for anybody.
+
+![Calling the whole squad and sending it home](squads-first-time.gif)
+
+*A drawing with made-up mates, not a picture from the game.*
+
+**To stop it:** open **+ Add-ons** and press **Unload** beside SquadsRevamped. In a hurry, type `/suite safe`.
+
+### camp
+
+TO CONFIRM: this part is being written.
+
+### Tactician: put its advice to work in one fight
+
+You need GambitsRevamped, and at least one mate who runs on **Active** there. A mate who casts spells is best, such as a Black Mage, a Red Mage or a White Mage. Choose an easy monster.
+
+1. Press the small **TantaSuite** button, or type `/suite`. Choose the tab **Tactician**. No such tab? Open **+ Add-ons** and press **Load** beside TantaTac.
+   *You see **Mode**, and it stands on **Suggest**. Under it: "No confirmed target. Select a living monster."*
+2. Attack the monster with your squad, and keep it as your target.
+   *After a few seconds the name of the monster stands there, with rows such as **Weak to**. Under **For this fight** stand lines for your mates, for example "Selh nukes with Blizzard", with the reason at the right.*
+3. Press **Use these**.
+   *First it says "Handing them to Gambits ...". Then the lines that went in turn blue, and beside the button stands "One line is in, until the fight ends." or how many are in. A grey line did not go in, and says why at the right.*
+4. Win the fight.
+   *The lines are gone by themselves. Your own lines in GambitsRevamped are as they were.*
+
+That was it. Nothing goes in unless you press **Use these**, as long as **Mode** stands on **Suggest**.
+
+![Use these puts the lines in, Take them out takes them back](tactician-lines.gif)
+
+*A drawing with a made-up squad and fight, not a picture from the game.*
+
+**No lines?** Not every monster and mate gives one. Try another monster. If a line says "not run by Gambits", that mate is not **Active** in GambitsRevamped yet. "Gambits" on this page is always GambitsRevamped.
+
+**To stop it:** press **Take them out**, or set **Mode** to **Off**. In a hurry, type `/suite safe`.
+
+### wayfarers
+
+TO CONFIRM: this part is being written.
+
+### radar
+
+TO CONFIRM: this part is being written.
+
+## 7. The way back
+
+| You want | Do this |
+|---|---|
+| My mates back to XI Forever, now | Type `/suite safe` |
+| One add-on gone | Run the setup, switch it **OFF**, press **Install selected** |
+| The last change undone | Setup, **More actions**, **Rollback** |
+| Everything as before TantaSuite | Setup, **Back to how it was before TantaSuite**. It goes through every earlier step and can take ten minutes. Let it finish |
+
+![A drawing of the setup window, not a screenshot.](media/setup-rollback.gif)
+
+Close the game and the launcher first, as in step 3. More: [Rollback and remove](Rollback-and-remove).
+
+## Something is not right
+
+- **No button in the game:** is **TantaSuite_Core** ticked in the launcher under **OPTIONS**, **Addons**?
+- **The tick is gone after an update of XI Forever:** run the setup and press **Repair**.
+- **A mate only stands there:** type `/suite safe`, then `/suite safe off`.
+- **Still not right:** [Known issues](Known-issues), or [open an issue](https://github.com/SirTanta/tantasuite-releases/issues). Say your XI Forever version, what you did and what happened.

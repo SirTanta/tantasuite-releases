@@ -1,5 +1,6 @@
 **[TantaSuite](Home)**
 
+- [Your first evening](Walk-through)
 - [Install](Install)
 - [The window](The-window)
 - [Rollback and remove](Rollback-and-remove)

@@ -10,16 +10,24 @@
 
 ## What you need
 
-- **XI Forever Offline v0.5.0**, both the game and the server, on Windows. On any other version Install and Repair stay switched off.
+- **XI Forever Offline v0.5.0 or v0.5.7 (TO CONFIRM)** on Windows, the game and the server of the same version. On any other version Install and Repair stay switched off.
 - The whole TantaSuite ZIP, unpacked.
 - New squad mates, for the add-ons that play mates.
+
+New to this? [Your first evening with TantaSuite](Walk-through) goes through it step by step, with one useful thing for each add-on.
+
+## Back up first
+
+Open the XI Forever launcher, go to **SYSTEM**, then **GM and testing**, and press **Back up database now**. The file lands in the folder `backups` of your XI Forever Offline folder. (Read on v0.5.0. On v0.5.7: TO CONFIRM.)
+
+My setup keeps a copy of every file it changes. It never touches the database, so it cannot bring one back either.
 
 ## Install
 
 1. Close the game. Press **STOP** in the launcher and close the launcher. The setup names what still runs and waits for it.
 2. Unpack the whole ZIP. Inside your XI Forever Offline folder is easiest. Any other place works too.
 3. Start **TantaSuite Setup.bat**.
-4. Look at the top of the window. It should say `XI Forever v0.5.0 found`. If it shows no folder or the wrong one, press **Other folder...** and choose the folder that holds `XI Forever Offline.exe`.
+4. Look at the top of the window. It should say `XI Forever v0.5.0 found`, or v0.5.7. If it shows no folder or the wrong one, press **Other folder...** and choose the folder that holds `XI Forever Offline.exe`.
 5. On a first install all six add-ons stand on **ON**. Switch the ones you do not want to **OFF** and press **Install selected**. Read what it says and confirm.
 6. Wait for **Done**. You can then press **Launch XI Forever** in the same window, or start the launcher yourself.
 7. In the launcher open **OPTIONS**, **Addons**. Press **Refresh** if the launcher was open. Check that **TantaSuite_Core** and the add-ons you want are ticked. If you had unticked TantaSuite before an upgrade, the new entries stay unticked until you tick them.
@@ -61,6 +69,10 @@ Your settings and your ticks in the launcher stay.
 - **Wayfarers:** run its own Uninstall before you install the one in TantaSuite. Unticking it leaves its server changes in place.
 - **XI Radar:** use the separate program or the Radar in TantaSuite, not both together. See [AP XI Radar](AP-XI-Radar).
 
-## Do not update the game on top
+## If XI Forever moves from v0.5.0 to v0.5.7
 
-Update and Repair in the XI Forever launcher move the game to the newest XI Forever version. TantaSuite 0.1.7 installs and repairs on v0.5.0 only. If you want to update XI Forever, take TantaSuite out first: [Rollback and remove](Rollback-and-remove).
+1. Back up the database, as above. XI Forever's update changes it, and my Rollback does not take that back.
+2. Let XI Forever update. The game and the server have to be the same version.
+3. Run my setup once and press **Repair**. The tick in the launcher can be gone after an update; Repair sets it again.
+
+Do not move to a version that is not named here: Install and Repair stay switched off then, and only the way back works. See [Rollback and remove](Rollback-and-remove).
