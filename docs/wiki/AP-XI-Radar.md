@@ -1,6 +1,6 @@
 # AP XI Radar
 
-**A map of what is around you, and a list of what you are hunting.** Version 0.1.6 in TantaSuite 0.1.7.
+**A map of what is around you, and a list of what you are hunting.** Version 0.1.7 in TantaSuite 0.1.7.
 
 Radar only looks. It never moves you, targets anything or attacks.
 

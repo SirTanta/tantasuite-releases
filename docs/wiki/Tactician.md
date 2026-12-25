@@ -1,6 +1,6 @@
 # Tactician (TantaTac)
 
-**Knows what you are fighting and builds the gambits for it.** Version 0.2.10 in TantaSuite 0.1.7. In the setup it is called TantaTac, in the game its tab is called Tactician.
+**Knows what you are fighting and builds the gambits for it.** Version 0.2.12 in TantaSuite 0.1.7. In the setup it is called TantaTac, in the game its tab is called Tactician.
 
 > Play in the game has only begun. With an earlier version, a skillchain call-out and mates who speak up were seen. Reading monsters and handing lines to GambitsRevamped ran on a test server with version 0.2.1. The rest was tried offline only.
 

@@ -35,8 +35,8 @@ This is the first public release, so this part describes everything. The part af
 - **[Squads Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Squads-Revamped) 0.1.4:** call, dismiss and recall your mates, saved squads, a profile for each mate, Attack my target and Stop, bot players into your squad, and job changes.
 - **[Camp Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Camp-Revamped) 0.1.8:** pick a spot. Your mates hold it, pull what you ticked, fight there, and rest between fights.
 - **[Wayfarers](https://github.com/SirTanta/tantasuite-releases/wiki/Wayfarers) 0.1.7 (preview):** find the PNPCs of your world, let them join you, fill a party or an alliance, and give orders and waymarks.
-- **[AP XI Radar](https://github.com/SirTanta/tantasuite-releases/wiki/AP-XI-Radar) 0.1.6:** a map of what is around you, a hunt list with respawn times, alerts, and a radar over the game.
-- **[Tactician](https://github.com/SirTanta/tantasuite-releases/wiki/Tactician) 0.2.10 (TantaTac in the setup):** what a monster is weak to, lines for GambitsRevamped to match, skillchains, camps for your level, and mates who answer in party chat.
+- **[AP XI Radar](https://github.com/SirTanta/tantasuite-releases/wiki/AP-XI-Radar) 0.1.7:** a map of what is around you, a hunt list with respawn times, alerts, and a radar over the game.
+- **[Tactician](https://github.com/SirTanta/tantasuite-releases/wiki/Tactician) 0.2.12 (TantaTac in the setup):** what a monster is weak to, lines for GambitsRevamped to match, skillchains, camps for your level, and mates who answer in party chat.
 
 ## New and changed since the test build 0.1.7-alpha1
 
@@ -68,6 +68,13 @@ This is the first public release, so this part describes everything. The part af
 - A mate played by XI Forever who had to wait for a spell kept one of yours from casting it at once when you asked in party chat.
 - My add-on and XI Forever's own could run together for a moment when the game was stuck. On a full disk XI Forever's stays on, and TantaSuite says why.
 - At a camp, a mate whose gambit put the mate far from the monster was pulled back after 20 seconds and went to and fro, with the weapon away and out again. Now the mate stays there. Tested offline; the test server run is TO CONFIRM.
+- What TantaSuite switched off, such as XI Forever's own Gambits, could stay off when the game ended in the moment it was coming back. Now it is written down until it is really there.
+- With everything unloaded and the window shut for two minutes, `/suite load` put TantaSuite into safe mode. Now it loads.
+- With Classic mates, XI Forever's own Dismiss could be held back. Now it always works.
+- Squads: when a mate's new support job was refused, the main job stayed changed. Now both go back.
+- AP XI Radar: the badge stays inside the radar at every screen size, and long names stay inside their box.
+- Tactician: an answer of Ollama with an accent or a curved quote is used now. An accent you type yourself in the game still reaches Ollama as a question mark.
+- After **Recall all**, the tab of GambitsRevamped no longer says for a moment that there are no gambits for a mate's job.
 - XI Forever's squad chat could stay off after Tactician was unloaded. It comes back by itself at the next load.
 
 **Not tried yet.** Nothing of this version was played in the game. Sneak Attack and Trick Attack at a camp, and changing area or logging out while PNPCs are on their way to you, were not tried on a test server either.
@@ -80,7 +87,6 @@ This is the first public release, so this part describes everything. The part af
 - Tactician: your mates answer with written lines only. No online chat service can be connected, and there is no key to enter.
 - AP XI Radar: no map pictures are included.
 - Not every job has been played.
-- GambitsRevamped: after **Recall all**, the tab of GambitsRevamped can say in red that there are no gambits for a mate's job, until that mate is back. It is only the sentence: nothing is lost. I will fix it in the next version.
 - Before you change a mate's job: if you have not unlocked the mate's present job yourself, the mate cannot go back to it until you have. That is XI Forever's rule.
 
 More: [Known issues](https://github.com/SirTanta/tantasuite-releases/wiki/Known-issues).
