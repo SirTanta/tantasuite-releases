@@ -8,10 +8,10 @@ For XI Forever Offline v0.5.0. **Not released.** TO CONFIRM: date, final version
 
 ## What is in it
 
-- **Gambits Revamped 0.2.12:** tell each mate what to do and when. The gear sets are in here too.
+- **Gambits Revamped 0.2.14:** tell each mate what to do and when. The gear sets are in here too.
 - **Squads Revamped 0.1.4:** call, dismiss, recall, and saved squads.
-- **Camp Revamped 0.1.3:** your mates hold a spot, pull, fight and rest.
-- **Wayfarers 0.1.5 (preview):** meet the other adventurers of your world and ask them along.
+- **Camp Revamped 0.1.4:** your mates hold a spot, pull, fight and rest.
+- **Wayfarers 0.1.6 (preview):** meet the other adventurers of your world and ask them along.
 - **AP XI Radar 0.1.5:** nearby monsters, zone maps, hunts and spawn alerts.
 - **Tactician 0.2.6 (TantaTac):** what a monster is weak to, and lines to match.
 

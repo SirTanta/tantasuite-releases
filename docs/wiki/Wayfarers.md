@@ -1,6 +1,6 @@
 # Wayfarers (preview)
 
-**Meet the other adventurers of your world, and ask them along.** Version 0.1.5 in TantaSuite 0.1.7.
+**Meet the other adventurers of your world, and ask them along.** Version 0.1.6 in TantaSuite 0.1.7.
 
 Your world has PNPCs: player-like characters with white names and lives of their own. Wayfarers helps you find them and ask them to join you. They can say no, and they tell you why. When you part, they go back to what they were doing.
 

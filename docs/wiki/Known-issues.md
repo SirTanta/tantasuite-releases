@@ -7,10 +7,10 @@ TantaSuite 0.1.7 is an **alpha**. Please read this before you install. The steps
 | Part | In the game | On a test server, no game window | Outside the game, offline |
 |---|---|---|---|
 | The box and the setup | An earlier version, 0.1.7-alpha1 | TO CONFIRM | Yes |
-| Gambits 0.2.12 | Not this version | Ready-made lists of 0.2.0 only | Yes |
+| Gambits 0.2.14 | Not this version | Ready-made lists of 0.2.0 only | Yes |
 | Squads 0.1.4 | An earlier version | Parts of earlier versions | Yes |
-| Camp 0.1.3 | An earlier version, 0.1.0 | Parts of earlier versions | Yes |
-| Wayfarers 0.1.5 | No | A few parts of an earlier version | Yes |
+| Camp 0.1.4 | An earlier version, 0.1.0 | Parts of earlier versions | Yes |
+| Wayfarers 0.1.6 | No | A few parts of an earlier version | Yes |
 | AP XI Radar 0.1.5 | An earlier version, 0.1.2 | It has no server part | Yes |
 | Tactician 0.2.6 | An earlier version: a call-out and mates who speak up | Version 0.2.1, in part | Yes |
 
@@ -31,7 +31,7 @@ The setup was tried on made-up game folders. Not every job has been played.
 - **Gambits:** pull lines have not been tested. Nothing in the Gear tab was checked in the game.
 - **Squads:** Before you change a mate's job: if you have not unlocked the mate's present job yourself, the mate cannot go back to it until you have. That is XI Forever's rule. The job keeps its level and gear. Changing all five mates with a preset takes five clicks. On a test server a mate sometimes stopped on the way while following after a recall. The cause is not known. If a mate walks oddly, switch **Move** off.
 - **Camp:** with Camp alone, healers cure in a fight only.
-- **Wayfarers:** a part of it can keep running for about two minutes after you unload it. Beyond 12 PNPCs some may stand still. Not tested on a server: changing area, or logging out, while PNPCs are on their way to you from another area. World marks may stand in the wrong place.
+- **Wayfarers:** a part of it can keep running for about two minutes after you unload it. Beyond 12 PNPCs some may stand still. A PNPC that has just left another party can be refused by the game; the last line then says that one could not join. Not tested on a server: changing area, or logging out, while PNPCs are on their way to you from another area. World marks may stand in the wrong place.
 - **AP XI Radar:** no map pictures are included.
 - **Tactician:** your mates answer with written lines only. No online service can be connected. Ollama on your own PC was tried against a pretend one only.
 - **After you unload an add-on:** the add-on it replaced should come back by itself. TO CONFIRM, see [The window](The-window).

@@ -26,10 +26,10 @@ You choose which ones to install.
 
 | Add-on | Version | What it is for |
 |---|---|---|
-| [Gambits Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Gambits-Revamped) | 0.2.12 | Tell each mate what to do and when. Gear sets are in here too. |
+| [Gambits Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Gambits-Revamped) | 0.2.14 | Tell each mate what to do and when. Gear sets are in here too. |
 | [Squads Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Squads-Revamped) | 0.1.4 | Call, dismiss, recall, and saved squads. |
-| [Camp Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Camp-Revamped) | 0.1.3 | Pick a spot. Your mates hold it, pull, fight and rest. |
-| [Wayfarers](https://github.com/SirTanta/tantasuite-releases/wiki/Wayfarers) (preview) | 0.1.5 | Meet the other adventurers of your world and ask them along. |
+| [Camp Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Camp-Revamped) | 0.1.4 | Pick a spot. Your mates hold it, pull, fight and rest. |
+| [Wayfarers](https://github.com/SirTanta/tantasuite-releases/wiki/Wayfarers) (preview) | 0.1.6 | Meet the other adventurers of your world and ask them along. |
 | [AP XI Radar](https://github.com/SirTanta/tantasuite-releases/wiki/AP-XI-Radar) | 0.1.5 | Nearby monsters, zone maps, hunts and spawn alerts. |
 | [Tactician](https://github.com/SirTanta/tantasuite-releases/wiki/Tactician) (TantaTac) | 0.2.6 | What a monster is weak to, and lines to match. |
 
