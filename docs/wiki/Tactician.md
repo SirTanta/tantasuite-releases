@@ -8,7 +8,7 @@ Tactician reads the files of the **XI Forever Offline** server, which stands on 
 
 The full list: [licence and credits](https://github.com/SirTanta/tantasuite-releases/blob/main/LICENSE-AND-CREDITS.md).
 
-> Play in the game has only begun. With an earlier version, a skillchain call-out and mates who speak up were seen. Reading monsters and handing lines to GambitsRevamped ran on a test server with version 0.2.1. The rest was tried offline only.
+> Play in the game has only begun. With an earlier version, a skillchain call-out and mates who speak up were seen. Reading monsters, handing lines to GambitsRevamped and answering about MP ran with version 0.2.15 on a test server with XI Forever v0.5.0, the real server without the game's window. The rest was tried offline only. Nobody has played this version in the game yet.
 
 ![A drawing with a made-up fight, not a screenshot: lines go into GambitsRevamped and come out again.](media/tactician-lines.gif)
 

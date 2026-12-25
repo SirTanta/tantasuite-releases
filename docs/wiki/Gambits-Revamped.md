@@ -14,7 +14,7 @@ The full list: [licence and credits](https://github.com/SirTanta/tantasuite-rele
 
 A gambit is one line: a target, a condition and an action, such as "Ally under 50% HP: Cure". Your mate goes down the list and does the first line that fits.
 
-> This version was tested outside the game only, on a stand-in for the game.
+> Version 0.2.19 passed its tests offline and on a test server with XI Forever v0.5.0, the real server without the game's window. Nobody has played this version in the game yet.
 
 ![A drawing with made-up mates, not a screenshot: five mates become active, and are given back to XI Forever.](media/gambits-activate.gif)
 

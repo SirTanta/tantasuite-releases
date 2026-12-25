@@ -8,7 +8,7 @@ SquadsRevamped begins from the **squad code of XI Forever Offline**. Squad mates
 
 The full list: [licence and credits](https://github.com/SirTanta/tantasuite-releases/blob/main/LICENSE-AND-CREDITS.md).
 
-> This version was tested outside the game only. It was tried offline, and parts of earlier versions ran on a test server without a game window.
+> Version 0.1.4a passed its tests offline and on a test server with XI Forever v0.5.0, the real server without the game's window. Nobody has played this version in the game yet.
 
 ![A drawing with made-up mates, not a screenshot: Call all, and the line that answers.](media/squads-list.gif)
 
