@@ -2,9 +2,9 @@
 
 One window inside the game with add-ons as tabs, for playing XI Forever Offline with a squad. You choose the add-ons, and one setup installs them and takes them back.
 
-For XI Forever Offline v0.5.0. **Not released.** TO CONFIRM: date, final version name (the build in hand is 0.1.7-alpha2), file name and SHA-256.
+For XI Forever Offline v0.5.0. **Not released.** TO CONFIRM: date and SHA-256 of `TantaSuite-0.1.7.zip` and `TantaSuite-0.1.7-source.zip`.
 
-> **This is an alpha.** I have used an earlier version (0.1.7-alpha1) in my own game. This version was tested outside the game only. In the build before this one, only Gambits with one healer was cleared for play.
+> **This is an alpha.** I have used an earlier test build (0.1.7-alpha1) in my own game. This version was tested outside the game only.
 
 ## What is in it
 
@@ -35,7 +35,7 @@ The add-ons:
 
 - **Gambits:** a fighter's place is never farther out than the game lets them hit from. When another add-on has the walking of a mate, Gambits says so.
 - **Squads:** Attack my target and Stop, the order of "Call all", add a bot player, change a mate's jobs. TO CONFIRM after the server test. While Squads is loaded, XI Forever's own Call and Dismiss say that Squads does this now.
-- **Camp:** mates take the places their gambits give them, tick several kinds of monster to pull, and your mates as portraits.
+- **Camp:** mates take the places their gambits give them and stay on them, tick several kinds of monster to pull, and your mates as portraits.
 - **Wayfarers:** the Party Finder puts the PNPCs nearest to your level first. "Fill my alliance" looks in the whole world and asks what you want them for.
 - **AP XI Radar:** larger words over the game, and the radar stays behind open windows.
 - **Tactician:** people around you can answer in /say, off at first. Call-outs name two of your mates. The first page names what is switched off.
@@ -48,8 +48,13 @@ The add-ons:
 - Tactician: your mates answer with written lines only. No online chat service can be connected, and there is no key to enter.
 - AP XI Radar: no map pictures are included.
 - Not every job has been played.
+- Before you change a mate's job: if you have not unlocked the mate's present job yourself, the mate cannot go back to it until you have. That is XI Forever's rule.
 
 More: [Known issues](https://github.com/SirTanta/tantasuite-releases/wiki/Known-issues).
+
+## Report a problem
+
+Found a problem? [Open an issue](https://github.com/SirTanta/tantasuite-releases/issues). Say which version you have, what you did and what happened. If there is one, add the file `Ashita\config\addons\TantaSuite\errors.log`. Look through it first: it can have names of characters in it. Never post a key or a password.
 
 ## How this release was checked
 
@@ -59,7 +64,7 @@ TO CONFIRM. The result of each step stands on the page [Verification](https://gi
 
 1. Close the game and the launcher.
 2. Unpack the whole ZIP and start **TantaSuite Setup.bat**.
-3. Switch the add-ons you want to **ON** and press **Install selected**.
+3. All six add-ons stand on **ON**. Switch the ones you do not want to **OFF** and press **Install selected**.
 
 Keep the unpacked folder. To go back, type `/suite safe` in the game, or use **Rollback** or **Back to how it was before TantaSuite** in the setup. The steps are in [Install](https://github.com/SirTanta/tantasuite-releases/wiki/Install) and [Rollback and remove](https://github.com/SirTanta/tantasuite-releases/wiki/Rollback-and-remove).
 
@@ -76,6 +81,8 @@ Keep the unpacked folder. To go back, type `/suite safe` in the game, or use **R
 | AP XI Radar, the add-on | TO CONFIRM (not public yet) | TO CONFIRM (not public yet) |
 
 ## Credit and licence
+
+The source code of this release is in the file `TantaSuite-0.1.7-source.zip`, beside the download. It is under the GPL-3.0, like the release itself.
 
 TantaSuite is a one-person project. That's why updates come only on the 1st and 15th of each month. A fix for a crash may come in between.
 

@@ -2,7 +2,7 @@
 
 One small **TantaSuite** button opens one window. Each add-on you load is a tab in it. Type `/suite` to open or close it.
 
-> I have used an earlier version of TantaSuite (0.1.7-alpha1) in my own game. This version was tested outside the game only. What I have checked is on the page [Verification](Verification).
+> I have used an earlier test build of TantaSuite (0.1.7-alpha1) in my own game. This version was tested outside the game only. What I have checked is on the page [Verification](Verification).
 
 ## When add-ons share a job
 

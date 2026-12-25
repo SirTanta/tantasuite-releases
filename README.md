@@ -4,7 +4,7 @@
 
 TantaSuite is a free, unofficial box of add-ons for **XI Forever Offline v0.5.0**. Version 0.1.7, an alpha. One small button opens one window, and each add-on you load is a tab in it.
 
-> **This is an alpha.** I have used an earlier version (0.1.7-alpha1) in my own game. This version was tested outside the game only. Everything the setup does can be taken back.
+> **This is an alpha.** I have used an earlier test build (0.1.7-alpha1) in my own game. This version was tested outside the game only. Everything the setup does can be taken back.
 
 ![A drawing with made-up mates, not a screenshot: the button, the tabs, and Camp popped out and put back.](docs/wiki/media/window-tabs.gif)
 
@@ -63,9 +63,13 @@ More: [Rollback and remove](https://github.com/SirTanta/tantasuite-releases/wiki
 - Only for XI Forever Offline v0.5.0. Update and Repair in the launcher move the game to its newest version, so take TantaSuite out first.
 - Only New mates can be taken.
 - The setup changes no program file of XI Forever. After your yes it writes ticks and start lines in the launcher's lists. Rollback puts them back.
-- In the build before this one, only Gambits with one healer was cleared for play. Everything newer needs testing.
+- This version has not been played in the game yet, so expect rough edges.
 
 More: [Known issues](https://github.com/SirTanta/tantasuite-releases/wiki/Known-issues).
+
+## Report a problem
+
+Found a problem? [Open an issue](https://github.com/SirTanta/tantasuite-releases/issues). Say which version you have, what you did and what happened. If there is one, add the file `Ashita\config\addons\TantaSuite\errors.log`. Look through it first: it can have names of characters in it. Never post a key or a password.
 
 ## How each release is checked
 
@@ -102,5 +106,7 @@ TantaSuite is a one-person project. That's why updates come only on the 1st and 
 I am SirTanta. TantaSuite is **not** made or supported by the XI Forever team or by Square Enix. Please do not send problems with it to them.
 
 Thank you to the XI Forever team, whose squads, menus and server this stands on, and to Phoenix and LandSandBoat.
+
+The source code of this release is in the file `TantaSuite-0.1.7-source.zip`, beside the download. It is under the GPL-3.0, like the release itself.
 
 Free software under the GPL-3.0, see [LICENSE](LICENSE) and [LICENSE-AND-CREDITS.md](LICENSE-AND-CREDITS.md). Final Fantasy XI belongs to Square Enix. This is an unofficial fan project.

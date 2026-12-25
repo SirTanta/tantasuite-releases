@@ -4,7 +4,7 @@
 
 TantaSuite is a free, unofficial box of add-ons for XI Forever Offline. One small button opens one window. Each add-on you load is a tab in it. What you do not load is not there.
 
-> **This is an alpha.** Version 0.1.7 is only for **XI Forever Offline v0.5.0**. I have used an earlier version of TantaSuite (0.1.7-alpha1) in my own game. This version was tested outside the game only. Read [Known issues](Known-issues) before you install. Everything the setup does can be taken back: see [Rollback and remove](Rollback-and-remove).
+> **This is an alpha.** Version 0.1.7 is only for **XI Forever Offline v0.5.0**. I have used an earlier test build of TantaSuite (0.1.7-alpha1) in my own game. This version was tested outside the game only. Read [Known issues](Known-issues) before you install. Everything the setup does can be taken back: see [Rollback and remove](Rollback-and-remove).
 
 ![A drawing with made-up mates, not a screenshot: the button, the tabs, and Camp popped out and put back.](media/window-tabs.gif)
 

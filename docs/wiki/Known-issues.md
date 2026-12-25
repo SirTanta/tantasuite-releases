@@ -44,6 +44,6 @@ The setup was tried on made-up game folders. Not every job has been played.
 
 ## Report a problem
 
-**TO CONFIRM:** where to report problems is not decided yet.
+Found a problem? [Open an issue](https://github.com/SirTanta/tantasuite-releases/issues). Say which version you have, what you did and what happened. If there is one, add the file `Ashita\config\addons\TantaSuite\errors.log`. Look through it first: it can have names of characters in it. Never post a key or a password.
 
-Please say which version of TantaSuite and XI Forever you have, which add-ons were loaded, what you pressed and what you saw. Look through a log before you share it, and take out anything private. Do not send TantaSuite problems to the XI Forever team.
+Please do not send TantaSuite problems to the XI Forever team or to Square Enix.
