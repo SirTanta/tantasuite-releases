@@ -2,6 +2,12 @@
 
 **A map of what is around you, and a list of what you are hunting.** Version 0.1.7 in TantaSuite 0.1.7.
 
+## Where it comes from
+
+AP XI Radar follows **AP Radar** by **Apnea**, which showed players the way for many years. The map calibration and part of the list of notorious monsters come from AP Radar 3; the numbers are the work of Apnea and of the players who measured the maps. The other tables were made from the data of the XI Forever Offline server. This add-on is not made by Apnea and has no tie to Apnea. My part is the add-on itself. There are no map pictures in it.
+
+The full list: [licence and credits](https://github.com/SirTanta/tantasuite-releases/blob/main/LICENSE-AND-CREDITS.md).
+
 Radar only looks. It never moves you, targets anything or attacks.
 
 > I have used an earlier version (0.1.2) in my own game. This version was tested outside the game only. What it costs in speed has not been measured.

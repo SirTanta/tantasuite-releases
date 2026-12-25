@@ -2,6 +2,12 @@
 
 **Knows what you are fighting and builds the gambits for it.** Version 0.2.12 in TantaSuite 0.1.7. In the setup it is called TantaTac, in the game its tab is called Tactician.
 
+## Where it comes from
+
+Tactician builds on **GambitsRevamped**, and so on XI Forever Offline's Gambits. What it knows about monsters, weapon skills and skillchains was read from the files of the **XI Forever Offline** server, which stands on Phoenix and LandSandBoat. The way mates pick up a line in party chat follows XI Forever's own. The advice and the pages are mine.
+
+The full list: [licence and credits](https://github.com/SirTanta/tantasuite-releases/blob/main/LICENSE-AND-CREDITS.md).
+
 > Play in the game has only begun. With an earlier version, a skillchain call-out and mates who speak up were seen. Reading monsters and handing lines to GambitsRevamped ran on a test server with version 0.2.1. The rest was tried offline only.
 
 ![A drawing with a made-up fight, not a screenshot: lines go into GambitsRevamped and come out again.](media/tactician-lines.gif)

@@ -2,6 +2,12 @@
 
 **Tell each mate what to do and when, one line at a time.** Version 0.2.16 in TantaSuite 0.1.7.
 
+## Where it comes from
+
+GambitsRevamped started from **Gambits**, XI Forever Offline's own add-on (version 0.2.2). The window, the job tabs, and Export and Import began there, and its authors keep their rights to them. The rules for what a mate can do are partly taken from the XI Forever Offline server. Four colour themes come from **FFXIPort** by wildthing. I rebuilt and extended it: many more conditions, places to stand, gear sets, and its place in TantaSuite.
+
+The full list: [licence and credits](https://github.com/SirTanta/tantasuite-releases/blob/main/LICENSE-AND-CREDITS.md).
+
 A gambit is one line: a target, a condition and an action, such as "Ally under 50% HP: Cure". Your mate goes down the list and does the first line that fits.
 
 > This version was tested outside the game only, on a stand-in for the game.

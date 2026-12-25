@@ -2,6 +2,12 @@
 
 **Pick a spot. Your mates hold it, pull, fight and rest.** Version 0.1.8 in TantaSuite 0.1.7.
 
+## Where it comes from
+
+The camp is **XI Forever Offline's**: holding a spot, pulling, fighting and resting there is their work, taken over with small changes. In their files the space between mates is credited to a squad update that was merged into XI Forever, and the order in which monsters are pulled to a wish of Takabe. My part is to make it play together with GambitsRevamped, and the page in the window.
+
+The full list: [licence and credits](https://github.com/SirTanta/tantasuite-releases/blob/main/LICENSE-AND-CREDITS.md).
+
 > I have used an earlier version (0.1.0) in my own game. This version was tested outside the game only.
 
 ![A drawing with made-up mates, not a screenshot: the camp is set and the mates walk to it.](media/camp-set.gif)

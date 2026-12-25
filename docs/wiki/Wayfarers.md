@@ -2,6 +2,12 @@
 
 **Meet the other adventurers of your world, and ask them along.** Version 0.1.7 in TantaSuite 0.1.7.
 
+## Where it comes from
+
+The player NPCs, with their lives, their parties and their talk, are **XI Forever Offline's** work. Wayfarers is a door to them: a party finder, asking them along, and filling an alliance. Parts of its code are taken from XI Forever Offline's alliance, invitation and camp code, and one add-on it learned from is by wildcabbagepatch.
+
+The full list: [licence and credits](https://github.com/SirTanta/tantasuite-releases/blob/main/LICENSE-AND-CREDITS.md).
+
 Your world has PNPCs: player-like characters with white names and lives of their own. Wayfarers helps you find them and ask them to join you. They can say no, and they tell you why. When you part, they go back to what they were doing.
 
 > **This is a preview.** This version was tested outside the game only. It was tested with automatic tests on a PC, and on a test server with PNPCs from your own area. PNPCs who come from other areas were tested on a PC only. TO CONFIRM after the last server run. Alliances with PNPCs have never been tried in the game.

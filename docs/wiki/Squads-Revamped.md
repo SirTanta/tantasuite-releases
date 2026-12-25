@@ -2,6 +2,12 @@
 
 **Who is in your squad: call, dismiss, recall, and saved squads.** Version 0.1.4 in TantaSuite 0.1.7.
 
+## Where it comes from
+
+SquadsRevamped begins from the **squad code of XI Forever Offline**, which made squad mates possible in the first place. Party presets go back to an idea that Dragus posted in their Discord. My part is the page that brings it together, the walking, and recalling everybody at once. Your mates themselves are XI Forever's.
+
+The full list: [licence and credits](https://github.com/SirTanta/tantasuite-releases/blob/main/LICENSE-AND-CREDITS.md).
+
 > This version was tested outside the game only. It was tried offline, and parts of earlier versions ran on a test server without a game window.
 
 ![A drawing with made-up mates, not a screenshot: Call all, and the line that answers.](media/squads-list.gif)
