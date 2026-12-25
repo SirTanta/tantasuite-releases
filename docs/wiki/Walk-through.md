@@ -74,19 +74,40 @@ You need at least one squad mate. None yet? Type `!squad new Bob WAR` in the cha
 
 That was it. Your mates walked and fought as XI Forever plays them, because you have not switched **Move** on for anybody.
 
-![Calling the whole squad and sending it home](squads-first-time.gif)
+![Calling the whole squad and sending it home](media/squads-first-time.gif)
 
 *A drawing with made-up mates, not a picture from the game.*
 
 **To stop it:** open **+ Add-ons** and press **Unload** beside SquadsRevamped. In a hurry, type `/suite safe`.
 
-### camp
+### Camp: one fight at a camp
 
-TO CONFIRM: this part is being written.
+You need two or more squad mates beside you. One of them has to be a fighter, such as a Warrior or a Paladin. Stand in a field with easy monsters, a little away from other players.
+
+1. Press the small **TantaSuite** button, or type `/suite`. Choose the tab **Camp**. No such tab? Open **+ Add-ons** and press **Load** beside CampRevamped.
+   *You see your mates as portraits, with **Will hold** under each one.*
+2. Stand where the fight should be and press **Set camp here**.
+   *A line says "Camp set here." Your mates walk to the spot. Under the portraits stands **Walking**, then **Holding**.*
+3. Open **Puller** and choose your fighter.
+   *New buttons appear. The line under them says **Paused**: nothing is pulled yet.*
+4. Press **Start**.
+   *The line says **Pulling**: your fighter goes out and brings a monster. Then it says **Fighting**, and everybody fights at the camp. After the fight the next pull waits until everybody has enough HP and MP.*
+5. Press **Camp off**.
+   *A line says "Camp lifted. Your squad follows you again."*
+
+That was it. You can fight along, or just stand there: Camp never moves your own character.
+
+![A first camp: set it, choose a puller, Start, one fight, Camp off](media/camp-first-time.gif)
+
+*A drawing with made-up mates, not a picture from the game.*
+
+**Nobody goes out?** The line under the buttons says what the pull waits for. If there is nothing of a good level near you, move on and press **Move camp here**.
+
+**To stop it:** press **Pause** for no more pulls, or **Camp off** to end the camp. In a hurry, type `/suite safe`.
 
 ### Tactician: put its advice to work in one fight
 
-You need GambitsRevamped, and at least one mate who runs on **Active** there. A mate who casts spells is best, such as a Black Mage, a Red Mage or a White Mage. Choose an easy monster.
+You need GambitsRevamped, and at least one mate you gave to it with **Activate**. A mate who casts spells is best, such as a Black Mage, a Red Mage or a White Mage. Choose an easy monster.
 
 1. Press the small **TantaSuite** button, or type `/suite`. Choose the tab **Tactician**. No such tab? Open **+ Add-ons** and press **Load** beside TantaTac.
    *You see **Mode**, and it stands on **Suggest**. Under it: "No confirmed target. Select a living monster."*
@@ -99,7 +120,7 @@ You need GambitsRevamped, and at least one mate who runs on **Active** there. A 
 
 That was it. Nothing goes in unless you press **Use these**, as long as **Mode** stands on **Suggest**.
 
-![Use these puts the lines in, Take them out takes them back](tactician-lines.gif)
+![Use these puts the lines in, Take them out takes them back](media/tactician-lines.gif)
 
 *A drawing with a made-up squad and fight, not a picture from the game.*
 
@@ -111,9 +132,28 @@ That was it. Nothing goes in unless you press **Use these**, as long as **Mode**
 
 TO CONFIRM: this part is being written.
 
-### radar
+### AP XI Radar: find one monster and walk to it
 
-TO CONFIRM: this part is being written.
+You need nothing but yourself. Stand in a field with monsters around.
+
+1. Press the small **TantaSuite** button, or type `/suite`. Choose the tab **AP XI Radar**. No such tab? Open **+ Add-ons** and press **Load** beside AP XI Radar.
+   *You see a map with you in the middle and a dot for each monster near you. If it says that a map picture is missing, that is fine: no pictures are included, and the dots show all the same.*
+2. Press **Hunt**, and choose **Up now** in the box at the left.
+   *A list of what stands near you. At the right of each name you read how far it is, for example "up, 24y". The y is for yalms.*
+3. Click the monster you want.
+   *Its row turns blue, and a line says "Hunting every ..." with its name.*
+4. Press **Map**.
+   *The monster has a larger dot in a colour of its own, and its distance stands beside its name.*
+5. Walk that way.
+   *The map goes with you, and the number beside the name gets smaller until you stand in front of it.*
+
+That was it. Radar only looks. It does not walk, target or attack for you.
+
+![Choose a monster under Up now, then walk to it by the map](media/radar-first-time.gif)
+
+*A drawing with made-up people and places, not a picture from the game.*
+
+**To stop it:** press **Hunt** and click the same row again. To close Radar, open **+ Add-ons** and press **Unload** beside AP XI Radar.
 
 ## 7. The way back
 
