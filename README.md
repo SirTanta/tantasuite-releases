@@ -18,20 +18,6 @@ TantaSuite is a free, unofficial box of add-ons for XI Forever Offline **v0.5.0*
 
 *A drawing with made-up mates, not a screenshot: the button, the tabs, and Camp popped out and put back.*
 
-## Updated XI Forever past v0.5.7? Roll back
-
-**[Download Return-to-XI-Forever-v0.5.7.bat](https://github.com/SirTanta/tantasuite-releases/releases/download/v0.1.8/Return-to-XI-Forever-v0.5.7.bat)**
-
-**Experimental.** It passed on a copy of the game with a pretend v0.5.8. It has not been run against the real v0.5.8 or on another PC. **Copy your whole game folder somewhere safe first.**
-
-- It works if you updated to v0.5.7 with the launcher and then updated once more. Otherwise it changes nothing, also for a fresh v0.5.7 install.
-- Close the game, server and launcher, put the file in your XI Forever Offline folder and double-click it. Windows may warn about a downloaded file.
-- Your characters come back as they were just before that last update, so play since then does not carry over. It asks before it starts and downloads v0.5.7 from XI Forever.
-- Not right afterwards? Run **Undo rollback to v0.5.7.bat** in your game folder.
-- Then install TantaSuite again, and do not press Update.
-
-SHA-256: `c2e7b2a062ae6ed34609ac32a8263d28788f4d593f001817e0505c30d334c0c4`
-
 ## TantaSuite, all in one, and every add-on
 
 **[Download TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases/releases).** One file with all six add-ons, and you choose which ones you install. Its page: [TantaSuite](https://github.com/SirTanta/tantasuite-releases). Help for all of it: [the wiki](https://github.com/SirTanta/tantasuite-releases/wiki).
