@@ -1,6 +1,6 @@
 # Chat services and your key
 
-**TO CONFIRM before publishing: this page describes Tactician 0.2.6. Check it against the final build.**
+**TO CONFIRM before publishing: this page describes Tactician 0.2.10. Check it against the final build.**
 
 ## The short answer
 

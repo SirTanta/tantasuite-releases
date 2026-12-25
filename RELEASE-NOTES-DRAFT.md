@@ -31,12 +31,12 @@ This is the first public release, so this part describes everything. The part af
 - Ask for a spell in party chat ("can i get a regen?", "haste all", "mira haste me"). The mate who can cast it does so, or says why not.
 
 **The add-ons.** Each has complete notes of its own.
-- **[Gambits Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Gambits-Revamped) 0.2.15:** tell each mate what to do and when, one line at a time, for spells, songs, abilities, weapon skills, medicine and places to stand. Every line has its own switch, and OFF means never. The **Gear** tab wears sets for you. Gear changes numbers only, never the look.
+- **[Gambits Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Gambits-Revamped) 0.2.16:** tell each mate what to do and when, one line at a time, for spells, songs, abilities, weapon skills, medicine and places to stand. Every line has its own switch, and OFF means never. The **Gear** tab wears sets for you. Gear changes numbers only, never the look.
 - **[Squads Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Squads-Revamped) 0.1.4:** call, dismiss and recall your mates, saved squads, a profile for each mate, Attack my target and Stop, bot players into your squad, and job changes.
-- **[Camp Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Camp-Revamped) 0.1.6:** pick a spot. Your mates hold it, pull what you ticked, fight there, and rest between fights.
-- **[Wayfarers](https://github.com/SirTanta/tantasuite-releases/wiki/Wayfarers) 0.1.6 (preview):** find the PNPCs of your world, let them join you, fill a party or an alliance, and give orders and waymarks.
-- **[AP XI Radar](https://github.com/SirTanta/tantasuite-releases/wiki/AP-XI-Radar) 0.1.5:** a map of what is around you, a hunt list with respawn times, alerts, and a radar over the game.
-- **[Tactician](https://github.com/SirTanta/tantasuite-releases/wiki/Tactician) 0.2.6 (TantaTac in the setup):** what a monster is weak to, lines for Gambits to match, skillchains, camps for your level, and mates who answer in party chat.
+- **[Camp Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Camp-Revamped) 0.1.7:** pick a spot. Your mates hold it, pull what you ticked, fight there, and rest between fights.
+- **[Wayfarers](https://github.com/SirTanta/tantasuite-releases/wiki/Wayfarers) 0.1.7 (preview):** find the PNPCs of your world, let them join you, fill a party or an alliance, and give orders and waymarks.
+- **[AP XI Radar](https://github.com/SirTanta/tantasuite-releases/wiki/AP-XI-Radar) 0.1.6:** a map of what is around you, a hunt list with respawn times, alerts, and a radar over the game.
+- **[Tactician](https://github.com/SirTanta/tantasuite-releases/wiki/Tactician) 0.2.10 (TantaTac in the setup):** what a monster is weak to, lines for Gambits to match, skillchains, camps for your level, and mates who answer in party chat.
 
 ## New and changed since the test build 0.1.7-alpha1
 
@@ -62,7 +62,12 @@ This is the first public release, so this part describes everything. The part af
 - Lines from the window to the server were lost when several add-ons were busy, so a press could do nothing.
 - When the power went off while the setup wrote a file, the install could not always be started again.
 - Unloading an add-on right after loading it could leave XI Forever's own add-on off.
-- Wayfarers said a wrong number while an alliance was still filling up.
+- Wayfarers said a wrong number while an alliance was still filling up, counted somebody who had logged out, and gave the wrong reason for who is below the level of Dynamis.
+- After one refused walk at a camp a mage could stay beside the monster for the whole fight, and a fighter could start many seconds late.
+- Radar: on screens higher than 1080 lines the words over the game were far too large.
+- A mate played by XI Forever who had to wait for a spell kept one of yours from casting it at once when you asked in party chat.
+- My add-on and XI Forever's own could run together for a moment when the game was stuck. On a full disk XI Forever's stays on, and TantaSuite says why.
+- XI Forever's squad chat could stay off after Tactician was unloaded. It comes back by itself at the next load.
 
 **Not tried yet.** Nothing of this version was played in the game. Sneak Attack and Trick Attack at a camp, and changing area or logging out while PNPCs are on their way to you, were not tried on a test server either.
 

@@ -1,6 +1,6 @@
 # Gambits Revamped
 
-**Tell each mate what to do and when, one line at a time.** Version 0.2.15 in TantaSuite 0.1.7.
+**Tell each mate what to do and when, one line at a time.** Version 0.2.16 in TantaSuite 0.1.7.
 
 A gambit is one line: a target, a condition and an action, such as "Ally under 50% HP: Cure". Your mate goes down the list and does the first line that fits.
 
