@@ -16,6 +16,19 @@ TantaSuite is a free, unofficial box of add-ons for XI Forever Offline **v0.5.0*
 
 **Download:** TantaSuite, all in one, on the [Releases page](https://github.com/SirTanta/tantasuite-releases/releases).
 
+## TantaSuite, all in one, and every add-on
+
+**[Download TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases/releases).** One file with all six add-ons, and you choose which ones you install. Its page: [TantaSuite](https://github.com/SirTanta/tantasuite-releases). Help for all of it: [the wiki](https://github.com/SirTanta/tantasuite-releases/wiki).
+
+| Add-on | What it is for | Its page | In the wiki |
+|---|---|---|---|
+| **GambitsRevamped** | Tell each mate what to do and when. Gear sets are in here too | [page](https://github.com/SirTanta/gambits-revamped-releases) | [help](https://github.com/SirTanta/tantasuite-releases/wiki/Gambits-Revamped) |
+| **SquadsRevamped** | Call, dismiss, recall, and saved squads | [page](https://github.com/SirTanta/squads-revamped-releases) | [help](https://github.com/SirTanta/tantasuite-releases/wiki/Squads-Revamped) |
+| **CampRevamped** | Pick a spot. Your mates hold it, pull, fight and rest | [page](https://github.com/SirTanta/camp-revamped-releases) | [help](https://github.com/SirTanta/tantasuite-releases/wiki/Camp-Revamped) |
+| **Wayfarers (preview)** | Meet the other adventurers of your world and ask them along | [page](https://github.com/SirTanta/wayfarers-releases) | [help](https://github.com/SirTanta/tantasuite-releases/wiki/Wayfarers) |
+| **Tactician** | What a monster is weak to, and lines to match | [page](https://github.com/SirTanta/tantatac-releases) | [help](https://github.com/SirTanta/tantasuite-releases/wiki/Tactician) |
+| **AP XI Radar** | Nearby monsters, hunts, timers and spawn alerts | [page](https://github.com/SirTanta/tantasuite-releases/wiki/AP-XI-Radar) | [help](https://github.com/SirTanta/tantasuite-releases/wiki/AP-XI-Radar) |
+
 ## What it is
 
 TantaSuite is one window inside the game with add-ons as tabs. They help you play XI Forever Offline with a squad: tell each mate what to do, call and save squads, hold a camp, meet other adventurers, see monsters on a map, and get advice for the monster you fight. You choose which add-ons you want, and one setup installs them and takes them back.
@@ -90,19 +103,6 @@ Found a problem? [Open an issue](https://github.com/SirTanta/tantasuite-releases
 7. Then play testing in the game.
 
 What this version has really passed is on the page [Verification](https://github.com/SirTanta/tantasuite-releases/wiki/Verification). Not every step is done for it yet.
-
-## The add-ons' own pages
-
-| What | Page |
-|---|---|
-| TantaSuite, all in one | [wiki](https://github.com/SirTanta/tantasuite-releases/wiki/Home) |
-| GambitsRevamped | [gambits and gear](https://github.com/SirTanta/tantasuite-releases/wiki/Gambits-Revamped) |
-| Squads Revamped | [calling and saved squads](https://github.com/SirTanta/tantasuite-releases/wiki/Squads-Revamped) |
-| Camp Revamped | [a camp for your mates](https://github.com/SirTanta/tantasuite-releases/wiki/Camp-Revamped) |
-| Wayfarers | [other adventurers](https://github.com/SirTanta/tantasuite-releases/wiki/Wayfarers) |
-| AP XI Radar | [a map of what is near](https://github.com/SirTanta/tantasuite-releases/wiki/AP-XI-Radar) |
-| Tactician (TantaTac) | [advice for the monster you fight](https://github.com/SirTanta/tantasuite-releases/wiki/Tactician) |
-| XI AP Radar, the separate program | [xi-radar](https://github.com/SirTanta/xi-radar) |
 
 ## One person
 
