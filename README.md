@@ -2,6 +2,10 @@
 
 **Freedom for your squad: one window in the game, and only the add-ons you want.**
 
+**[Watch the walkthrough video](https://youtu.be/C7bCVevjods)**
+
+[![TantaSuite 0.1.8 walkthrough video](https://img.youtube.com/vi/C7bCVevjods/hqdefault.jpg)](https://youtu.be/C7bCVevjods)
+
 TantaSuite is a free, unofficial box of add-ons for XI Forever Offline **v0.5.0** or **v0.5.7**. Version 0.1.8, an alpha. One small button opens one window, and each add-on you load is a tab in it.
 
 **v0.5.7: do not update past it yet. v0.5.8 is not supported.**
