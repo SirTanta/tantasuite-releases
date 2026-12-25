@@ -1,6 +1,8 @@
 # TantaSuite 0.1.8 (alpha, pre-release)
 
-**Not released. A draft.** For XI Forever Offline **v0.5.0** and **v0.5.7** (not yet tried on a v0.5.7 server). Everything below was tested on v0.5.0, unless it says otherwise.
+**Not released. A draft.** For XI Forever Offline **v0.5.0** and **v0.5.7** (starts on a v0.5.7 server, not yet played there). Everything below was tested on v0.5.0, unless it says otherwise.
+
+**v0.5.7: do not update past it yet. v0.5.8 is not supported.**
 
 > **This is an alpha.** It is for people who like to try things early and know that some of it is unfinished. The setup keeps a copy of every file it changes, and one button takes everything back.
 
@@ -30,7 +32,7 @@ A test server here means the real game server of XI Forever with mates and monst
 ## Not tested, or not seen in the game
 
 - **Nothing of this version was played in the game yet.** How the windows look and feel, and how smooth it is, nobody has seen.
-- **XI Forever v0.5.7: not yet tried on a v0.5.7 server.** I compared the files TantaSuite touches in both versions and fitted what had changed. The offline tests that play with XI Forever's own files pass on both versions.
+- **XI Forever v0.5.7: the server starts with TantaSuite in it, but nothing was played there yet.** I compared the files TantaSuite touches in both versions and fitted what had changed. The offline tests that play with XI Forever's own files pass on both versions.
 - Sneak Attack and Trick Attack at a camp: offline only.
 - A Bard with GambitsRevamped in a camp fight: offline only.
 - Tactician with a real Ollama on your PC.
@@ -133,17 +135,15 @@ This is the first public version. This part is for the few who had the test buil
 - A healer who walked round a wall to see somebody could walk about a second too long.
 - AP XI Radar: the map can be dragged and follows you also where no zone map is there.
 
-## If you move from v0.5.0 to v0.5.7
+## Which version of XI Forever
 
-1. **Make sure you can go back.** Back up the database in the launcher (**SYSTEM**, **GM and testing**, **Back up database now**). Then restart the PC, leave the launcher closed, and copy your whole XI Forever Offline folder. That copy is the only full way back: XI Forever's update changes the database, and my Rollback does not take that back.
-2. **Leave TantaSuite in,** if you have it. You need not remove it or roll it back first.
-3. **Update XI Forever** in its launcher, the game and the server. The launcher takes the newest version. If it offers one newer than v0.5.7, do not update: TantaSuite does not install there.
-4. **Do not press PLAY yet.** Close the launcher and start the setup of TantaSuite 0.1.8. Its first line has to say v0.5.7. Press **Install selected**. If you had 0.1.8 in the game already, press **Repair**: a missing tick is set again.
-5. Start the game.
+**Stay on the version you have.** TantaSuite 0.1.8 installs on v0.5.0 and on v0.5.7, and refuses every other one.
 
-If you want TantaSuite out again after the update, use **Remove everything**. If you ever had my older, separate Gambits Revamped or Wayfarers, **Back to how it was before TantaSuite** is refused after the update: it would switch them on again, and they are made for v0.5.0.
+- **You are on v0.5.0:** stay there for now. The Update button of XI Forever's launcher always takes the newest version, which is v0.5.8 at the moment. I know of no button there that gives you v0.5.7.
+- **You are on v0.5.7:** do not press Update until I say that a newer version works.
+- **You are on v0.5.8 or newer:** please wait for my next version. Do not copy older files over your game: its database would not fit them.
 
-I tried this order on copies of a real game folder, with the server files of v0.5.7: the files only. The launcher's own half, the change of the database, and starting the game there are not tried.
+If you update by accident, take TantaSuite out with **Remove everything** in its setup. If you ever had my older, separate Gambits Revamped or Wayfarers: after an update **Back to how it was before TantaSuite** is refused, because it would switch them on again, and they are made for v0.5.0.
 
 What is different on v0.5.7, with or without TantaSuite: all your mates are New ones, a call and a fall have one timer together, and a fallen mate comes back by itself when the time is up.
 

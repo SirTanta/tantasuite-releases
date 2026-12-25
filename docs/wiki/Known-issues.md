@@ -14,6 +14,12 @@ TantaSuite 0.1.8 is an **alpha**. Please read this before you install. The steps
 | AP XI Radar 0.1.10 | An earlier version, 0.1.2 | It has no server part | Yes |
 | Tactician 0.2.15 | An earlier version: a call-out and mates who speak up | Yes | Yes |
 
+On a test server means the real server of XI Forever v0.5.0 with mates and monsters. On v0.5.7 the server starts with TantaSuite in it, and that is all that has run there: no mate, no fight.
+
+On a test server means the real server of XI Forever v0.5.0 with mates and monsters. On v0.5.7 the server starts with TantaSuite in it, and that is all that has run there: no mate, no fight.
+
+On a test server means the real server of XI Forever v0.5.0 with mates and monsters. On v0.5.7 the server starts with TantaSuite in it, and that is all that has run there: no mate, no fight.
+
 On a test server means the real server of XI Forever v0.5.0 with mates and monsters. On v0.5.7 nothing has run yet: I compared its files and ran the offline tests with them.
 
 On a test server means the real server of XI Forever v0.5.0 with mates and monsters. On v0.5.7 nothing has run yet: I compared its files and ran the offline tests with them.
@@ -32,7 +38,7 @@ The setup was tried on made-up game folders and on copies of a real one. Not eve
 
 ## All add-ons
 
-- Only for XI Forever Offline **v0.5.0** or **v0.5.7** (not yet tried on a v0.5.7 server).
+- Only for XI Forever Offline **v0.5.0** or **v0.5.7** (starts on a v0.5.7 server, not yet played there).
 - Only **New** mates can be taken. Classic mates and Trusts are left alone.
 - If two sessions in a row end within ten minutes of an add-on starting, TantaSuite does not start that add-on by itself the next time. Load it in the window to try again.
 

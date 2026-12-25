@@ -10,7 +10,7 @@ The download is on the [Releases page](https://github.com/SirTanta/tantasuite-re
 
 ## What you need
 
-- **XI Forever Offline v0.5.0 or v0.5.7** (not yet tried on a v0.5.7 server) on Windows, the game and the server of the same version. On any other version Install and Repair stay switched off.
+- **XI Forever Offline v0.5.0 or v0.5.7** (starts on a v0.5.7 server, not yet played there) on Windows, the game and the server of the same version. On any other version Install and Repair stay switched off.
 - The whole TantaSuite ZIP, unpacked.
 - New squad mates, for the add-ons that play mates.
 
@@ -69,10 +69,12 @@ Your settings and your ticks in the launcher stay.
 - **Wayfarers:** run its own Uninstall before you install the one in TantaSuite. Unticking it leaves its server changes in place.
 - **XI Radar:** use the separate program or the Radar in TantaSuite, not both together. See [AP XI Radar](AP-XI-Radar).
 
-## If XI Forever moves from v0.5.0 to v0.5.7
+## Which version of XI Forever
 
-1. Back up the database, as above. XI Forever's update changes it, and my Rollback does not take that back.
-2. Let XI Forever update. The game and the server have to be the same version.
-3. Run my setup once and press **Repair**. The tick in the launcher can be gone after an update; Repair sets it again.
+**Stay on the version you have.** TantaSuite 0.1.8 installs on v0.5.0 and on v0.5.7, and refuses every other one.
 
-Do not move to a version that is not named here: Install and Repair stay switched off then, and only the way back works. See [Rollback and remove](Rollback-and-remove).
+- **You are on v0.5.0:** stay there for now. The Update button of XI Forever's launcher always takes the newest version, which is v0.5.8 at the moment. I know of no button there that gives you v0.5.7.
+- **You are on v0.5.7:** do not press Update until I say that a newer version works.
+- **You are on v0.5.8 or newer:** please wait for my next version. Do not copy older files over your game: its database would not fit them.
+
+If you update by accident, take TantaSuite out with **Remove everything** in its setup. If you ever had my older, separate Gambits Revamped or Wayfarers: after an update **Back to how it was before TantaSuite** is refused, because it would switch them on again, and they are made for v0.5.0.

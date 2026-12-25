@@ -1,6 +1,6 @@
 # AP XI Radar
 
-**A map of what is around you, and a list of what you are hunting.** Version 0.1.10, for XI Forever Offline **v0.5.0** and **v0.5.7** (not yet tried on a v0.5.7 server).
+**A map of what is around you, and a list of what you are hunting.** Version 0.1.10, for XI Forever Offline **v0.5.0** and **v0.5.7** (starts on a v0.5.7 server, not yet played there). **On v0.5.7, do not update past it yet:** this alpha does not install on v0.5.8.
 
 > **This is an alpha.** I have used an earlier test build in my own game. This version, 0.1.10, was tested outside the game only. What it costs in speed has not been measured.
 

@@ -4,7 +4,9 @@
 
 ## 0.1.10 (alpha, not released)
 
-For XI Forever v0.5.0 and v0.5.7 (not yet tried on a v0.5.7 server). With what came in 0.1.3 to 0.1.9. I tested it outside the game only. The monsters, places and names of v0.5.7 are the same as those of v0.5.0.
+For XI Forever v0.5.0 and v0.5.7 (starts on a v0.5.7 server, not yet played there). With what came in 0.1.3 to 0.1.9. I tested it outside the game only. The monsters, places and names of v0.5.7 are the same as those of v0.5.0.
+
+**v0.5.7: do not update past it yet. v0.5.8 is not supported.**
 
 ### Changed since 0.1.2, my last test build
 

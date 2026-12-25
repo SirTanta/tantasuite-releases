@@ -24,7 +24,7 @@ The work itself is built with Claude (Opus and Sonnet 5.6) and directed by me.
 | Planted faults | @FAULTS@ |
 | Install, update and rollback rehearsals | @REHEARSALS@ |
 | Full server test on a test world, XI Forever v0.5.0 | @SERVER@ |
-| Server test on XI Forever v0.5.7 | Not done. I compared the files and ran the offline tests with them |
+| Server test on XI Forever v0.5.7 | In part: the server starts with TantaSuite in it, with no missing name and no new error. Nothing was played there |
 | Side-by-side tests with all add-ons together | @SIDE@ |
 | Independent review by a ChatGPT model (Sol) | @REVIEW@ |
 | Play testing in the game | Not done for this version |

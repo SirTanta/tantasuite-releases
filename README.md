@@ -2,7 +2,9 @@
 
 **Freedom for your squad: one window in the game, and only the add-ons you want.**
 
-TantaSuite is a free, unofficial box of add-ons for XI Forever Offline **v0.5.0** or **v0.5.7** (not yet tried on a v0.5.7 server). Version 0.1.8, an alpha. One small button opens one window, and each add-on you load is a tab in it.
+TantaSuite is a free, unofficial box of add-ons for XI Forever Offline **v0.5.0** or **v0.5.7** (starts on a v0.5.7 server, not yet played there). Version 0.1.8, an alpha. One small button opens one window, and each add-on you load is a tab in it.
+
+**v0.5.7: do not update past it yet. v0.5.8 is not supported.**
 
 > **This is an alpha.** I have used an earlier test build (0.1.7-alpha1) in my own game. This version was tested outside the game only. Everything the setup does can be taken back.
 
@@ -35,7 +37,7 @@ You choose which ones to install.
 
 ## What you need
 
-- XI Forever Offline **v0.5.0** or **v0.5.7** (not yet tried on a v0.5.7 server), both the game and the server, on Windows. The setup does not install on another version.
+- XI Forever Offline **v0.5.0** or **v0.5.7** (starts on a v0.5.7 server, not yet played there), both the game and the server, on Windows. The setup does not install on another version.
 - New squad mates, for the add-ons that play mates. Classic mates and Trusts are left alone.
 
 ## Install

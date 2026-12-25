@@ -4,7 +4,7 @@
 
 XI Radar is not published yet, so there is no download link on this page. When it is, it comes the same two ways described here. You need:
 
-- XI Forever Offline v0.5.0 or v0.5.7 (not yet tried on a v0.5.7 server), with Ashita v4 (the one XI Forever installs).
+- XI Forever Offline v0.5.0 or v0.5.7 (starts on a v0.5.7 server, not yet played there), with Ashita v4 (the one XI Forever installs).
 - For the TantaSuite way, TantaSuite itself. For the alone way, nothing else.
 
 The names the add-on uses from Ashita were looked up, outside the game, in the Ashita that XI Forever v0.5.0 installs, and for an earlier build also for v0.5.1 to v0.5.3. That shows the names exist, not that they behave. The Ashita of v0.5.7 was not looked at yet: TO CONFIRM.
@@ -40,7 +40,7 @@ To have it every time, add the line `/addon load XIRadar` to the script your Ash
 - **TantaSuite:** run the setup again from the newer package. It keeps your settings.
 - **Alone:** type `/addon unload XIRadar`, replace the `XIRadar` folder with the new one, and type `/addon load XIRadar`. Your settings and marks are kept in `config\addons\XIRadar` of Ashita and are not touched.
 
-- **XI Forever itself:** If you move from v0.5.0 to v0.5.7, back up the database of your game first: my Rollback takes back only what TantaSuite changed, not the update of XI Forever. How to do it, step by step, is on the page [Install](Install) of this wiki.
+- **XI Forever itself:** on v0.5.7, do not update past it yet. Update in the XI Forever launcher goes to the newest version. That is v0.5.8 now, and this alpha does not install on it. If you move from v0.5.0 to v0.5.7, back up the database of your game first: my Rollback takes back only what TantaSuite changed, not the update of XI Forever. How to do it, step by step, is on the page [Install](Install) of this wiki.
 
 ## Remove
 
