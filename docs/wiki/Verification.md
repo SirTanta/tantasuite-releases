@@ -26,7 +26,7 @@ The work itself is built with Claude (Opus and Sonnet 5.6) and directed by me.
 | Full server test on a test world, XI Forever v0.5.0 | Passed. All 566 checks in 14 tests, with mates, PNPCs, camps and fights, and the ten minutes with everything loaded. The game's files in this release are the same bytes that were tested |
 | Server test on XI Forever v0.5.7 | In part: the server starts with TantaSuite in it, with no missing name and no new error. Nothing was played there |
 | Side-by-side tests with all add-ons together | Passed, 115 of 115 |
-| Independent review by a ChatGPT model (Sol) | @REVIEW@ |
+| Independent review by a ChatGPT model (Sol) | Passed for exactly this file, on 25 December 2026. Two builds before it were refused: Rollback could leave an older TantaSuite on a version it does not know, and an update that was cut off could not be finished there. Both are fixed |
 | Play testing in the game | Not done for this version |
 
 A step without a result is not a pass. What was tried with earlier versions is on the page [Known issues](Known-issues).
