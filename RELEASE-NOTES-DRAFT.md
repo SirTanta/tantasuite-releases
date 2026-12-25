@@ -25,7 +25,7 @@ The box and the setup:
 - "Back to how it was before TantaSuite" takes back all changes at once, after one yes.
 - If the power goes off in the middle of an install, you can start the install again. It puts everything back first and then installs.
 - Loading an add-on switches off the add-on that does the same job, for example XI Forever's own Gambits. It is switched on again when you unload mine, in safe mode and when TantaSuite ends. TO CONFIRM in the game.
-- Ask for a spell in party chat ("can i get a regen?") and the mate who can cast it does so, or says why not. TO CONFIRM after the server test.
+- Ask for a spell in party chat ("can i get a regen?") and the mate who can cast it does so, or says why not. A spell you switched OFF for a mate stays off, also when you ask. TO CONFIRM after the server test.
 - What you press in the window reaches the server more surely, because the lines are sent with a little more room between them.
 - Each tab keeps its own window size. A padlock, or `/suite lock`, keeps a window where it is.
 - `/suite load` and `/suite unload` with the name of an add-on do the same as its buttons.

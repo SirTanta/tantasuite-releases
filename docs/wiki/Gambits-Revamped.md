@@ -27,7 +27,7 @@ GIF: gambits-activate.gif, activating the squad and stopping again
 - The mates you picked are picked again after a login.
 - With [Tactician](Tactician) loaded, it can offer lines for the monster you fight. They are not saved in your list.
 
-You can also ask in party chat, for example "can i get a regen?". The mate who can cast it does so, or says why not. TO CONFIRM after the server test.
+You can also ask in party chat, for example "can i get a regen?". The mate who can cast it does so, or says why not. If you switched that spell OFF for a mate, that mate does not cast it, also when you ask: another mate does, or you are told that it is switched off. TO CONFIRM after the server test.
 
 XI Forever goes on doing the rest for a mate: joining the fight, resting and food, unless a line of yours says otherwise.
 

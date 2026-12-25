@@ -95,4 +95,5 @@ GIF: chat-ask-a-spell.gif, asking for a Regen, and the mate who casts it
 |---|---|---|
 | **"can i get a regen?"** | The mate who can cast it does so, also while Gambits or another add-on plays that mate. | Not this version. TO CONFIRM after the server test |
 | **"mira haste me"** | Begin with a name to ask that one mate. | Not this version. TO CONFIRM after the server test |
+| **Off stays off** | A spell you switched OFF for a mate in Gambits is not cast by that mate, also when you ask for it. Another mate does it, or you are told that it is switched off. | Not this version. TO CONFIRM after the server test |
 | **Why not** | If nobody can just now, the mate says why: not enough MP, not ready yet, too far away, silenced. | Not this version. TO CONFIRM after the server test |
