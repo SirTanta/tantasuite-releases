@@ -2,19 +2,17 @@
 
 **Freedom for your squad: one window in the game, and only the add-ons you want.**
 
-TantaSuite is a free, unofficial box of add-ons for XI Forever Offline **v0.5.0** or **v0.5.7** (TantaSuite 0.1.8 was tried there in the game only briefly). Version 0.1.8, an alpha. One small button opens one window, and each add-on you load is a tab in it.
+TantaSuite is a free, unofficial box of add-ons for XI Forever Offline **v0.5.0** or **v0.5.7**. Version 0.1.8, an alpha. One small button opens one window, and each add-on you load is a tab in it.
 
 **v0.5.7: do not update past it yet. v0.5.8 is not supported.**
 
-> **This is an alpha.** I have used an earlier test build (0.1.7-alpha1) in my own game. I have tried TantaSuite 0.1.8 in the game only briefly, on v0.5.7. The setup keeps a copy of what it changes. How to go back, and when it refuses that: [Rollback and remove](https://github.com/SirTanta/tantasuite-releases/wiki/Rollback-and-remove).
+> **This is an alpha.** I have used an earlier test build (0.1.7-alpha1) in my own game. The setup keeps a copy of what it changes. How to go back, and when it refuses that: [Rollback and remove](https://github.com/SirTanta/tantasuite-releases/wiki/Rollback-and-remove).
 
 **What ran where.** XI Forever v0.5.0: on a test server, with mates and fights, without the game's window. v0.5.7: the files were compared, the offline tests ran with them, and the server was started with TantaSuite in it. I have tried TantaSuite 0.1.8 in the game only briefly, on v0.5.7.
 
 ![A drawing with made-up mates, not a screenshot: the button, the tabs, and Camp popped out and put back.](docs/wiki/media/window-tabs.gif)
 
 *A drawing with made-up mates, not a screenshot: the button, the tabs, and Camp popped out and put back.*
-
-**Download:** TantaSuite, all in one, on the [Releases page](https://github.com/SirTanta/tantasuite-releases/releases).
 
 ## TantaSuite, all in one, and every add-on
 
@@ -37,22 +35,9 @@ TantaSuite is one window inside the game with add-ons as tabs. They help you pla
 
 TantaSuite started because I play XI Forever Offline and wanted to do my own thing, with the freedom and flexibility to build the squad play I had in mind: mates that stand where they should, chain skillchains, sing the right songs and answer when you talk to them, all from one window. I build for my own play first and share it with anyone who wants the same.
 
-## What is in it
-
-You choose which ones to install.
-
-| Add-on | Version | What it is for |
-|---|---|---|
-| [Gambits Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Gambits-Revamped) | 0.2.19 | Tell each mate what to do and when. Gear sets are in here too. |
-| [Squads Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Squads-Revamped) | 0.1.4a | Call, dismiss, recall, and saved squads. |
-| [Camp Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Camp-Revamped) | 0.1.9 | Pick a spot. Your mates hold it, pull, fight and rest. |
-| [Wayfarers](https://github.com/SirTanta/tantasuite-releases/wiki/Wayfarers) (preview) | 0.1.8 | Meet the other adventurers of your world and ask them along. |
-| [AP XI Radar](https://github.com/SirTanta/tantasuite-releases/wiki/AP-XI-Radar) | 0.1.10 | Nearby monsters, hunts, timers and spawn alerts. |
-| [Tactician](https://github.com/SirTanta/tantasuite-releases/wiki/Tactician) (TantaTac) | 0.2.15 | What a monster is weak to, and lines to match. |
-
 ## What you need
 
-- XI Forever Offline **v0.5.0** or **v0.5.7** (TantaSuite 0.1.8 was tried there in the game only briefly), both the game and the server, on Windows. The setup does not install on another version.
+- XI Forever Offline **v0.5.0** or **v0.5.7**, both the game and the server, on Windows. The setup does not install on another version.
 - New squad mates, for the add-ons that play mates. Classic mates and Trusts are left alone.
 
 ## Install
@@ -84,7 +69,7 @@ More: [Rollback and remove](https://github.com/SirTanta/tantasuite-releases/wiki
 - Only for XI Forever Offline v0.5.0 and v0.5.7. Update and Repair in the launcher move the game to its newest version, and TantaSuite does not install there.
 - Only New mates can be taken.
 - The setup changes no program file of XI Forever. After your yes it writes ticks and start lines in the launcher's lists. The ways back take them out again.
-- I have tried TantaSuite 0.1.8 in the game only briefly, on v0.5.7. Expect rough edges.
+- Expect rough edges.
 
 More: [Known issues](https://github.com/SirTanta/tantasuite-releases/wiki/Known-issues).
 
