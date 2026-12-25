@@ -16,7 +16,7 @@ TantaSuite 0.1.7 is an **alpha**. Please read this before you install. The steps
 
 The versions in this release were tested outside the game only. "Offline" means with a stand-in for the game. It does not show how things look, feel or perform when you play. **TO CONFIRM:** update this table after the last test runs.
 
-In the build before this one, only Gambits with one healer was cleared for play. Everything newer needs testing.
+This version has not been played in the game yet, so expect rough edges.
 
 The setup was tried on made-up game folders. Not every job has been played.
 
