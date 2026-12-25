@@ -6,39 +6,65 @@ For XI Forever Offline v0.5.0. **Not released.** TO CONFIRM: date and SHA-256 of
 
 > **This is an alpha.** I have used an earlier test build (0.1.7-alpha1) in my own game. This version was tested outside the game only.
 
-## What is in it
+## What TantaSuite does
 
-- **Gambits Revamped 0.2.14:** tell each mate what to do and when. The gear sets are in here too.
-- **Squads Revamped 0.1.4:** call, dismiss, recall, and saved squads.
-- **Camp Revamped 0.1.4:** your mates hold a spot, pull, fight and rest.
-- **Wayfarers 0.1.6 (preview):** meet the other adventurers of your world and ask them along.
-- **AP XI Radar 0.1.5:** nearby monsters, zone maps, hunts and spawn alerts.
-- **Tactician 0.2.6 (TantaTac):** what a monster is weak to, and lines to match.
+This is the first public release, so this part describes everything. The part after it says what changed since the test builds.
 
-## What is new
+**The setup**
+- One window with an ON or OFF switch for each add-on. **Install selected** installs, updates or removes until the game matches your switches. It checks its files afterwards and can open the launcher.
+- **Rollback** takes back the last change, **Back to how it was before TantaSuite** takes back all of them after one yes. **Repair**, **Check** and **Remove** are there too.
+- It changes no program file of XI Forever. After your yes it writes ticks and start lines in the launcher's lists. Your settings and lists stay.
+- It finds older, separate versions of my add-ons, switches them off if you want, and on again when you go back.
 
-The box and the setup:
+**The window**
+- One small button opens one window. Each add-on you load is a tab. A tab can be popped out into a window of its own, and each tab keeps its size.
+- The **Add-ons** page loads and unloads add-ons and remembers your list. `/suite load` and `/suite unload` with a name do the same.
+- **Safe mode** or `/suite safe` unloads everything at once and gives your mates back to XI Forever. Your list is kept.
+- Eight themes, text size, spacing, see-through, the game's own font, and **Reduce motion**. A padlock keeps a window where it is.
+- The squad bar shows your mates as portraits with job and level.
 
-- The setup window is compact: one row for each add-on with an ON or OFF switch.
-- TantaSuite_Core and each add-on you choose have their own entry under OPTIONS, Addons in the launcher. An update keeps your ticks.
-- Setup checks the files after an install and can then open XI Forever from the same window.
-- "Back to how it was before TantaSuite" takes back all changes at once, after one yes.
-- If the power goes off in the middle of an install, you can start the install again. It puts everything back first and then installs.
-- Loading an add-on switches off the add-on that does the same job, for example XI Forever's own Gambits. It is switched on again when you unload mine, in safe mode and when TantaSuite ends. TO CONFIRM in the game.
-- Ask for a spell in party chat ("can i get a regen?") and the mate who can cast it does so, or says why not. A spell you switched OFF for a mate stays off, also when you ask. TO CONFIRM after the server test.
-- What you press in the window reaches the server more surely, because the lines are sent with a little more room between them.
-- Each tab keeps its own window size. A padlock, or `/suite lock`, keeps a window where it is.
-- `/suite load` and `/suite unload` with the name of an add-on do the same as its buttons.
-- If two sessions in a row end within ten minutes of an add-on starting, TantaSuite does not start that add-on by itself the next time.
+**In the background**
+- Add-ons can share a mate: one walks, another one acts. What no add-on does stays with XI Forever.
+- When an add-on has trouble with one mate, only that mate goes back to XI Forever, and TantaSuite says so.
+- When two sessions in a row end within ten minutes of an add-on starting, TantaSuite does not start that add-on by itself the next time.
+- Loading an add-on switches off the one that does the same job, for example XI Forever's own Gambits, and switches it on again when you unload mine.
+- Ask for a spell in party chat ("can i get a regen?", "haste all", "mira haste me"). The mate who can cast it does so, or says why not.
 
-The add-ons:
+**The add-ons.** Each has complete notes of its own.
+- **[Gambits Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Gambits-Revamped) 0.2.15:** tell each mate what to do and when, one line at a time, for spells, songs, abilities, weapon skills, medicine and places to stand. Every line has its own switch, and OFF means never. The **Gear** tab wears sets for you. Gear changes numbers only, never the look.
+- **[Squads Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Squads-Revamped) 0.1.4:** call, dismiss and recall your mates, saved squads, a profile for each mate, Attack my target and Stop, bot players into your squad, and job changes.
+- **[Camp Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Camp-Revamped) 0.1.6:** pick a spot. Your mates hold it, pull what you ticked, fight there, and rest between fights.
+- **[Wayfarers](https://github.com/SirTanta/tantasuite-releases/wiki/Wayfarers) 0.1.6 (preview):** find the PNPCs of your world, let them join you, fill a party or an alliance, and give orders and waymarks.
+- **[AP XI Radar](https://github.com/SirTanta/tantasuite-releases/wiki/AP-XI-Radar) 0.1.5:** a map of what is around you, a hunt list with respawn times, alerts, and a radar over the game.
+- **[Tactician](https://github.com/SirTanta/tantasuite-releases/wiki/Tactician) 0.2.6 (TantaTac in the setup):** what a monster is weak to, lines for Gambits to match, skillchains, camps for your level, and mates who answer in party chat.
 
-- **Gambits:** a fighter's place is never farther out than the game lets them hit from. When another add-on has the walking of a mate, Gambits says so.
-- **Squads:** Attack my target and Stop, the order of "Call all", add a bot player, change a mate's jobs. TO CONFIRM after the server test. While Squads is loaded, XI Forever's own Call and Dismiss say that Squads does this now.
-- **Camp:** mates take the places their gambits give them and stay on them, tick several kinds of monster to pull, and your mates as portraits.
-- **Wayfarers:** the Party Finder puts the PNPCs nearest to your level first. "Fill my alliance" looks in the whole world and asks what you want them for.
-- **AP XI Radar:** larger words over the game, and the radar stays behind open windows.
-- **Tactician:** people around you can answer in /say, off at first. Call-outs name two of your mates. The first page names what is switched off.
+## New and changed since the test build 0.1.7-alpha1
+
+**New**
+- Ask for a spell in party chat, also while my add-ons play your mates. "haste all" waits for the spell to be ready again and reaches everybody. A mate who has fallen or sleeps is passed over for one who can.
+- Squads: **Attack my target**, **Stop**, the order of **Call all**, **Add a bot player**, **Change job**.
+- What TantaSuite switched off comes back when you unload my add-on, in safe mode, and when TantaSuite ends. What you had switched off yourself stays off.
+- An add-on can leave the levels out of the squad bar. They stand in the tooltip then.
+- Camp takes several kinds of monster to pull, and shows your mates as portraits.
+- Wayfarers: **Fill my alliance** also asks PNPCs in other areas, and asks what you want them for.
+- Radar: larger words over the game. It stays behind open windows.
+- Tactician: people around you can answer in /say, off at first.
+
+**Changed**
+- A spell you switched OFF for a mate stays off, also when you ask for it in party chat. Another mate casts it, or you are told that it is switched off.
+- While Squads is loaded, XI Forever's own Call and Dismiss say that Squads does this now. The rest of its menu works, and all of it is back when you unload Squads.
+- A Thief comes up to about one yalm nearer at very small monsters, and behind the tank for Trick Attack, to be in reach.
+- Tactician puts no line into Gambits before you press **Use these**.
+
+**Fixed**
+- After a fight with Gambits, healers and mages could stay behind when you walked off.
+- At a camp, a mate placed by a gambit stepped back and forth and kept putting the weapon away.
+- Lines from the window to the server were lost when several add-ons were busy, so a press could do nothing.
+- When the power went off while the setup wrote a file, the install could not always be started again.
+- Unloading an add-on right after loading it could leave XI Forever's own add-on off.
+- Wayfarers said a wrong number while an alliance was still filling up.
+
+**Not tried yet.** Nothing of this version was played in the game. Sneak Attack and Trick Attack at a camp, and changing area or logging out while PNPCs are on their way to you, were not tried on a test server either.
 
 ## Known limits
 
