@@ -18,6 +18,14 @@ TantaSuite is a free, unofficial box of add-ons for XI Forever Offline **v0.5.0*
 
 *A drawing with made-up mates, not a screenshot: the button, the tabs, and Camp popped out and put back.*
 
+## Supported XI Forever versions
+
+| XI Forever | TantaSuite 0.1.8 |
+|---|---|
+| v0.5.0 | ✅ Supported |
+| v0.5.7 | ✅ Supported |
+| v0.5.8 | ⏳ Coming. Don't update yet |
+
 ## TantaSuite, all in one, and every add-on
 
 **[Download TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases/releases).** One file with all six add-ons, and you choose which ones you install. Its page: [TantaSuite](https://github.com/SirTanta/tantasuite-releases). Help for all of it: [the wiki](https://github.com/SirTanta/tantasuite-releases/wiki).
