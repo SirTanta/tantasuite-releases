@@ -4,7 +4,11 @@
 
 ## Where it comes from
 
-GambitsRevamped started from **Gambits**, XI Forever Offline's own add-on (version 0.2.2). The window, the job tabs, and Export and Import began there, and its authors keep their rights to them. The rules for what a mate can do are partly taken from the XI Forever Offline server. Four colour themes come from **FFXIPort** by wildthing. I rebuilt and extended it: many more conditions, places to stand, gear sets, and its place in TantaSuite.
+GambitsRevamped started from **Gambits**, XI Forever Offline's own add-on (version 0.2.2). The window, the job tabs, and Export and Import began there, and its authors keep their rights to them. The squad mates themselves are the work of the XI Forever Offline team. The rules for what a mate can do are partly code from their server, and the game data behind the lists was read from its files. Gear for mates follows XI Forever's own gear sets: the moments and their words, the rules for pieces that do not go together, and which stats count. That server stands on **[Phoenix](https://github.com/phoenixffxi/Phoenix)**, and Phoenix on **[LandSandBoat](https://github.com/LandSandBoat/server)**. Four colour themes come from **FFXIPort** by wildthing.
+
+I rebuilt and extended it. My part: many more conditions and actions, places to stand, skillchains between mates, gear sets and rules for your own character, and its place in TantaSuite. Thank you to all of them. The XI Forever Offline team did not make GambitsRevamped and does not support it: please bring problems with it to me, not to them. The full list is in [LICENSE-AND-CREDITS](https://github.com/SirTanta/gambits-revamped-releases/blob/main/LICENSE-AND-CREDITS.md).
+
+GambitsRevamped is a part of **[TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases)** (not public yet).
 
 The full list: [licence and credits](https://github.com/SirTanta/tantasuite-releases/blob/main/LICENSE-AND-CREDITS.md).
 

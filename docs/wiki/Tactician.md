@@ -4,7 +4,7 @@
 
 ## Where it comes from
 
-Tactician builds on **GambitsRevamped**, and so on XI Forever Offline's Gambits. What it knows about monsters, weapon skills and skillchains was read from the files of the **XI Forever Offline** server, which stands on Phoenix and LandSandBoat. The way mates pick up a line in party chat follows XI Forever's own. The advice and the pages are mine.
+Tactician reads the files of the **XI Forever Offline** server, which stands on Phoenix and LandSandBoat: monsters, weapon skills, skillchains, spells, camps, missions and quests. How it reads a line in party chat is partly code and word lists from theirs, changed by me, and several of its rules follow theirs. The camps go back to levelling guides that players wrote. Its lines run in **GambitsRevamped**, which started from XI Forever's Gambits. How the lines are chosen, the pages and the written answers are mine.
 
 The full list: [licence and credits](https://github.com/SirTanta/tantasuite-releases/blob/main/LICENSE-AND-CREDITS.md).
 

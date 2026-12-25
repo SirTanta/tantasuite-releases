@@ -55,9 +55,30 @@ If you had XI Forever's own Gambits in your start list: mine and theirs cannot r
 
 Take one, get it to do one thing, then look at the next. This order works well:
 
-### gambitsrevamped
+### GambitsRevamped: one spell that a mate casts by your list
 
-TO CONFIRM: this part is being written.
+You need a White Mage among your squad mates, and an easy monster. A gambit is one line of a list: who, when, and what to do. The lists are ready, you write nothing today.
+
+1. Press the small **TantaSuite** button, or type `/suite`. Choose the tab **Gambits**. No such tab? Open **+ Add-ons** and press **Load** beside GambitsRevamped.
+   *A question stands on top: "Turn on the default gambits?" Press **Yes, choose the defaults**. Nothing starts yet.*
+2. Call your squad as you always do.
+   *Every mate has a small picture. Under it stands **Ready**: XI Forever still plays that mate.*
+3. Press **Activate Gambits Revamped**.
+   *At the bottom stands "Activating...". Then every picture says **Active**. This can take some seconds.*
+4. Fight the easy monster, and let it hurt you a little.
+   *When your HP is low enough for a line of the list, your White Mage cures you.*
+5. Click the picture of your White Mage, then press **Status**.
+   *"Last acted" names the line that did it, for example "Emergency Cure".*
+
+That was your first gambit. Your own character is never moved, and nothing acts for you until you switch that on yourself.
+
+![Ready, Activate, Active, and the line that acted](media/gambits-first-time.gif)
+
+*A drawing with made-up mates, not a picture from the game.*
+
+**No cure comes?** Does the picture say **Active**? Is there enough MP? **Status** also says why a line did not act.
+
+**To stop it:** press **Deactivate Gambits Revamped**, or **Stop** for one mate. In a hurry, type `/suite safe`. XI Forever plays your mates again.
 
 ### Squads: call your squad, and send it home
 

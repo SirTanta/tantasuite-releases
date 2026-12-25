@@ -1,59 +1,81 @@
 # AP XI Radar
 
-**A map of what is around you, and a list of what you are hunting.** Version 0.1.7 in TantaSuite 0.1.7.
+**A map of what is around you, and a list of what you are hunting.** Version 0.1.9, for XI Forever Offline **v0.5.0** and **v0.5.7 (TO CONFIRM)**.
+
+> **This is an alpha.** I have used an earlier test build in my own game. This version, 0.1.9, was tested outside the game only. What it costs in speed has not been measured.
+
+![The Map screen: near you, closer, the whole zone, and back](media/radar-map.gif)
+
+*A drawing with an invented island and made-up people and places, not a picture from the game.*
+
+## What it is
+
+AP XI Radar draws a map of what is around you inside the game, and keeps a list of what you are hunting. It shows monsters, notorious monsters (NMs), NPCs, players, doors and chests near you, tells you when something you watch for appears, and counts down to the next respawn. It only looks: it never moves you, targets anything or attacks.
+
+It runs as a tab of TantaSuite, or alone as the Ashita add-on `XIRadar`, from the same folder. The desktop program [XI AP Radar](https://github.com/SirTanta/xi-radar) is a product of its own with its own window. These pages are about the add-on.
+
+It is one of the add-ons of [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases) (not public yet).
 
 ## Where it comes from
 
-AP XI Radar follows **AP Radar** by **Apnea**, which showed players the way for many years. The map calibration and part of the list of notorious monsters come from AP Radar 3; the numbers are the work of Apnea and of the players who measured the maps. The other tables were made from the data of the XI Forever Offline server. This add-on is not made by Apnea and has no tie to Apnea. My part is the add-on itself. There are no map pictures in it.
+AP XI Radar follows **AP Radar** by **Apnea**. It began as a replacement for AP Radar 3 and keeps its spirit and many of its features. Where a map picture belongs in the world, and part of the list of notorious monsters, come from AP Radar 3. Its map numbers name themselves the **map.ini community edition** and point to the FFXIclopedia page of **Themanii**. Thank you to Apnea, to the makers of that edition and to the players who measured the maps by hand.
 
-The full list: [licence and credits](https://github.com/SirTanta/tantasuite-releases/blob/main/LICENSE-AND-CREDITS.md).
+Monsters, levels, respawn times, placeholders and objects were read from the data of the **XI Forever Offline** server, which stands on **[Phoenix](https://github.com/phoenixffxi/Phoenix)**, and Phoenix on **[LandSandBoat](https://github.com/LandSandBoat/server)**. The optional sharper maps are by the **[Remapster project](https://github.com/AkadenTK/remapster_maps)**, CC BY-SA 4.0. They are not included, and neither is any other map picture. **Ashita**, by atom0s and the Ashita team, runs the add-on.
 
-Radar only looks. It never moves you, targets anything or attacks.
+My part is the add-on itself. Thank you to all of them. None of them made it or supports it: please bring problems with it to me.
 
-> I have used an earlier version (0.1.2) in my own game. This version was tested outside the game only. What it costs in speed has not been measured.
+## Why
 
-![A drawing with an invented map, not a screenshot: the map around you, then the whole zone.](media/radar-map.gif)
+I play XI Forever Offline myself and just wanted to do my own thing and have the freedom and flexibility to do it: see what is around me, and hunt what I like, without leaving the game.
 
-*A drawing with an invented map, not a screenshot: the map around you, then the whole zone.*
+## Start here
 
-## First steps
-
-1. Load **AP XI Radar** in the TantaSuite window. The map opens on you.
-2. Zoom with the mouse wheel. Press **Whole zone** or **Near me** to switch.
-3. Open **Hunt** and click a monster to hunt it.
-4. If you want the small radar over the game, open **Overlay** and tick it. It is off at first.
-
-## What it does
-
-- **Map:** monsters, notorious monsters, NPCs, players, doors and chests around you. Set your own markers and a flag with a right click.
-- **Map window:** the map in a window of its own, when you tick it.
-- **Hunt:** what is up now, placeholders, times of death and respawn timers.
-- **NM list:** the names Radar treats as notorious. Add your own.
-- **Alerts:** a flash, a sound and a line when something you watch for appears.
-- **Undo** beside the answer brings back what a press threw away.
-
-| Key | What it does |
+| Page | What is in it |
 |---|---|
-| M or Ctrl+Alt+M | Opens the map |
-| Ctrl+Alt+H | Opens the hunt list |
-| Ctrl+Alt+O | Radar over the game on or off |
-| Ctrl+Alt+T | Marks or unmarks your target |
-| Ctrl+Alt+K | Puts the radar over the game back |
+| [Install](AP-XI-Radar-Install) | With the TantaSuite setup, or alone. Update and remove. |
+| [Using it](AP-XI-Radar-Using-it) | The map, the Hunt list, the NM list, the radar over the game, markers. |
+| [Settings](AP-XI-Radar-Settings) | Every page and every option you see. |
+| [Keys and commands](AP-XI-Radar-Keys-and-commands) | The keys, what they open, and `/xiradar`. |
+| [Map pictures](AP-XI-Radar-Map-pictures) | Why none are included, and where to put them. |
+| [Troubleshooting](AP-XI-Radar-Troubleshooting) | What a message means and what to do. |
+| [Coming from an older Radar](AP-XI-Radar-Coming-from-an-older-Radar) | The older add-on and the separate program. |
+| [Changes](AP-XI-Radar-Changes) | What changed, version by version. |
 
-You can change every key under **Settings**, **Keys**. `/xiradar help` lists the commands in chat.
+## Good to know
 
-## Map pictures are not included
+- No map pictures are included. They belong to the game and to their authors. Without them you still see every monster as a dot.
+- Levels, respawn times and placeholders are those of XI Forever v0.5.0. They are the same in v0.5.7.
+- Dynamis shows no placeholders.
+- Use this or the desktop program XI AP Radar, not both together. Both draw a radar over the game and use the same keys.
+- The **How to use** button in Settings opens a page that is not public yet.
 
-They belong to the game and to their authors. Without them you still see every monster as a dot. If the folder of the separate XI Radar program stands beside your XI Forever Offline folder, Radar reads the maps in it. You can also name your own folder under **Settings**, **On the map**, **Standard maps folder**.
+## How each release is checked
 
-## The separate program
+1. Offline tests.
+2. Planted faults that the tests must catch.
+3. Install, update and rollback rehearsals.
+4. A full server test on a test world.
+5. Side-by-side tests with all add-ons together.
+6. An independent review.
+7. Then play testing in the game.
 
-XI Radar is also a separate desktop program: [xi-radar](https://github.com/SirTanta/xi-radar). It is another product. Use the program or the Radar in TantaSuite, not both together. The first time you load Radar in TantaSuite it takes over your older hunts, marks and settings. The older files are not changed.
+What this version has really passed is on the page [Verification](Verification) of this wiki. Not every step is done for it yet.
 
-## Credits
+## Part of TantaSuite
 
-AP XI Radar is a fan project built on the ideas of **AP Radar** by **Apnea**, whose map calibration it uses. It is not made by or affiliated with Apnea or Square Enix. The optional Remapster maps are by the [Remapster project](https://github.com/AkadenTK/remapster_maps), CC BY-SA 4.0.
+- [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases) (not public yet)
+- [The first page of this wiki](Home)
 
-## More
+## One person
 
-This page is a summary. AP XI Radar gets pages of its own with every button, setting and key. They are not public yet. TO CONFIRM: their address.
+My goal is fewer, more careful updates that don't break your game, so you rarely need Rollback. It's there if you do.
+
+TantaSuite is a one-person project. That's why updates come only on the 1st and 15th of each month. A fix for a crash may come in between.
+
+## Credit and licence
+
+I am SirTanta. It is not made or supported by the XI Forever team or by Square Enix. Please do not send problems with it to them.
+
+It is not made by or affiliated with Apnea. Whose work it stands on is at the top, under **Where it comes from**.
+
+Free software under the GPL-3.0. Final Fantasy XI belongs to Square Enix. This is an unofficial fan project.
