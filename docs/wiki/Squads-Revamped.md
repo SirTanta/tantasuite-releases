@@ -38,7 +38,7 @@ No mates yet? Make one in chat: `!squad new Bob WAR`
 - A preset in a full party swaps one mate for each click. Changing all five takes five clicks.
 - A preset sends nobody home during a fight.
 - XI Forever's call timer counts. Under **Limits** you can switch it off for calls you make in this tab. Iron, Steel and Silver characters always keep their limits.
-- While Gambits runs a mate, Squads does not walk that mate.
+- While GambitsRevamped runs a mate, Squads does not walk that mate.
 - While Squads is loaded, XI Forever's own Call and Dismiss answer that Squads does this now. They stay open for Classic mates and Trusts, and all of it is back when you unload Squads.
 - Presets of the older, separate Squads Revamped are not brought over.
 

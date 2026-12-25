@@ -48,7 +48,7 @@ If this is cut off, for example by a power cut, start the setup again. It says w
 
 - Settings and lists you made since the install are not lost. They stay, or go into the folder `tantasuite-installed\kept`. The setup says which.
 - Your settings are in `Ashita\config\addons\TantaSuite`.
-- Your older Gambits lists in `Ashita\config\addons\GambitsRevamped` are not deleted by any button of the setup.
+- Your older GambitsRevamped lists in `Ashita\config\addons\GambitsRevamped` are not deleted by any button of the setup.
 
 ## Remove one add-on
 

@@ -36,7 +36,7 @@ This is the first public release, so this part describes everything. The part af
 - **[Camp Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Camp-Revamped) 0.1.8:** pick a spot. Your mates hold it, pull what you ticked, fight there, and rest between fights.
 - **[Wayfarers](https://github.com/SirTanta/tantasuite-releases/wiki/Wayfarers) 0.1.7 (preview):** find the PNPCs of your world, let them join you, fill a party or an alliance, and give orders and waymarks.
 - **[AP XI Radar](https://github.com/SirTanta/tantasuite-releases/wiki/AP-XI-Radar) 0.1.6:** a map of what is around you, a hunt list with respawn times, alerts, and a radar over the game.
-- **[Tactician](https://github.com/SirTanta/tantasuite-releases/wiki/Tactician) 0.2.10 (TantaTac in the setup):** what a monster is weak to, lines for Gambits to match, skillchains, camps for your level, and mates who answer in party chat.
+- **[Tactician](https://github.com/SirTanta/tantasuite-releases/wiki/Tactician) 0.2.10 (TantaTac in the setup):** what a monster is weak to, lines for GambitsRevamped to match, skillchains, camps for your level, and mates who answer in party chat.
 
 ## New and changed since the test build 0.1.7-alpha1
 
@@ -54,10 +54,10 @@ This is the first public release, so this part describes everything. The part af
 - A spell you switched OFF for a mate stays off, also when you ask for it in party chat. Another mate casts it, or you are told that it is switched off.
 - While Squads is loaded, XI Forever's own Call and Dismiss say that Squads does this now. The rest of its menu works, and all of it is back when you unload Squads.
 - A Thief comes up to about one yalm nearer at very small monsters, and behind the tank for Trick Attack, to be in reach.
-- Tactician puts no line into Gambits before you press **Use these**.
+- Tactician puts no line into GambitsRevamped before you press **Use these**.
 
 **Fixed**
-- After a fight with Gambits, healers and mages could stay behind when you walked off.
+- After a fight with GambitsRevamped, healers and mages could stay behind when you walked off.
 - At a camp, a mate placed by a gambit stepped back and forth and kept putting the weapon away.
 - Lines from the window to the server were lost when several add-ons were busy, so a press could do nothing.
 - When the power went off while the setup wrote a file, the install could not always be started again.
@@ -80,7 +80,7 @@ This is the first public release, so this part describes everything. The part af
 - Tactician: your mates answer with written lines only. No online chat service can be connected, and there is no key to enter.
 - AP XI Radar: no map pictures are included.
 - Not every job has been played.
-- Gambits: after **Recall all**, the Gambits tab can say in red that there are no gambits for a mate's job, until that mate is back. It is only the sentence: nothing is lost. I will fix it in the next version.
+- GambitsRevamped: after **Recall all**, the tab of GambitsRevamped can say in red that there are no gambits for a mate's job, until that mate is back. It is only the sentence: nothing is lost. I will fix it in the next version.
 - Before you change a mate's job: if you have not unlocked the mate's present job yourself, the mate cannot go back to it until you have. That is XI Forever's rule.
 
 More: [Known issues](https://github.com/SirTanta/tantasuite-releases/wiki/Known-issues).

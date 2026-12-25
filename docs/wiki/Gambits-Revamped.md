@@ -12,18 +12,18 @@ A gambit is one line: a target, a condition and an action, such as "Ally under 5
 
 ## First steps
 
-1. Load **Gambits** in the TantaSuite window.
+1. Load **GambitsRevamped** in the TantaSuite window. It is called **Gambits** there.
 2. Pick a mate in the bar at the top.
 3. Look at the list. Ready-made lists come with every job.
 4. Press **Activate**. From then on the lines decide what that mate casts and uses, and when.
-5. Press **Stop** or **Deactivate Gambits Revamped**, or unload Gambits, and XI Forever plays the mate again. This also works in a fight.
+5. Press **Stop** or **Deactivate Gambits Revamped**, or unload GambitsRevamped, and XI Forever plays the mate again. This also works in a fight.
 
 ## What it does
 
 - Every gambit has its own switch. **OFF means never.**
 - Lines for spells, songs, abilities, weapon skills and medicine.
 - Lines that place a mate, for example behind the foe or in the caster line. Pull lines are there but have not been tested.
-- When another add-on, such as Camp, has the walking of a mate, Gambits says so.
+- When another add-on, such as Camp, has the walking of a mate, GambitsRevamped says so.
 - A New mate with no line about where to stand keeps the distance of the job in a fight.
 - **Import from XI Forever** brings one of your own Rule Sets, or a share code, in as a new list with every gambit OFF.
 - The mates you picked are picked again after a login.
@@ -35,7 +35,7 @@ XI Forever goes on doing the rest for a mate: joining the fight, resting and foo
 
 ## Gear
 
-The **Gear** tab is part of Gambits. There is no separate Gear add-on to install.
+The **Gear** tab is part of GambitsRevamped. There is no separate Gear add-on to install.
 
 - Sets for the right moment, with a piece picker, search and details.
 - Gear of your **mates** changes stats only, never how they look. Weapons, set bonuses, augments and max HP and MP do not change.

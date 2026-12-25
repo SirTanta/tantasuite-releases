@@ -33,7 +33,7 @@ If the power goes off in the middle of an install, start the setup again and do 
 
 - A tick in the launcher asks TantaSuite to load that add-on when the game starts.
 - To load or unload one yourself, open **+ Add-ons** in the window (it can show as a plain **+**) and press **Load** or **Unload**.
-- An add-on that is loaded still waits for you. In Gambits you press Activate, in Camp you set a camp, and so on.
+- An add-on that is loaded still waits for you. In GambitsRevamped you press Activate, in Camp you set a camp, and so on.
 
 | Command | What it does |
 |---|---|
@@ -55,7 +55,8 @@ Your settings and your ticks in the launcher stay.
 ## If you have a separate, older version
 
 - **Gambits Revamped:** if it still starts with the server, switch it off first. Open **Older add-ons** in the setup and press **Switch it off...**. It shows first what it does. Your lists are copied, and the old ones stay where they are.
-- **Do not delete** `Ashita\config\addons\GambitsRevamped`. Your Gambits lists are in it.
+- While GambitsRevamped is installed, the setup takes XI Forever's own Gambits out of the launcher's start list. Rollback and Remove put it back.
+- **Do not delete** `Ashita\config\addons\GambitsRevamped`. Your GambitsRevamped lists are in it.
 - **Do not use** the older version's `Restore XI Forever.bat` to get rid of it. It can take XI Forever and your characters back to an older day.
 - **Wayfarers:** run its own Uninstall before you install the one in TantaSuite. Unticking it leaves its server changes in place.
 - **XI Radar:** use the separate program or the Radar in TantaSuite, not both together. See [AP XI Radar](AP-XI-Radar).

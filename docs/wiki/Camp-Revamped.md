@@ -1,6 +1,6 @@
 # Camp Revamped
 
-**Pick a spot. Your mates hold it, pull, fight and rest.** Version 0.1.7 in TantaSuite 0.1.7.
+**Pick a spot. Your mates hold it, pull, fight and rest.** Version 0.1.8 in TantaSuite 0.1.7.
 
 > I have used an earlier version (0.1.0) in my own game. This version was tested outside the game only.
 
@@ -43,9 +43,9 @@ Press the three dots on the tab.
 ## Good to know
 
 - Only **New** mates can hold a camp.
-- With Camp alone, healers cure in a fight only. Between fights they rest. With Gambits loaded they can cure at any time.
+- With Camp alone, healers cure in a fight only. Between fights they rest. With GambitsRevamped loaded they can cure at any time.
 - Use one camp at a time: this one, or the game's own `!squad camp`.
-- With Gambits, your mates take the places their gambits give them in a camp fight: behind the monster, at the back, or at the distance of a song. Camp keeps them inside the camp.
+- With GambitsRevamped, your mates take the places their gambits give them in a camp fight: behind the monster, at the back, or at the distance of a song. Camp keeps them inside the camp.
 - Changing area or unloading Camp gives every mate back to XI Forever.
 - Not there yet: the Valor page bonus, a chosen opener spell, the tank in the middle, Utsusemi before a pull.
 - A Thief whose own XI Forever rules use Sneak Attack or Trick Attack may not use them while holding a camp.

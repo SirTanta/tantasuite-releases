@@ -6,7 +6,7 @@ One small **TantaSuite** button opens one window. Each add-on you load is a tab 
 
 ## When add-ons share a job
 
-Some add-ons do the same job as one you may already have, for example Gambits and XI Forever's own Gambits. Both cannot run together. When you load mine, TantaSuite switches the other one off and says so.
+Some add-ons do the same job as one you may already have, for example GambitsRevamped and XI Forever's own Gambits. Both cannot run together. When you load mine, TantaSuite switches the other one off and says so.
 
 **TO CONFIRM (built and tested offline, not yet tried in the game):** what TantaSuite switched off is given back when you unload my add-on, in safe mode, and when TantaSuite itself ends. This counts for XI Forever's own Gambits, its squad panel, and older separate versions of my add-ons. What you had switched off yourself stays off.
 
@@ -105,7 +105,7 @@ The last column says if it was tried in the game. This version was tested outsid
 
 | Control | What it does | Tried in the game |
 |---|---|---|
-| **"can i get a regen?"** | The mate who can cast it does so, also while Gambits or another add-on plays that mate. | Not this version. TO CONFIRM after the server test |
+| **"can i get a regen?"** | The mate who can cast it does so, also while GambitsRevamped or another add-on plays that mate. | Not this version. TO CONFIRM after the server test |
 | **"mira haste me"** | Begin with a name to ask that one mate. | Not this version. TO CONFIRM after the server test |
-| **Off stays off** | A spell you switched OFF for a mate in Gambits is not cast by that mate, also when you ask for it. Another mate does it, or you are told that it is switched off. | Not this version. TO CONFIRM after the server test |
+| **Off stays off** | A spell you switched OFF for a mate in GambitsRevamped is not cast by that mate, also when you ask for it. Another mate does it, or you are told that it is switched off. | Not this version. TO CONFIRM after the server test |
 | **Why not** | If nobody can just now, the mate says why: not enough MP, not ready yet, too far away, silenced. | Not this version. TO CONFIRM after the server test |

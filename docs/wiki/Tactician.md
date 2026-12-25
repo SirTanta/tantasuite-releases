@@ -2,15 +2,15 @@
 
 **Knows what you are fighting and builds the gambits for it.** Version 0.2.10 in TantaSuite 0.1.7. In the setup it is called TantaTac, in the game its tab is called Tactician.
 
-> Play in the game has only begun. With an earlier version, a skillchain call-out and mates who speak up were seen. Reading monsters and handing lines to Gambits ran on a test server with version 0.2.1. The rest was tried offline only.
+> Play in the game has only begun. With an earlier version, a skillchain call-out and mates who speak up were seen. Reading monsters and handing lines to GambitsRevamped ran on a test server with version 0.2.1. The rest was tried offline only.
 
-![A drawing with a made-up fight, not a screenshot: lines go into Gambits and come out again.](media/tactician-lines.gif)
+![A drawing with a made-up fight, not a screenshot: lines go into GambitsRevamped and come out again.](media/tactician-lines.gif)
 
-*A drawing with a made-up fight, not a screenshot: lines go into Gambits and come out again.*
+*A drawing with a made-up fight, not a screenshot: lines go into GambitsRevamped and come out again.*
 
 ## First steps
 
-1. Load **Gambits** and **Tactician** in the TantaSuite window, and activate your mates in Gambits.
+1. Load **GambitsRevamped** (**Gambits** in the TantaSuite window) and **Tactician**, and activate your mates in GambitsRevamped.
 2. Target a monster. The tab shows what it is weak to and what it resists.
 3. Leave **Mode** on **Suggest**. When lines are offered, press **Use these** to put them in for this fight.
 
@@ -34,7 +34,7 @@ It never changes a line of your own. It never moves, targets or fights with your
 
 ## Good to know
 
-- Lines need Gambits 0.2.5 or newer. TantaSuite 0.1.7 has 0.2.16. Without Gambits you get advice only, and the tab says so.
+- Lines need GambitsRevamped 0.2.5 or newer. TantaSuite 0.1.7 has 0.2.16. Without GambitsRevamped you get advice only, and the tab says so.
 - Only **New** mates get lines and Talk answers.
 - Rolls get no line and no tip. Food, medicine and where to stand are tips in words.
 - Samurai and Thief get the best chain as a tip or a call-out, not as a line.
