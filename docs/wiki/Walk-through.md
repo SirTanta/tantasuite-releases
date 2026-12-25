@@ -1,6 +1,6 @@
 # Your first evening with TantaSuite
 
-**Not released. A draft.** For XI Forever Offline **v0.5.0** and **v0.5.7** (starts on a v0.5.7 server, not yet played there). This page takes you from the download to one useful thing with each add-on, and back out again. Plan about half an hour. You can stop after any part.
+For XI Forever Offline **v0.5.0** and **v0.5.7** (starts on a v0.5.7 server, not yet played there). This page takes you from the download to one useful thing with each add-on, and back out again. Plan about half an hour. You can stop after any part.
 
 **v0.5.7: do not update past it yet. v0.5.8 is not supported.**
 

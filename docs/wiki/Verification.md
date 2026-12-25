@@ -20,12 +20,12 @@ The work itself is built with Claude (Opus and Sonnet 5.6) and directed by me.
 
 | Step | Result |
 |---|---|
-| Offline tests | @OFFLINE@ |
-| Planted faults | @FAULTS@ |
-| Install, update and rollback rehearsals | @REHEARSALS@ |
+| Offline tests | Passed. TantaSuite itself 787 with XI Forever's files of v0.5.0 and 787 with those of v0.5.7, the setup 627, AP XI Radar 10050, Wayfarers 7163, GambitsRevamped 3602, Squads 676, Camp 629, Tactician 567. Ten tests failed, each because the test or one of its lists was out of date, and none because of an add-on |
+| Planted faults | Caught: 8 of 8 with all add-ons together, 17 of 17 in AP XI Radar |
+| Install, update and rollback rehearsals | Passed. 23 of 23 rehearsals on made-up folders. On copies of a real game folder: update over an older version, Rollback, all the way back, and a damaged copy that has to be refused |
 | Full server test on a test world, XI Forever v0.5.0 | @SERVER@ |
 | Server test on XI Forever v0.5.7 | In part: the server starts with TantaSuite in it, with no missing name and no new error. Nothing was played there |
-| Side-by-side tests with all add-ons together | @SIDE@ |
+| Side-by-side tests with all add-ons together | Passed, 115 of 115 |
 | Independent review by a ChatGPT model (Sol) | @REVIEW@ |
 | Play testing in the game | Not done for this version |
 

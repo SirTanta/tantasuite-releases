@@ -1,6 +1,6 @@
 # TantaSuite 0.1.8 (alpha, pre-release)
 
-**Not released. A draft.** For XI Forever Offline **v0.5.0** and **v0.5.7** (starts on a v0.5.7 server, not yet played there). Everything below was tested on v0.5.0, unless it says otherwise.
+For XI Forever Offline **v0.5.0** and **v0.5.7** (starts on a v0.5.7 server, not yet played there). Everything below was tested on v0.5.0, unless it says otherwise.
 
 **v0.5.7: do not update past it yet. v0.5.8 is not supported.**
 
@@ -100,7 +100,6 @@ This is the first public version. This part is for the few who had the test buil
 - Wayfarers: **Fill my alliance** also asks PNPCs in other areas, and asks what you want them for.
 - Radar: larger words over the game. It stays behind open windows.
 - Tactician: people around you can answer in /say, off at first.
-
 - For XI Forever v0.5.0 and v0.5.7. On v0.5.7 calling a mate and coming back after a fall share one timer, and TantaSuite follows it.
 - Wayfarers on v0.5.7: **Stop attack** calls the pet back too, and PNPCs in a Ballista match are not asked.
 
@@ -151,3 +150,14 @@ What is different on v0.5.7, with or without TantaSuite: all your mates are New 
 ## Install and the way back
 
 Install, Rollback and "Back to how it was before TantaSuite": the page Install of the wiki. If something goes wrong in the game, type `/suite safe`: your mates go back to XI Forever.
+
+## Report a problem
+
+Found a problem? [Open an issue](https://github.com/SirTanta/tantasuite-releases/issues). Say which version you have, what you did and what happened. If there is one, add the file `Ashita\config\addons\TantaSuite\errors.log`. Look through it first: it can have names of characters in it. Never post a key or a password.
+
+## Files, source and licence
+
+- `TantaSuite-0.1.8.zip` is the download. SHA-256: `73cf8544f42748b75bede78e0e005a34a3d7e80b39ae519336ee60e9fb8a969e`
+- `TantaSuite-0.1.8-source.zip` is the complete source of it. SHA-256: `4beb38cde7262703f29ca7622fbfe7f4f6ef76d3fadf84aea87b17ccd18dcf99`
+
+Both are under the GPL-3.0. What was taken from where stands in the NOTICE of each part and on the page [licence and credits](https://github.com/SirTanta/tantasuite-releases/blob/main/LICENSE-AND-CREDITS.md). Final Fantasy XI belongs to Square Enix. This is an unofficial fan project.

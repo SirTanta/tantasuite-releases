@@ -22,6 +22,12 @@ On a test server means the real server of XI Forever v0.5.0 with mates and monst
 
 On a test server means the real server of XI Forever v0.5.0 with mates and monsters. On v0.5.7 the server starts with TantaSuite in it, and that is all that has run there: no mate, no fight.
 
+On a test server means the real server of XI Forever v0.5.0 with mates and monsters. On v0.5.7 the server starts with TantaSuite in it, and that is all that has run there: no mate, no fight.
+
+On a test server means the real server of XI Forever v0.5.0 with mates and monsters. On v0.5.7 the server starts with TantaSuite in it, and that is all that has run there: no mate, no fight.
+
+On a test server means the real server of XI Forever v0.5.0 with mates and monsters. On v0.5.7 the server starts with TantaSuite in it, and that is all that has run there: no mate, no fight.
+
 On a test server means the real server of XI Forever v0.5.0 with mates and monsters. On v0.5.7 nothing has run yet: I compared its files and ran the offline tests with them.
 
 On a test server means the real server of XI Forever v0.5.0 with mates and monsters. On v0.5.7 nothing has run yet: I compared its files and ran the offline tests with them.
