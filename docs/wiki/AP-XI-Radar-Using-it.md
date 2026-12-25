@@ -4,14 +4,14 @@
 
 AP XI Radar has five screens: **Map**, **Hunt**, **NM list**, **Overlay** and **Settings**. The map can also stand in a window of its own, and the Overlay is a small radar drawn over the game. This page goes through them in that order. Words in bold are the ones on the screen.
 
-The moving pictures are drawings by the add-on's own code, made outside the game. The map in them is an invented island, and people and places are made up.
+The moving pictures are drawings by the add-on's own code, made outside the game. Where people and monsters stand in them is made up.
 
 ## First: find one monster and walk to it
 
 You need nothing but yourself. Stand in a field with monsters around.
 
 1. Press the small **TantaSuite** button, or type `/suite`. Choose the tab **AP XI Radar**. No such tab? Open **+ Add-ons** and press **Load** beside AP XI Radar.
-   *You see a map with you in the middle and a dot for each monster near you. If it says that a map picture is missing, that is fine: no pictures are included, and the dots show all the same.*
+   *You see a map with you in the middle and a dot for each monster near you.*
 2. Press **Hunt**, and choose **Up now** in the box at the left.
    *A list of what stands near you. At the right of each name you read how far it is, for example "up, 24y". The y is for yalms.*
 3. Click the monster you want.
@@ -31,7 +31,7 @@ That was it. Radar only looks. It does not walk, target or attack for you.
 
 ## The AP XI Radar tab
 
-In TantaSuite the tab has a title on top and, next to it, one row of buttons: **Map**, **Hunt**, **NM list**, **Overlay** and **Settings**. The one that is open is lit. Below them, on every screen, are two switches: **Map window** and **Overlay**. Both are off at first. At the right are a magnifying glass (**Zone maps**) on the Map screen, and three dots (**More**) on every screen. What More holds depends on the screen.
+In TantaSuite the tab has a title on top and, next to it, one row of buttons: **Map**, **Hunt**, **NM list**, **Overlay** and **Settings**. The one that is open is lit. Below them, on every screen, are two switches: **Map window** and **Overlay**. Both are off at first. At the right are three dots (**More**). What More holds depends on the screen.
 
 Every press is answered in one line for a few seconds: right below the title, and on the Map screen on the map itself. The tab follows the box's theme, letter size and Reduce motion, and can be popped out into a window of its own with the box's **Pop out**.
 
@@ -39,34 +39,31 @@ Alone, XI Radar has three windows of its own instead; see the end of this page.
 
 ## Map
 
-![The map near you, closer, the whole zone, and back](media/radar-map.gif)
+![The map near you, closer, and further out](media/radar-map.gif)
 
 The zone's name is the title. The map opens on you, about 150 yalms across, and remembers how far in you had it. Monsters, NPCs, other players, doors and chests are drawn around you as dots and small signs; **More > Legend** says what each one means.
 
-Below the map in the Radar tab, at the right, are four buttons (the stand-alone Radar window has a row of buttons instead, see the end of this page). While something can be had back, **Undo** joins them. In a narrow window they stand under the position line.
+It is a map of what is around you. The shape of the zone is not drawn: there are no zone maps in this version. Earlier test versions had maps of whole zones. The numbers for them came with AP Radar 3 and the map.ini community edition, and I found no licence for them. So I took them out, and I am going to ask. If the answer is yes, zone maps come back.
+
+Below the map in the Radar tab, at the right, are three buttons (the stand-alone Radar window has a row of buttons instead, see the end of this page). While something can be had back, **Undo** joins them. In a narrow window they stand under the position line.
 
 | Button | What it does |
 |---|---|
 | **Follow** / **Following** | The map goes with you, or stays where it is. It is **Following** while it goes with you. |
-| **Near me** / **Whole zone** | Back to what is near you, or all of the zone. The button shows what it will do next. |
-| **-** | See further |
+| **-** | See further, up to about 400 yalms across |
 | **+** | Closer |
 
 The mouse wheel does the same as **+** and **-**. Drag the map to look around: after a few seconds it comes back to you by itself (turn that off with "Re-centre on me after looking around" under Settings > On the map). In the tab, a double click, Home or Space also goes back to what is near you; see [Keys and commands](AP-XI-Radar-Keys-and-commands).
 
-Below the map, beside the buttons, one line says where you are: the map square, your X, Y and Z, and your HP, MP and TP. When the mouse is on the map, the line shows the point under it, with its distance from you and the direction. The word **Paused** shows when the game cannot be read, for instance while you zone. No dot and no name lies under this line or the buttons. In a narrow window the line loses its last parts and is not cut.
+Below the map, beside the buttons, one line says where you are: your X, Y and Z, and your HP, MP and TP. When the mouse is on the map, the line shows the point under it, with its distance from you and the direction. The word **Paused** shows when the game cannot be read, for instance while you zone. No dot and no name lies under this line or the buttons. In a narrow window the line loses its last parts and is not cut.
 
 Point at a dot to see its name and number, what it is, its HP and how far it is. On the map in the tab no name covers another name, a dot or your own arrow. A name stands around its dot, with a thin line to it where it is not right beside it. Your target and what you hunt come first. What finds no room stands behind a small "+N"; point at it for the rest, or zoom in.
-
-### When there is no picture
-
-Radar needs a map picture to draw the zone itself, and none is included. Then the tab says "Map picture NAME.png is missing. Monsters still show." (point at it and it adds that the picture is not in the map folder, or damaged) with a **Map folder** button. The button opens Settings with the search field already set to "folder". For a zone that has no map at all, the tab says "This zone has no map. Monsters still show around you." The monsters, NMs and ??? spots are drawn around you either way. See [Map pictures](AP-XI-Radar-Map-pictures).
 
 ### The map in its own window
 
 ![Tick Map window, and the map stands in a window of its own](media/radar-map-window.gif)
 
-Tick **Map window** to have the map in a window of its own, beside the TantaSuite window or instead of it. It has the same map with **Zone maps**, **Legend**, **Flag**, **Follow**, **Whole zone**, **-** and **+**. Close it with its X or take the tick away.
+Tick **Map window** to have the map in a window of its own, beside the TantaSuite window or instead of it. It has the same map with **Legend**, **Flag**, **Follow**, **-** and **+**. Close it with its X or take the tick away.
 
 ### More, on the map
 
@@ -78,12 +75,6 @@ Tick **Map window** to have the map in a window of its own, beside the TantaSuit
 - **Move the radar over the game**: only while it is on.
 - **Clear flag**: only while a flag is set.
 
-### Zone maps
-
-![The list of zone maps with its search field](media/radar-zone-maps.gif)
-
-The magnifying glass opens **Zone maps**. "Click a zone to see its map. The ones you were in lately come first." **My position** goes back to where you are. Type in the field ("Zone or its number") to search. A zone with several maps asks which one: **Map 1**, **Map 2** and so on.
-
 ### Right click
 
 ![The right click menu of the map, and the form for a marker](media/radar-marks-and-markers.gif)
@@ -94,7 +85,7 @@ A right click on the map opens a menu for the spot, the monster or the marker un
 - **Set flag here**, **Add marker here...**, **Mark camp spot here...**, **Add marker at my position...**
 - for a marker, with its name in the label: **Edit marker "NAME"...**, **Rename marker "NAME"...**, **Remove marker "NAME"**, **Flag this marker**
 - **Clear my marks in this zone (N)** with the number of marks, and **Clear flag**
-- **Follow me (re-centre)**, **Zone maps: search, recent**, **Legend**
+- **Follow me (re-centre)**, **Legend**
 
 Which items show depends on what is under the mouse.
 
@@ -171,7 +162,6 @@ The Overlay is a small round radar drawn over the game, centred on your characte
 - **Range** decides how far it looks. A long range puts everything closer together in the middle.
 - **Move mode** (`/xiradar move`, Ctrl+Alt+L, or **More > Move the radar over the game**) shows a box: drag the radar, its corner changes the size, the wheel the range. Move mode ends after some idle seconds (15 at first).
 - **Reset** (`/xiradar reset`, Ctrl+Alt+K) puts it back in the middle of the screen at its first size.
-- A zone map can lie under the dots ("Zone map under the dots").
 - It takes the box's colours and letter size in TantaSuite; a colour you chose yourself wins. With Reduce motion nothing blinks or breathes.
 
 ![The Overlay is moved, made smaller, and put back to the middle](media/radar-move-overlay.gif)
@@ -192,7 +182,7 @@ When something you watch for appears, XI Radar can flash the edge of the radar, 
 
 When XI Radar runs as its own add-on it has windows instead of a tab. Their names are on their title bars.
 
-- **XI Radar**: the Radar window. On its map, an ordinary name that would lie over another is left out (point at the dot to read it); names of hunted monsters, NMs and ??? move to a free place, and in a very tight crowd can still overlap. A row of buttons (**Follow**, **Maps**, **Legend**, the map pack, **Options**) and the tabs **Map**, **PH / NM** and **NM list**. **Options** holds the tick boxes for what the map shows, a range ring (Off, 25y, 50y, 75y) and **Map opacity %**.
+- **XI Radar**: the Radar window. On its map, an ordinary name that would lie over another is left out (point at the dot to read it); names of hunted monsters, NMs and ??? move to a free place, and in a very tight crowd can still overlap. A row of buttons (**Follow**, **Legend**, **Options**) and the tabs **Map**, **PH / NM** and **NM list**. **Options** holds the tick boxes for what the map shows and a range ring (Off, 25y, 50y, 75y).
 - **XI Radar - Hunt**: tabs **All**, **NMs**, **Up now**, **Hunted**, **ToD**, **Timers**, **Alerts** and **Display**.
 - **XI Radar settings**: all options in folding sections.
 

@@ -16,16 +16,17 @@ How I check a release before you get it, and what this one has really passed.
 
 The work itself is built with Claude (Opus and Sonnet 5.6) and directed by me.
 
-## Version 0.1.7
+## Version 0.1.8
 
 | Step | Result |
 |---|---|
-| Offline tests | TO CONFIRM |
-| Planted faults | TO CONFIRM |
-| Install, update and rollback rehearsals | TO CONFIRM |
-| Full server test on a test world | TO CONFIRM |
-| Side-by-side tests with all add-ons together | TO CONFIRM |
-| Independent review by ChatGPT models (Astra or Sol) | TO CONFIRM. Not done yet at the time of this draft |
-| Play testing in the game | TO CONFIRM |
+| Offline tests | @OFFLINE@ |
+| Planted faults | @FAULTS@ |
+| Install, update and rollback rehearsals | @REHEARSALS@ |
+| Full server test on a test world, XI Forever v0.5.0 | @SERVER@ |
+| Server test on XI Forever v0.5.7 | Not done. I compared the files and ran the offline tests with them |
+| Side-by-side tests with all add-ons together | @SIDE@ |
+| Independent review by a ChatGPT model (Sol) | @REVIEW@ |
+| Play testing in the game | Not done for this version |
 
 A step without a result is not a pass. What was tried with earlier versions is on the page [Known issues](Known-issues).

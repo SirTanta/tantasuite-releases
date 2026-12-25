@@ -8,13 +8,13 @@ One small **TantaSuite** button opens one window. Each add-on you load is a tab 
 
 Some add-ons do the same job as one you may already have, for example GambitsRevamped and XI Forever's own Gambits. Both cannot run together. When you load mine, TantaSuite switches the other one off and says so.
 
-**TO CONFIRM (built and tested offline, not yet tried in the game):** what TantaSuite switched off is given back when you unload my add-on, in safe mode, and when TantaSuite itself ends. This counts for XI Forever's own Gambits, its squad panel, and older separate versions of my add-ons. What you had switched off yourself stays off.
+Tested offline, not yet tried in the game: what TantaSuite switched off is given back when you unload my add-on, in safe mode, and when TantaSuite itself ends. This counts for XI Forever's own Gambits, its squad panel, and older separate versions of my add-ons. What you had switched off yourself stays off.
 
 It takes about ten seconds. If one does not come back, TantaSuite says so in chat and names the line to type, for example `/addon load Gambits`.
 
 ## Ask for a spell in party chat
 
-Type what you need in party chat, for example "can i get a regen?". The mate who can cast it does so, or says why not. This works while my add-ons play your mates too. **TO CONFIRM after the server test.**
+Type what you need in party chat, for example "can i get a regen?". The mate who can cast it does so, or says why not. This works while my add-ons play your mates too. Tried on a test server, not yet in the game.
 
 ## Every feature and control
 
@@ -76,7 +76,7 @@ The last column says if it was tried in the game. This version was tested outsid
 | **Take it off** | Takes an add-on off your list. | Not this version |
 | **Safe mode** | Unloads everything and keeps your list. `/suite safe` does the same. | Not this version |
 | **Load my list** | Ends safe mode and loads your list again. | Not this version |
-| **The other add-on comes back** | What TantaSuite switched off for an add-on is switched on again after you unload it, in safe mode and at the end. | Not this version. TO CONFIRM in the game |
+| **The other add-on comes back** | What TantaSuite switched off for an add-on is switched on again after you unload it, in safe mode and at the end. | Not this version |
 | **The guard** | After two sessions in a row that end within ten minutes of an add-on starting, that add-on is not started by itself. | Not this version |
 
 ### Settings of the window
@@ -105,7 +105,7 @@ The last column says if it was tried in the game. This version was tested outsid
 
 | Control | What it does | Tried in the game |
 |---|---|---|
-| **"can i get a regen?"** | The mate who can cast it does so, also while GambitsRevamped or another add-on plays that mate. | Not this version. TO CONFIRM after the server test |
-| **"mira haste me"** | Begin with a name to ask that one mate. | Not this version. TO CONFIRM after the server test |
-| **Off stays off** | A spell you switched OFF for a mate in GambitsRevamped is not cast by that mate, also when you ask for it. Another mate does it, or you are told that it is switched off. | Not this version. TO CONFIRM after the server test |
-| **Why not** | If nobody can just now, the mate says why: not enough MP, not ready yet, too far away, silenced. | Not this version. TO CONFIRM after the server test |
+| **"can i get a regen?"** | The mate who can cast it does so, also while GambitsRevamped or another add-on plays that mate. | On a test server, not in the game yet |
+| **"mira haste me"** | Begin with a name to ask that one mate. | On a test server, not in the game yet |
+| **Off stays off** | A spell you switched OFF for a mate in GambitsRevamped is not cast by that mate, also when you ask for it. Another mate does it, or you are told that it is switched off. | On a test server, not in the game yet |
+| **Why not** | If nobody can just now, the mate says why: not enough MP, not ready yet, too far away, silenced. | On a test server, not in the game yet |

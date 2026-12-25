@@ -1,6 +1,6 @@
 # Wayfarers (preview)
 
-**Meet the other adventurers of your world, and ask them along.** Version 0.1.7 in TantaSuite 0.1.7.
+**Meet the other adventurers of your world, and ask them along.** Version 0.1.8 in TantaSuite 0.1.8.
 
 ## Where it comes from
 
@@ -14,7 +14,7 @@ The full list: [licence and credits](https://github.com/SirTanta/tantasuite-rele
 
 Your world has PNPCs: player-like characters with white names and lives of their own. Wayfarers helps you find them and ask them to join you. They can say no, and they tell you why. When you part, they go back to what they were doing.
 
-> **This is a preview.** This version was tested outside the game only. It was tested with automatic tests on a PC, and on a test server with PNPCs from your own area. PNPCs who come from other areas were tested on a PC only. TO CONFIRM after the last server run. Alliances with PNPCs have never been tried in the game.
+> **This is a preview.** This version was tested outside the game only. It was tested with automatic tests on a PC, and on a test server with PNPCs from your own area. PNPCs who come from other areas ran there too. Alliances with PNPCs have never been tried in the game.
 
 ![A drawing with made-up people, not a screenshot: only the White Mages within five levels of you.](media/wayfarers-finder.gif)
 
@@ -46,10 +46,3 @@ Your world has PNPCs: player-like characters with white names and lives of their
 - PNPCs cannot stay with you in Dynamis.
 - Marks shown in the game world may stand in the wrong place. This was never checked in the game.
 - If the tab says **Wayfarers is installed twice**, run the Uninstall of the separate Wayfarers and restart the game server.
-
-## More
-
-This page is a summary. Every button and setting is explained on the pages of the add-on itself:
-
-- [The Wayfarers wiki](https://github.com/SirTanta/wayfarers-releases/wiki) (not public yet)
-- [Wayfarers, releases](https://github.com/SirTanta/wayfarers-releases) (not public yet)

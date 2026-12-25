@@ -37,8 +37,8 @@ These work while the map has the focus and you are not typing.
 |---|---|
 | Home, Space, or a double click | In TantaSuite: back to what is near you. Alone: the map goes with you again (Follow) |
 | F | The map goes with you, or stays where it is |
-| + (or =) and - | Closer, further. Alone this needs a map picture |
-| 0 | Needs a map picture. In TantaSuite the whole zone; alone, back to the first zoom |
+| + (or =) and - | Closer, further |
+| 0 | Alone: back to the first zoom |
 | Mouse wheel | Closer, further |
 | Drag | Look around |
 | Right click | The menu of the spot, monster or marker under the mouse |
@@ -56,11 +56,9 @@ These work while the map has the focus and you are not typing.
 | `/xiradar size <px>` | Size of the radar over the game (160 to 2000) |
 | `/xiradar pos <x> <y>` or `pos center` | Where the radar over the game stands on the screen, or back on your character |
 | `/xiradar rotate [on\|off]` | The radar turns with the way you face |
-| `/xiradar map [on\|off]` | The zone map under the radar over the game |
-| `/xiradar map pack [name]` | Without a name, lists the map packs. With one, uses that pack for all zones. |
 | `/xiradar mark` | Mark or unmark your target |
 | `/xiradar lock` | Lock or unlock the windows (alone only) |
 | `/xiradar reset` | The radar over the game back to the middle of the screen, at its first size and range |
-| `/xiradar reload data` | Read the data files and the map folders again |
+| `/xiradar reload data` | Read the data files again |
 
 Where a command takes `on` or `off` and you give neither, it switches.

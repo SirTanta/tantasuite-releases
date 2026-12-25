@@ -1,6 +1,6 @@
 # Squads Revamped
 
-**Who is in your squad: call, dismiss, recall, and saved squads.** Version 0.1.4 in TantaSuite 0.1.7.
+**Who is in your squad: call, dismiss, recall, and saved squads.** Version 0.1.4a in TantaSuite 0.1.8.
 
 ## Where it comes from
 
@@ -31,7 +31,7 @@ No mates yet? Make one in chat: `!squad new Bob WAR`
 - **Join fights** gives that mate back to XI Forever for a fight, a rest or a walk to help.
 - **Profile** shows what a mate wears, the numbers, the skills, and merits from level 75 on. A merit you spend is spent for good. It asks first.
 
-**New, TO CONFIRM after the server test:**
+**New, tried on a test server and not yet in the game:**
 
 - **Attack my target** and **Stop** for your squad.
 - The order in which **Call all** calls your mates.
@@ -47,10 +47,3 @@ No mates yet? Make one in chat: `!squad new Bob WAR`
 - While GambitsRevamped runs a mate, Squads does not walk that mate.
 - While Squads is loaded, XI Forever's own Call and Dismiss answer that Squads does this now. They stay open for Classic mates and Trusts, and all of it is back when you unload Squads.
 - Presets of the older, separate Squads Revamped are not brought over.
-
-## More
-
-This page is a summary. Every button and setting is explained on the pages of the add-on itself:
-
-- [The Squads Revamped wiki](https://github.com/SirTanta/squads-revamped-releases/wiki) (not public yet)
-- [Squads Revamped, releases](https://github.com/SirTanta/squads-revamped-releases) (not public yet)

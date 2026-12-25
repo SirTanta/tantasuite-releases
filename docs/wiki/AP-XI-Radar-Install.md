@@ -4,7 +4,7 @@
 
 XI Radar is not published yet, so there is no download link on this page. When it is, it comes the same two ways described here. You need:
 
-- XI Forever Offline v0.5.0 or v0.5.7 (TO CONFIRM), with Ashita v4 (the one XI Forever installs).
+- XI Forever Offline v0.5.0 or v0.5.7 (not yet tried on a v0.5.7 server), with Ashita v4 (the one XI Forever installs).
 - For the TantaSuite way, TantaSuite itself. For the alone way, nothing else.
 
 The names the add-on uses from Ashita were looked up, outside the game, in the Ashita that XI Forever v0.5.0 installs, and for an earlier build also for v0.5.1 to v0.5.3. That shows the names exist, not that they behave. The Ashita of v0.5.7 was not looked at yet: TO CONFIRM.
@@ -34,10 +34,6 @@ If the setup finds an older XI Radar (the add-on in your Ashita, or the program 
 To have it every time, add the line `/addon load XIRadar` to the script your Ashita starts with.
 
 **Not both at once.** If XI Radar is loaded alone, Radar in TantaSuite waits and says so on its tab: "XI Radar is also loaded as its own add-on, so this one is waiting." Type `/addon unload XIRadar` to use it in the box. Both would bind the same keys and draw the same radar.
-
-## Map pictures
-
-Neither way brings map pictures. Without them the radar still shows what is around you. See [Map pictures](AP-XI-Radar-Map-pictures) for where they go.
 
 ## Update
 

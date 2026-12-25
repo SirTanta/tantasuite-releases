@@ -15,7 +15,7 @@ My goal is that you rarely need this page. There are three ways back, from quick
 ## 1. In the game: /suite safe
 
 1. Type `/suite safe` in the chat.
-2. Every add-on is unloaded and your mates go back to XI Forever. Your list of add-ons is kept. XI Forever's own Gambits, and any other add-on TantaSuite had switched off, is given back. TO CONFIRM: this last part was tested outside the game only.
+2. Every add-on is unloaded and your mates go back to XI Forever. Your list of add-ons is kept. XI Forever's own Gambits, and any other add-on TantaSuite had switched off, is given back. This last part was tested outside the game only.
 3. To load your list again, type `/suite safe off`, or press **Load my list** on the **+ Add-ons** page.
 
 A part of Wayfarers can keep running for about two minutes after you unload it.

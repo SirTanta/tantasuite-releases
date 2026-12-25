@@ -11,7 +11,7 @@ Top of the screen:
 - the pages below. Click one to open it; **Back** returns.
 - **More**: **Save now** and **All options to defaults**.
 
-Alone, the same options are in the window **XI Radar settings**, in folding sections: Display, Overlay settings, Overlay extras, Triggers (alerts), Info panel and objects, Custom ranges (spell, ability, weapon), Refresh and smoothing, Settings profiles, Hunt list, Map pack, Map version for this zone, Keys and Other. The words of the options are the same.
+Alone, the same options are in the window **XI Radar settings**, in folding sections: Display, Overlay settings, Overlay extras, Triggers (alerts), Info panel and objects, Custom ranges (spell, ability, weapon), Refresh and smoothing, Settings profiles, Hunt list, Keys and Other. The words of the options are the same.
 
 A switch is shown as ON or OFF. A number is a slider. A choice is a list. A colour is typed as `#rrggbb` (for instance `#ffe14a`); text that is not a colour is not used, and ours stays.
 
@@ -26,7 +26,6 @@ The radar over the game: what is on it, where it stands, how it looks.
 | Overlay radar (over the game) | OFF in TantaSuite, ON alone |
 | Range (yalms to the ring) | 60 (10 to 300) |
 | Opacity | 0.95 |
-| Zone map under the dots (0 = 50% when the map extra is on) | 0 |
 | Dark tint inside the ring | 0 |
 | Overlay rotates with my facing (heading up) | ON |
 | Center on me (ring around the character at the screen centre) | ON |
@@ -82,7 +81,6 @@ The radar over the game: what is on it, where it stands, how it looks.
 - Scale text (ring = N yalms)
 - Camping timers
 - Map markers and flag
-- Zone map under the dots
 
 **What it says about monsters and alerts**
 
@@ -108,7 +106,7 @@ The radar over the game: what is on it, where it stands, how it looks.
 
 ## On the map
 
-What the map shows, filters, map packs and folders.
+What the map shows, and filters.
 
 - Show other players
 - Party members only
@@ -126,21 +124,15 @@ What the map shows, filters, map packs and folders.
 - Aggro range circles (approximate)
 - Hide objects and doors (door, gate, lamp, switch...)
 - Movement trail
-- FFXI map grid (A-O, 1-15)
 - Re-centre on me after looking around
-- Standard maps folder (empty = XIRadar/maps)
-- Map packs folder (empty = XIRadar/packs)
 
 **Size and range**
 
 - **Range ring**: Off, 25y, 50y or 75y around you.
 - **Size of markers**: 0.5x to 2.5x.
-- **Map opacity %**: 20 to 100.
 - Rings of a fixed reach around you: listed only when some came over from an older XI Radar, each with its own ON or OFF. Over the game they show while "Range rings (visible range, spell and weapon reach)" is on.
 
 **Filters.** One line each for **Monsters**, **NPCs** and **Players**: a mode (**no filter**, **show only**, **hide**) and a text of words, `#spawn` numbers, `0x` hex codes or `/regex/`, with commas between them, such as `Goblin, #268, /^Orc/`. What you hunt is never hidden. A text that cannot be read is told under the line.
-
-**Map packs.** **Map pack for all zones** chooses the picture set; a pack that is not installed is marked "(not installed)" and zones without that pack keep the standard map. **Version for (zone)** appears for the zone the map shows when it has more than one picture set; **Default (the pack for all zones)** goes back. Zones you gave a version of their own are listed below; click one to put it back on the pack for all zones. **Look for map files again** (or `/xiradar reload data`) after you add pictures. See [Map pictures](AP-XI-Radar-Map-pictures).
 
 ## Alerts and camping
 

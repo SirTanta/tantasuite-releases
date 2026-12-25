@@ -18,7 +18,6 @@
   - [Using it](AP-XI-Radar-Using-it)
   - [Settings](AP-XI-Radar-Settings)
   - [Keys and commands](AP-XI-Radar-Keys-and-commands)
-  - [Map pictures](AP-XI-Radar-Map-pictures)
   - [Troubleshooting](AP-XI-Radar-Troubleshooting)
   - [Coming from an older Radar](AP-XI-Radar-Coming-from-an-older-Radar)
   - [Changes](AP-XI-Radar-Changes)

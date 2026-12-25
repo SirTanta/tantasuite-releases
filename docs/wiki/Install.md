@@ -1,16 +1,16 @@
 # Install
 
-**The download is not public yet.** Updates come only on the 1st and 15th of each month. A fix for a crash may come in between.
+The download is on the [Releases page](https://github.com/SirTanta/tantasuite-releases/releases). Updates come only on the 1st and 15th of each month. A fix for a crash may come in between.
 
 ![A drawing of the setup window, not a screenshot: two more add-ons are switched ON and installed. Nothing was installed for it.](media/setup-install.gif)
 
 *A drawing of the setup window, not a screenshot: two more add-ons are switched ON and installed. Nothing was installed for it.*
 
- These steps are for the setup of version 0.1.7 (alpha).
+ These steps are for the setup of version 0.1.8 (alpha).
 
 ## What you need
 
-- **XI Forever Offline v0.5.0 or v0.5.7 (TO CONFIRM)** on Windows, the game and the server of the same version. On any other version Install and Repair stay switched off.
+- **XI Forever Offline v0.5.0 or v0.5.7** (not yet tried on a v0.5.7 server) on Windows, the game and the server of the same version. On any other version Install and Repair stay switched off.
 - The whole TantaSuite ZIP, unpacked.
 - New squad mates, for the add-ons that play mates.
 
@@ -18,7 +18,7 @@ New to this? [Your first evening with TantaSuite](Walk-through) goes through it 
 
 ## Back up first
 
-Open the XI Forever launcher, go to **SYSTEM**, then **GM and testing**, and press **Back up database now**. The file lands in the folder `backups` of your XI Forever Offline folder. (Read on v0.5.0. On v0.5.7: TO CONFIRM.)
+Open the XI Forever launcher, go to **SYSTEM**, then **GM and testing**, and press **Back up database now**. The file lands in the folder `backups` of your XI Forever Offline folder. (Read on v0.5.0. On v0.5.7 I have not looked yet, it may be in another place.)
 
 My setup keeps a copy of every file it changes. It never touches the database, so it cannot bring one back either.
 

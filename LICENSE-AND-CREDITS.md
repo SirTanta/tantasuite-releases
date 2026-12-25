@@ -6,7 +6,7 @@ Copyright (c) 2026 SirTanta.
 
 TantaSuite is free software under the **GNU General Public License, version 3 (GPL-3.0)**. It comes without any warranty. The full text is in [LICENSE](LICENSE), in `LICENSE.txt` in the package, and at [gnu.org](https://www.gnu.org/licenses/gpl-3.0.html).
 
-The source code of this release is in the file `TantaSuite-0.1.7-source.zip`, beside the download. It is under the GPL-3.0, like the release itself. It is Lua, Python, small Windows scripts, text and pictures, and nothing is compiled.
+The source code of this release is in the file `TantaSuite-0.1.8-source.zip`, beside the download. It is under the GPL-3.0, like the release itself. It is Lua, Python, small Windows scripts, text and pictures, and nothing is compiled.
 
 ## The box and the setup
 

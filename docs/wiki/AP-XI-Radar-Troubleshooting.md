@@ -4,11 +4,9 @@
 
 This page lists what AP XI Radar says and what to do about it. If something else goes wrong, note what you did and what the tab or the chat said, and tell the project.
 
-## The map is empty, or "Map picture ... is missing"
+## I see dots, but no map of the zone
 
-XI Radar includes no map pictures. See [Map pictures](AP-XI-Radar-Map-pictures). The tab says "Map picture NAME.png is missing. Monsters still show." Its **Map folder** button opens Settings with the search field set to "folder", where you can name the folder. The monsters are still drawn.
-
-"This zone has no map. Monsters still show around you." means there is no picture for that zone at all.
+That is so in this version: there are no zone maps, and map pictures of your own cannot be shown. Earlier test versions had maps of whole zones. The numbers for them came with AP Radar 3 and the map.ini community edition, and I found no licence for them. So I took them out, and I am going to ask. If the answer is yes, zone maps come back. If you see no dots at all, look at the line below the map: **Paused** means that the game cannot be read at this moment, for instance while you zone.
 
 ## Nothing is drawn over the game
 
@@ -48,7 +46,7 @@ XI Radar could not write its file. It tries again every 30 seconds and tells you
 
 ## "... data file(s) missing; /xiradar reload data after fixing them"
 
-A data file of XI Radar (monster, NM or map tables) is missing or damaged in its folder. Put the file back, or install XI Radar again, then type `/xiradar reload data`.
+A data file of XI Radar (monster or NM tables) is missing or damaged in its folder. Put the file back, or install XI Radar again, then type `/xiradar reload data`.
 
 ## The Hunt list says "Start the game to see this zone's monsters."
 

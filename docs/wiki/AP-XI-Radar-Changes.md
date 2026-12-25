@@ -2,17 +2,24 @@
 
 [AP XI Radar](AP-XI-Radar)
 
-## 0.1.9 (alpha, not released)
+## 0.1.10 (alpha, not released)
 
-For XI Forever v0.5.0 and v0.5.7 (TO CONFIRM). With what came in 0.1.3 to 0.1.7. Versions 0.1.8 and 0.1.9 change only words inside the files and the credits. I tested it outside the game only. The monsters, places and names of v0.5.7 are the same as those of v0.5.0.
+For XI Forever v0.5.0 and v0.5.7 (not yet tried on a v0.5.7 server). With what came in 0.1.3 to 0.1.9. I tested it outside the game only. The monsters, places and names of v0.5.7 are the same as those of v0.5.0.
 
 ### Changed since 0.1.2, my last test build
 
 - **Larger words on the Overlay.** They grow with your screen and are never smaller than on a 1080 screen. *Not tried in the game yet.*
 - **Text size** was called Name text size and changed only the names. Now it changes all words of the Overlay, goes from 10 to 26, and stands among the first settings of the **Overlay** screen. *Not tried in the game yet.*
 
+### Removed since 0.1.2
+
+- **Zone maps**, with Whole zone, the map square such as (H-9), map packs and map pictures of your own. Earlier test versions had maps of whole zones. The numbers for them came with AP Radar 3 and the map.ini community edition, and I found no licence for them. So I took them out, and I am going to ask. If the answer is yes, zone maps come back. Your map choices stay in your settings until then.
+- The built-in list of notorious monsters is 567 names shorter: it is made from XI Forever's own data alone now. Your own list is not touched, and you can add any name.
+- Nine old entries of the placeholders. Most were no monsters at all.
+
 ### Fixed since 0.1.2
 
+- Without a zone map the map could not be dragged and **Follow** did nothing. Alone, without TantaSuite, it could not be zoomed either. *Not tried in the game yet.*
 - The Overlay covered open windows. Now it stays behind them. The alert line at the top of the screen still stands in front. *Not tried in the game yet.*
 - The name of your target ran into its ring. *Not tried in the game yet.*
 - On screens with more than 1080 lines the words of the Overlay were far too large in TantaSuite, at 4K twice as large as meant. *Not tried in the game yet.*
@@ -21,15 +28,11 @@ For XI Forever v0.5.0 and v0.5.7 (TO CONFIRM). With what came in 0.1.3 to 0.1.7.
 - A long name with wide letters ran out of the info box. *Not tried in the game yet.*
 - **Undo** brought back the timer of a monster that had come up again, when you had pressed clear a second time or switched Radar off and on in between. *Not tried in the game yet.*
 
-### Removed since 0.1.2
-
-- Nothing.
-
 ### Everything it does, in this first release
 
 **Map**
 - The zone around you, with monsters, notorious monsters (NMs), NPCs, players, your party, doors, chests and ??? spots. It opens on you and goes with you.
-- Drag and zoom, **Follow**, **Near me** and **Whole zone**. **Zone maps** shows any other zone.
+- Drag and zoom, and **Follow**, which brings the map back to you.
 - Point at a dot for its name, HP and distance. No name covers another; what finds no room stands behind "+N".
 - Your own markers with a picture and a colour, numbered marks on monsters, and a flag that shows the way.
 - A **Legend**, a trail of where you walked, range rings and rings around aggressive and linking monsters.
@@ -112,7 +115,7 @@ The first build of the add-on. Everything below was tested outside the game only
 
 **Known limits**
 
-- No map pictures are included; see [Map pictures](AP-XI-Radar-Map-pictures).
+- No map pictures are included.
 - How it looks and what it costs in the game has not been checked.
 - The names it uses from Ashita were looked up, outside the game, in the Ashita that XI Forever v0.5.0 installs, and for an earlier build also for v0.5.1 to v0.5.3. That shows the names exist, not that they behave. Nothing was started on any of those versions.
 - The monster, NM and placeholder tables were generated from XI Forever's server data; the NM names are partly AP Radar 3's list too. Whether they fit a newer XI Forever version has not been checked.

@@ -1,6 +1,6 @@
 # Your first evening with TantaSuite
 
-**Not released. A draft.** For XI Forever Offline **v0.5.0** and **v0.5.7 (TO CONFIRM)**. This page takes you from the download to one useful thing with each add-on, and back out again. Plan about half an hour. You can stop after any part.
+**Not released. A draft.** For XI Forever Offline **v0.5.0** and **v0.5.7** (not yet tried on a v0.5.7 server). This page takes you from the download to one useful thing with each add-on, and back out again. Plan about half an hour. You can stop after any part.
 
 > **This is an alpha.** Some of it is unfinished: [Known issues](Known-issues). That is why step 2 is a backup.
 
@@ -8,10 +8,10 @@
 
 ## 1. Download and check
 
-1. Take `TO CONFIRM.zip` from the [release page](https://github.com/SirTanta/tantasuite-releases/releases). All six add-ons are in it. You choose later which ones you want.
+1. Take `TantaSuite-0.1.8.zip` from the [release page](https://github.com/SirTanta/tantasuite-releases/releases). All six add-ons are in it. You choose later which ones you want.
 2. Check that the file arrived whole. Press the Windows key, type `powershell`, press Enter, and type this line with your own folder in it:
 
-   `Get-FileHash "$env:USERPROFILE\Downloads\TO CONFIRM.zip"`
+   `Get-FileHash "$env:USERPROFILE\Downloads\TantaSuite-0.1.8.zip"`
 
    The long number has to be the same as the SHA-256 on the release page. Capital or small letters do not matter. If it is another one, delete the file and download it again.
 3. Unpack the **whole** ZIP into a folder of its own, for example `TantaSuite` on your desktop. Keep that folder: the way back is in it.
@@ -21,7 +21,7 @@
 1. Open the XI Forever launcher. Go to **SYSTEM**, then **GM and testing**, and press **Back up database now**. You do not need a GM account for that button.
 2. Look into the folder `backups` inside your XI Forever Offline folder. There is a new file with today's date.
 
-This matters most if you also move from v0.5.0 to v0.5.7: XI Forever's update changes the database, and my Rollback does not take that back. Back up first, then update XI Forever, then go on here. (The place of the button was read on v0.5.0. On v0.5.7: TO CONFIRM.)
+This matters most if you also move from v0.5.0 to v0.5.7: XI Forever's update changes the database, and my Rollback does not take that back. Back up first, then update XI Forever, then go on here. (The place of the button was read on v0.5.0. On v0.5.7 I have not looked yet, it may be in another place.)
 
 ## 3. Install
 

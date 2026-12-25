@@ -2,7 +2,7 @@
 
 **Freedom for your squad: one window in the game, and only the add-ons you want.**
 
-TantaSuite is a free, unofficial box of add-ons for **XI Forever Offline v0.5.0**. Version 0.1.7, an alpha. One small button opens one window, and each add-on you load is a tab in it.
+TantaSuite is a free, unofficial box of add-ons for XI Forever Offline **v0.5.0** or **v0.5.7** (not yet tried on a v0.5.7 server). Version 0.1.8, an alpha. One small button opens one window, and each add-on you load is a tab in it.
 
 > **This is an alpha.** I have used an earlier test build (0.1.7-alpha1) in my own game. This version was tested outside the game only. Everything the setup does can be taken back.
 
@@ -10,7 +10,7 @@ TantaSuite is a free, unofficial box of add-ons for **XI Forever Offline v0.5.0*
 
 *A drawing with made-up mates, not a screenshot: the button, the tabs, and Camp popped out and put back.*
 
-**The download is not public yet.** When it is, it stands on the [Releases page](https://github.com/SirTanta/tantasuite-releases/releases).
+**Download:** TantaSuite, all in one, on the [Releases page](https://github.com/SirTanta/tantasuite-releases/releases).
 
 ## What it is
 
@@ -26,16 +26,16 @@ You choose which ones to install.
 
 | Add-on | Version | What it is for |
 |---|---|---|
-| [Gambits Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Gambits-Revamped) | 0.2.16 | Tell each mate what to do and when. Gear sets are in here too. |
-| [Squads Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Squads-Revamped) | 0.1.4 | Call, dismiss, recall, and saved squads. |
-| [Camp Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Camp-Revamped) | 0.1.8 | Pick a spot. Your mates hold it, pull, fight and rest. |
-| [Wayfarers](https://github.com/SirTanta/tantasuite-releases/wiki/Wayfarers) (preview) | 0.1.7 | Meet the other adventurers of your world and ask them along. |
-| [AP XI Radar](https://github.com/SirTanta/tantasuite-releases/wiki/AP-XI-Radar) | 0.1.7 | Nearby monsters, zone maps, hunts and spawn alerts. |
-| [Tactician](https://github.com/SirTanta/tantasuite-releases/wiki/Tactician) (TantaTac) | 0.2.12 | What a monster is weak to, and lines to match. |
+| [Gambits Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Gambits-Revamped) | 0.2.19 | Tell each mate what to do and when. Gear sets are in here too. |
+| [Squads Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Squads-Revamped) | 0.1.4a | Call, dismiss, recall, and saved squads. |
+| [Camp Revamped](https://github.com/SirTanta/tantasuite-releases/wiki/Camp-Revamped) | 0.1.9 | Pick a spot. Your mates hold it, pull, fight and rest. |
+| [Wayfarers](https://github.com/SirTanta/tantasuite-releases/wiki/Wayfarers) (preview) | 0.1.8 | Meet the other adventurers of your world and ask them along. |
+| [AP XI Radar](https://github.com/SirTanta/tantasuite-releases/wiki/AP-XI-Radar) | 0.1.10 | Nearby monsters, hunts, timers and spawn alerts. |
+| [Tactician](https://github.com/SirTanta/tantasuite-releases/wiki/Tactician) (TantaTac) | 0.2.15 | What a monster is weak to, and lines to match. |
 
 ## What you need
 
-- XI Forever Offline **v0.5.0**, both the game and the server, on Windows. The setup does not install on another version.
+- XI Forever Offline **v0.5.0** or **v0.5.7** (not yet tried on a v0.5.7 server), both the game and the server, on Windows. The setup does not install on another version.
 - New squad mates, for the add-ons that play mates. Classic mates and Trusts are left alone.
 
 ## Install
@@ -47,6 +47,8 @@ You choose which ones to install.
 5. Start the game. Press the small **TantaSuite** button, or type `/suite`.
 
 Keep the unpacked folder: the way back is in its setup.
+
+New here? [Your first evening](https://github.com/SirTanta/tantasuite-releases/wiki/Walk-through) takes you through it step by step.
 
 More: [Install](https://github.com/SirTanta/tantasuite-releases/wiki/Install). If you have a separate Gambits Revamped or Wayfarers, read it before you start.
 
@@ -60,7 +62,7 @@ More: [Rollback and remove](https://github.com/SirTanta/tantasuite-releases/wiki
 
 ## Known limits
 
-- Only for XI Forever Offline v0.5.0. Update and Repair in the launcher move the game to its newest version, so take TantaSuite out first.
+- Only for XI Forever Offline v0.5.0 and v0.5.7. Update and Repair in the launcher move the game to its newest version, so take TantaSuite out first.
 - Only New mates can be taken.
 - The setup changes no program file of XI Forever. After your yes it writes ticks and start lines in the launcher's lists. Rollback puts them back.
 - This version has not been played in the game yet, so expect rough edges.
@@ -85,15 +87,16 @@ What this version has really passed is on the page [Verification](https://github
 
 ## The add-ons' own pages
 
-| What | Releases | Wiki |
-|---|---|---|
-| Gambits Revamped | [gambits-revamped-releases](https://github.com/SirTanta/gambits-revamped-releases) | [wiki](https://github.com/SirTanta/gambits-revamped-releases/wiki) (not public yet) |
-| Squads Revamped | [squads-revamped-releases](https://github.com/SirTanta/squads-revamped-releases) (not public yet) | [wiki](https://github.com/SirTanta/squads-revamped-releases/wiki) (not public yet) |
-| Camp Revamped | [camp-revamped-releases](https://github.com/SirTanta/camp-revamped-releases) (not public yet) | [wiki](https://github.com/SirTanta/camp-revamped-releases/wiki) (not public yet) |
-| Wayfarers | [wayfarers-releases](https://github.com/SirTanta/wayfarers-releases) (not public yet) | [wiki](https://github.com/SirTanta/wayfarers-releases/wiki) (not public yet) |
-| Tactician (TantaTac) | [tantatac-releases](https://github.com/SirTanta/tantatac-releases) (not public yet) | [wiki](https://github.com/SirTanta/tantatac-releases/wiki) (not public yet) |
-| XI AP Radar, the separate program | [xi-radar](https://github.com/SirTanta/xi-radar) | |
-| AP XI Radar, the add-on | TO CONFIRM (not public yet) | TO CONFIRM (not public yet) |
+| What | Page |
+|---|---|
+| TantaSuite, all in one | [wiki](https://github.com/SirTanta/tantasuite-releases/wiki/Home) |
+| GambitsRevamped | [gambits and gear](https://github.com/SirTanta/tantasuite-releases/wiki/Gambits-Revamped) |
+| Squads Revamped | [calling and saved squads](https://github.com/SirTanta/tantasuite-releases/wiki/Squads-Revamped) |
+| Camp Revamped | [a camp for your mates](https://github.com/SirTanta/tantasuite-releases/wiki/Camp-Revamped) |
+| Wayfarers | [other adventurers](https://github.com/SirTanta/tantasuite-releases/wiki/Wayfarers) |
+| AP XI Radar | [a map of what is near](https://github.com/SirTanta/tantasuite-releases/wiki/AP-XI-Radar) |
+| Tactician (TantaTac) | [advice for the monster you fight](https://github.com/SirTanta/tantasuite-releases/wiki/Tactician) |
+| XI AP Radar, the separate program | [xi-radar](https://github.com/SirTanta/xi-radar) |
 
 ## One person
 
@@ -107,6 +110,6 @@ I am SirTanta. TantaSuite is **not** made or supported by the XI Forever team or
 
 Thank you to the XI Forever team, whose squads, menus and server this stands on, and to Phoenix and LandSandBoat.
 
-The source code of this release is in the file `TantaSuite-0.1.7-source.zip`, beside the download. It is under the GPL-3.0, like the release itself.
+The source code of this release is in the file `TantaSuite-0.1.8-source.zip`, beside the download. It is under the GPL-3.0, like the release itself.
 
 Free software under the GPL-3.0, see [LICENSE](LICENSE) and [LICENSE-AND-CREDITS.md](LICENSE-AND-CREDITS.md). Final Fantasy XI belongs to Square Enix. This is an unofficial fan project.

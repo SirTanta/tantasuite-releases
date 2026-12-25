@@ -1,6 +1,6 @@
 # Tactician (TantaTac)
 
-**Knows what you are fighting and builds the gambits for it.** Version 0.2.12 in TantaSuite 0.1.7. In the setup it is called TantaTac, in the game its tab is called Tactician.
+**Knows what you are fighting and builds the gambits for it.** Version 0.2.15 in TantaSuite 0.1.8. In the setup it is called TantaTac, in the game its tab is called Tactician.
 
 ## Where it comes from
 
@@ -40,16 +40,9 @@ It never changes a line of your own. It never moves, targets or fights with your
 
 ## Good to know
 
-- Lines need GambitsRevamped 0.2.5 or newer. TantaSuite 0.1.7 has 0.2.16. Without GambitsRevamped you get advice only, and the tab says so.
+- Lines need GambitsRevamped 0.2.5 or newer. TantaSuite 0.1.8 has 0.2.19. Without GambitsRevamped you get advice only, and the tab says so.
 - Only **New** mates get lines and Talk answers.
 - Rolls get no line and no tip. Food, medicine and where to stand are tips in words.
 - Samurai and Thief get the best chain as a tip or a call-out, not as a line.
 - What does the most is worked out from the server's files. It was not measured in a fight.
 - A line of your own that would waste a spell is only named. It is not skipped.
-
-## More
-
-This page is a summary. Every button and setting is explained on the pages of the add-on itself:
-
-- [The Tactician wiki](https://github.com/SirTanta/tantatac-releases/wiki) (not public yet)
-- [Tactician, releases](https://github.com/SirTanta/tantatac-releases) (not public yet)

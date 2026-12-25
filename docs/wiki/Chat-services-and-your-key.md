@@ -1,7 +1,5 @@
 # Chat services and your key
 
-**TO CONFIRM before publishing: this page describes Tactician 0.2.12. Check it against the final build.**
-
 ## The short answer
 
 - **There is no key to enter at present.** No add-on of TantaSuite has a field for one.
@@ -66,4 +64,4 @@ This is tested outside the game only.
 
 ## Keep your keys safe
 
-If you have a key for some online service, do not type it into the game chat, a TantaSuite settings file or a problem report. TantaSuite 0.1.7 never needs it. If a later version can use one, this page will say how. **TO CONFIRM:** nothing is decided here about how a key would be kept.
+If you have a key for some online service, do not type it into the game chat, a TantaSuite settings file or a problem report. TantaSuite 0.1.8 never needs it.

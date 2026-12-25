@@ -1,6 +1,6 @@
 # Camp Revamped
 
-**Pick a spot. Your mates hold it, pull, fight and rest.** Version 0.1.8 in TantaSuite 0.1.7.
+**Pick a spot. Your mates hold it, pull, fight and rest.** Version 0.1.9 in TantaSuite 0.1.8.
 
 ## Where it comes from
 
@@ -58,10 +58,3 @@ Press the three dots on the tab.
 - Not there yet: the Valor page bonus, a chosen opener spell, the tank in the middle, Utsusemi before a pull.
 - A Thief whose own XI Forever rules use Sneak Attack or Trick Attack may not use them while holding a camp.
 - A press right after a login can come too late. Press it again.
-
-## More
-
-This page is a summary. Every button and setting is explained on the pages of the add-on itself:
-
-- [The Camp Revamped wiki](https://github.com/SirTanta/camp-revamped-releases/wiki) (not public yet)
-- [Camp Revamped, releases](https://github.com/SirTanta/camp-revamped-releases) (not public yet)
