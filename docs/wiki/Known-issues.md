@@ -10,7 +10,7 @@ TantaSuite 0.1.7 is an **alpha**. Please read this before you install. The steps
 | Gambits 0.2.14 | Not this version | Ready-made lists of 0.2.0 only | Yes |
 | Squads 0.1.4 | An earlier version | Parts of earlier versions | Yes |
 | Camp 0.1.4 | An earlier version, 0.1.0 | Parts of earlier versions | Yes |
-| Wayfarers 0.1.6 | No | A few parts of an earlier version | Yes |
+| Wayfarers 0.1.6 | An earlier version: the Party Finder. "Fill my alliance" was pressed and nobody joined | Yes, TO CONFIRM for the final file | Yes |
 | AP XI Radar 0.1.5 | An earlier version, 0.1.2 | It has no server part | Yes |
 | Tactician 0.2.6 | An earlier version: a call-out and mates who speak up | Version 0.2.1, in part | Yes |
 
