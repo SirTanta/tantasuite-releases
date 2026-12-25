@@ -29,9 +29,9 @@ The setup was tried on made-up game folders. Not every job has been played.
 ## Known limits by add-on
 
 - **Gambits:** pull lines have not been tested. Nothing in the Gear tab was checked in the game.
-- **Squads:** changing all five mates with a preset takes five clicks. On a test server a mate sometimes stopped on the way while following after a recall. The cause is not known. If a mate walks oddly, switch **Move** off.
+- **Squads:** Before you change a mate's job: if you have not unlocked the mate's present job yourself, the mate cannot go back to it until you have. That is XI Forever's rule. The job keeps its level and gear. Changing all five mates with a preset takes five clicks. On a test server a mate sometimes stopped on the way while following after a recall. The cause is not known. If a mate walks oddly, switch **Move** off.
 - **Camp:** with Camp alone, healers cure in a fight only.
-- **Wayfarers:** a part of it can keep running for about two minutes after you unload it. Beyond 12 PNPCs some may stand still. World marks may stand in the wrong place.
+- **Wayfarers:** a part of it can keep running for about two minutes after you unload it. Beyond 12 PNPCs some may stand still. Not tested on a server: changing area, or logging out, while PNPCs are on their way to you from another area. World marks may stand in the wrong place.
 - **AP XI Radar:** no map pictures are included.
 - **Tactician:** your mates answer with written lines only. No online service can be connected. Ollama on your own PC was tried against a pretend one only.
 - **After you unload an add-on:** the add-on it replaced should come back by itself. TO CONFIRM, see [The window](The-window).

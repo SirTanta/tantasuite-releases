@@ -28,7 +28,7 @@ No mates yet? Make one in chat: `!squad new Bob WAR`
 - **Attack my target** and **Stop** for your squad.
 - The order in which **Call all** calls your mates.
 - **Add a bot player** takes a bot player of your party into your squad.
-- **Change job** in a mate's Actions changes the main and support job.
+- **Change job** in a mate's Actions changes the main and support job. Before you change a mate's job: if you have not unlocked the mate's present job yourself, the mate cannot go back to it until you have. That is XI Forever's rule. The job keeps its level and gear.
 
 ## Good to know
 
