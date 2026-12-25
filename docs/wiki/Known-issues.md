@@ -14,22 +14,24 @@ TantaSuite 0.1.8 is an **alpha**. Please read this before you install. The steps
 | AP XI Radar 0.1.10 | An earlier version, 0.1.2 | It has no server part | Yes |
 | Tactician 0.2.15 | An earlier version: a call-out and mates who speak up | Yes | Yes |
 
-**What was tried on which version.** XI Forever v0.5.0: on a test server, the real server with mates, PNPCs and fights, without the game's window. XI Forever v0.5.7: I compared the files, ran the offline tests with them, and started its server with TantaSuite in it. No mate and no fight ran there. The table is about v0.5.0.
+**What was tried on which version.** XI Forever v0.5.0: on a test server, the real server with mates, PNPCs and fights, without the game's window. XI Forever v0.5.7: I compared the files, ran the offline tests with them, and started its server with TantaSuite in it. I have tried TantaSuite 0.1.8 in the game only briefly, on v0.5.7. The columns for the test server and offline are about v0.5.0.
 
-The versions in this release were tested outside the game only. "Offline" means with a stand-in for the game. It does not show how things look, feel or perform when you play.
+"Offline" means with a stand-in for the game. It does not show how things look, feel or perform when you play.
 
-This version has not been played in the game yet, so expect rough edges.
+I have tried TantaSuite 0.1.8 in the game only briefly, on v0.5.7. Expect rough edges.
 
 The setup was tried on made-up game folders and on copies of a real one. Not every job has been played.
 
 ## All add-ons
 
-- Only for XI Forever Offline **v0.5.0** or **v0.5.7** (starts on a v0.5.7 server, not yet played there).
+- Only for XI Forever Offline **v0.5.0** or **v0.5.7** (TantaSuite 0.1.8 was tried there in the game only briefly).
 - Only **New** mates can be taken. Classic mates and Trusts are left alone.
 - If two sessions in a row end within ten minutes of an add-on starting, TantaSuite does not start that add-on by itself the next time. Load it in the window to try again.
 
 ## Known limits by add-on
 
+- **Camp:** how your mates behave at a camp still has bugs. I am working on them.
+- **Sneak Attack and Trick Attack:** how they work together still has bugs. I am working on them.
 - **GambitsRevamped:** pull lines have not been tested. Nothing in the Gear tab was checked in the game.
 - **Squads:** Before you change a mate's job: if you have not unlocked the mate's present job yourself, the mate cannot go back to it until you have. That is XI Forever's rule. The job keeps its level and gear. Changing all five mates with a preset takes five clicks. A mate who follows you can stop more than 10 yalms back and comes along when you walk on, as XI Forever's own following works. If a mate walks oddly, switch **Move** off. When XI Forever refuses a new support job, the main job goes back too; if it refuses that as well, the new main job stays, and the list shows it.
 - **Camp:** with Camp alone, healers cure in a fight only. A mate who slept at a camp may be moved by a gambit about ten seconds late after waking.

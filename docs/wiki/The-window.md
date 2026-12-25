@@ -2,7 +2,7 @@
 
 One small **TantaSuite** button opens one window. Each add-on you load is a tab in it. Type `/suite` to open or close it.
 
-> I have used an earlier test build of TantaSuite (0.1.7-alpha1) in my own game. This version was tested outside the game only. What I have checked is on the page [Verification](Verification).
+> I have used an earlier test build of TantaSuite (0.1.7-alpha1) in my own game. I have tried TantaSuite 0.1.8 in the game only briefly, on v0.5.7. What I have checked is on the page [Verification](Verification).
 
 ## When add-ons share a job
 
@@ -18,7 +18,7 @@ Type what you need in party chat, for example "can i get a regen?". The mate who
 
 ## Every feature and control
 
-The last column says if it was tried in the game. This version was tested outside the game only. "An earlier version" means that I saw it work in an older build.
+The last column says if it was tried in the game. I have tried TantaSuite 0.1.8 in the game only briefly, on v0.5.7. "An earlier version" means that I saw it work in an older build.
 
 ### The setup
 

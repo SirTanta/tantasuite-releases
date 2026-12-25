@@ -24,9 +24,9 @@ The work itself is built with Claude (Opus and Sonnet 5.6) and directed by me.
 | Planted faults | Caught: 8 of 8 with all add-ons together, 17 of 17 in AP XI Radar |
 | Install, update and rollback rehearsals | Passed. 23 of 23 rehearsals on made-up folders. On copies of a real game folder: update over an older version, Rollback, all the way back, a damaged copy that has to be refused, and the setup killed in the middle of an update |
 | Full server test on a test world, XI Forever v0.5.0 | Passed. All 566 checks in 14 tests, with mates, PNPCs, camps and fights, and the ten minutes with everything loaded. The game's files in this release are the same bytes that were tested |
-| Server test on XI Forever v0.5.7 | In part: the server starts with TantaSuite in it, with no missing name and no new error. Nothing was played there |
+| Server test on XI Forever v0.5.7 | In part: the server starts with TantaSuite in it, with no missing name and no new error. No mates and no fights were tested on it |
 | Side-by-side tests with all add-ons together | Passed, 115 of 115 |
 | Independent review by a ChatGPT model (Sol) | Passed for exactly this file, on 25 December 2026. Two builds before it were refused: Rollback could leave an older TantaSuite on a version it does not know, and an update that was cut off could not be finished there. Both are fixed |
-| Play testing in the game | Not done for this version |
+| Play testing in the game | Only begun: tried briefly on XI Forever v0.5.7. Bugs were seen in Camp, and in how Sneak Attack and Trick Attack work together |
 
 A step without a result is not a pass. What was tried with earlier versions is on the page [Known issues](Known-issues).

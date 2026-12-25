@@ -4,7 +4,7 @@
 
 ## 0.1.10 (alpha, not released)
 
-For XI Forever v0.5.0 and v0.5.7 (starts on a v0.5.7 server, not yet played there). With what came in 0.1.3 to 0.1.9. I tested it outside the game only. The monsters, places and names of v0.5.7 are the same as those of v0.5.0.
+For XI Forever v0.5.0 and v0.5.7 (TantaSuite 0.1.8 was tried there in the game only briefly). With what came in 0.1.3 to 0.1.9. I tested it outside the game only. The monsters, places and names of v0.5.7 are the same as those of v0.5.0.
 
 **v0.5.7: do not update past it yet. v0.5.8 is not supported.**
 
@@ -64,7 +64,7 @@ For XI Forever v0.5.0 and v0.5.7 (starts on a v0.5.7 server, not yet played ther
 - It follows the theme, the letter size and **Reduce motion** of TantaSuite. It also runs alone, without TantaSuite.
 - It only looks. It never moves you, targets anything or attacks, and it sends nothing to the server.
 
-I have used an earlier test build in my own game. This version has not been tried there yet. Radar has no server part, so there is nothing to try on a server.
+I have used an earlier test build in my own game. I have tried TantaSuite 0.1.8 in the game only briefly, on v0.5.7. Radar has no server part, so there is nothing to try on a server.
 
 ### Known limits
 

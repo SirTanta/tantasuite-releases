@@ -10,7 +10,7 @@ The download is on the [Releases page](https://github.com/SirTanta/tantasuite-re
 
 ## What you need
 
-- **XI Forever Offline v0.5.0 or v0.5.7** (starts on a v0.5.7 server, not yet played there) on Windows, the game and the server of the same version. On any other version Install and Repair stay switched off.
+- **XI Forever Offline v0.5.0 or v0.5.7** (TantaSuite 0.1.8 was tried there in the game only briefly) on Windows, the game and the server of the same version. On any other version Install and Repair stay switched off.
 - The whole TantaSuite ZIP, unpacked.
 - New squad mates, for the add-ons that play mates.
 

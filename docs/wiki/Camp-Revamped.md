@@ -10,7 +10,7 @@ My part is the page in the window, more ways out when a mate gets stuck, and mak
 
 The full list: [licence and credits](https://github.com/SirTanta/tantasuite-releases/blob/main/LICENSE-AND-CREDITS.md).
 
-> I have used an earlier version (0.1.0) in my own game. Version 0.1.9 passed its tests offline and on a test server with XI Forever v0.5.0, the real server without the game's window. Nobody has played this version in the game yet.
+> I have used an earlier version (0.1.0) in my own game. Version 0.1.9 passed its tests offline and on a test server with XI Forever v0.5.0, the real server without the game's window. I have tried TantaSuite 0.1.8 in the game only briefly, on v0.5.7.
 
 ![A drawing with made-up mates, not a screenshot: the camp is set and the mates walk to it.](media/camp-set.gif)
 

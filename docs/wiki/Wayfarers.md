@@ -14,7 +14,7 @@ The full list: [licence and credits](https://github.com/SirTanta/tantasuite-rele
 
 Your world has PNPCs: player-like characters with white names and lives of their own. Wayfarers helps you find them and ask them to join you. They can say no, and they tell you why. When you part, they go back to what they were doing.
 
-> **This is a preview.** Version 0.1.8 passed its tests offline and on a test server with XI Forever v0.5.0, the real server without the game's window, with PNPCs from your own area and from others. Orders, Forming Parties and waymarks were tried offline only. Nobody has played this version in the game yet.
+> **This is a preview.** Version 0.1.8 passed its tests offline and on a test server with XI Forever v0.5.0, the real server without the game's window, with PNPCs from your own area and from others. Orders, Forming Parties and waymarks were tried offline only. I have tried TantaSuite 0.1.8 in the game only briefly, on v0.5.7.
 
 ![A drawing with made-up people, not a screenshot: only the White Mages within five levels of you.](media/wayfarers-finder.gif)
 

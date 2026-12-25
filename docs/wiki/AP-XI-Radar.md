@@ -1,8 +1,8 @@
 # AP XI Radar
 
-**A map of what is around you, and a list of what you are hunting.** Version 0.1.10, for XI Forever Offline **v0.5.0** and **v0.5.7** (starts on a v0.5.7 server, not yet played there). **On v0.5.7, do not update past it yet:** this alpha does not install on v0.5.8.
+**A map of what is around you, and a list of what you are hunting.** Version 0.1.10, for XI Forever Offline **v0.5.0** and **v0.5.7** (TantaSuite 0.1.8 was tried there in the game only briefly). **On v0.5.7, do not update past it yet:** this alpha does not install on v0.5.8.
 
-> **This is an alpha.** I have used an earlier test build in my own game. This version, 0.1.10, was tested outside the game only. What it costs in speed has not been measured.
+> **This is an alpha.** I have used an earlier test build in my own game. I have tried TantaSuite 0.1.8 in the game only briefly, on v0.5.7. What it costs in speed has not been measured.
 
 ![The Map screen: near you, closer, and further out](media/radar-map.gif)
 

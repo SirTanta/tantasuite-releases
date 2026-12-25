@@ -4,7 +4,7 @@
 
 XI Radar is not published yet, so there is no download link on this page. When it is, it comes the same two ways described here. You need:
 
-- XI Forever Offline v0.5.0 or v0.5.7 (starts on a v0.5.7 server, not yet played there), with Ashita v4 (the one XI Forever installs).
+- XI Forever Offline v0.5.0 or v0.5.7 (TantaSuite 0.1.8 was tried there in the game only briefly), with Ashita v4 (the one XI Forever installs).
 - For the TantaSuite way, TantaSuite itself. For the alone way, nothing else.
 
 The names the add-on uses from Ashita were looked up, outside the game, in the Ashita that XI Forever v0.5.0 installs, and for an earlier build also for v0.5.1 to v0.5.3. That shows the names exist, not that they behave. XI Forever v0.5.7 installs the same Ashita as v0.5.0.
