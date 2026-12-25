@@ -26,7 +26,7 @@ TantaSuite is a free, unofficial box of add-ons for XI Forever Offline **v0.5.0*
 
 - It works if you updated to v0.5.7 with the launcher and then updated once more. Otherwise it changes nothing, also for a fresh v0.5.7 install.
 - Close the game, server and launcher, put the file in your XI Forever Offline folder and double-click it. Windows may warn about a downloaded file.
-- Anything you did since that last update is lost. It asks before it starts and downloads v0.5.7 from XI Forever.
+- Your characters come back as they were just before that last update, so play since then does not carry over. It asks before it starts and downloads v0.5.7 from XI Forever.
 - Not right afterwards? Run **Undo rollback to v0.5.7.bat** in your game folder.
 - Then install TantaSuite again, and do not press Update.
 
