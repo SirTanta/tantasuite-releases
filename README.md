@@ -113,6 +113,6 @@ I am SirTanta. TantaSuite is **not** made or supported by the XI Forever team or
 
 Thank you to the XI Forever team, whose squads, menus and server this stands on, and to Phoenix and LandSandBoat.
 
-The source code of this release is in the file `TantaSuite-0.1.8-source.zip`, beside the download. It is under the GPL-3.0, like the release itself.
+The source code of this release is on the wiki page [Source code](https://github.com/SirTanta/tantasuite-releases/wiki/Source-code). It is under the GPL-3.0, like the release itself.
 
 Free software under the GPL-3.0, see [LICENSE](LICENSE) and [LICENSE-AND-CREDITS.md](LICENSE-AND-CREDITS.md). Final Fantasy XI belongs to Square Enix. This is an unofficial fan project.
