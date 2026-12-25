@@ -21,7 +21,19 @@
 1. Open the XI Forever launcher. Go to **SYSTEM**, then **GM and testing**, and press **Back up database now**. You do not need a GM account for that button.
 2. Look into the folder `backups` inside your XI Forever Offline folder. There is a new file with today's date.
 
-This matters most if you also move from v0.5.0 to v0.5.7: XI Forever's update changes the database, and my Rollback does not take that back. Back up first, then update XI Forever, then go on here. (The place of the button was read on v0.5.0. On v0.5.7 I have not looked yet, it may be in another place.)
+### If you also move from XI Forever v0.5.0 to v0.5.7
+
+1. **Make sure you can go back.** Back up the database in the launcher (**SYSTEM**, **GM and testing**, **Back up database now**). Then restart the PC, leave the launcher closed, and copy your whole XI Forever Offline folder. That copy is the only full way back: XI Forever's update changes the database, and my Rollback does not take that back.
+2. **Leave TantaSuite in,** if you have it. You need not remove it or roll it back first.
+3. **Update XI Forever** in its launcher, the game and the server. The launcher takes the newest version. If it offers one newer than v0.5.7, do not update: TantaSuite does not install there.
+4. **Do not press PLAY yet.** Close the launcher and start the setup of TantaSuite 0.1.8. Its first line has to say v0.5.7. Press **Install selected**. If you had 0.1.8 in the game already, press **Repair**: a missing tick is set again.
+5. Start the game.
+
+If you want TantaSuite out again after the update, use **Remove everything**. If you ever had my older, separate Gambits Revamped or Wayfarers, **Back to how it was before TantaSuite** is refused after the update: it would switch them on again, and they are made for v0.5.0.
+
+I tried this order on copies of a real game folder, with the server files of v0.5.7: the files only. The launcher's own half, the change of the database, and starting the game there are not tried.
+
+(The place of the backup button was read on v0.5.0. On v0.5.7 it may be in another place.)
 
 ## 3. Install
 
@@ -179,7 +191,7 @@ That was it: you found somebody and asked, and they said yes. Next time do not p
 You need nothing but yourself. Stand in a field with monsters around.
 
 1. Press the small **TantaSuite** button, or type `/suite`. Choose the tab **AP XI Radar**. No such tab? Open **+ Add-ons** and press **Load** beside AP XI Radar.
-   *You see a map with you in the middle and a dot for each monster near you. If it says that a map picture is missing, that is fine: no pictures are included, and the dots show all the same.*
+   *You see a map with you in the middle and a dot for each monster near you. You see what is around you, not the shape of the zone.*
 2. Press **Hunt**, and choose **Up now** in the box at the left.
    *A list of what stands near you. At the right of each name you read how far it is, for example "up, 24y". The y is for yalms.*
 3. Click the monster you want.

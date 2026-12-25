@@ -135,9 +135,15 @@ This is the first public version. This part is for the few who had the test buil
 
 ## If you move from v0.5.0 to v0.5.7
 
-1. **Back up your game first, above all its database.** XI Forever's update changes the database. My Rollback takes back only what TantaSuite changed, not XI Forever's update.
-2. Let XI Forever update. The game and the server have to be the same version.
-3. Run the TantaSuite setup once and press **Repair**. The tick in the launcher can be gone after an update; Repair sets it again.
+1. **Make sure you can go back.** Back up the database in the launcher (**SYSTEM**, **GM and testing**, **Back up database now**). Then restart the PC, leave the launcher closed, and copy your whole XI Forever Offline folder. That copy is the only full way back: XI Forever's update changes the database, and my Rollback does not take that back.
+2. **Leave TantaSuite in,** if you have it. You need not remove it or roll it back first.
+3. **Update XI Forever** in its launcher, the game and the server. The launcher takes the newest version. If it offers one newer than v0.5.7, do not update: TantaSuite does not install there.
+4. **Do not press PLAY yet.** Close the launcher and start the setup of TantaSuite 0.1.8. Its first line has to say v0.5.7. Press **Install selected**. If you had 0.1.8 in the game already, press **Repair**: a missing tick is set again.
+5. Start the game.
+
+If you want TantaSuite out again after the update, use **Remove everything**. If you ever had my older, separate Gambits Revamped or Wayfarers, **Back to how it was before TantaSuite** is refused after the update: it would switch them on again, and they are made for v0.5.0.
+
+I tried this order on copies of a real game folder, with the server files of v0.5.7: the files only. The launcher's own half, the change of the database, and starting the game there are not tried.
 
 What is different on v0.5.7, with or without TantaSuite: all your mates are New ones, a call and a fall have one timer together, and a fallen mate comes back by itself when the time is up.
 
