@@ -6,7 +6,9 @@ Your world has PNPCs: player-like characters with white names and lives of their
 
 > **This is a preview.** This version was tested outside the game only. It was tested with automatic tests on a PC, and on a test server with PNPCs from your own area. PNPCs who come from other areas were tested on a PC only. TO CONFIRM after the last server run. Alliances with PNPCs have never been tried in the game.
 
-GIF: wayfarers-finder.gif, finding a White Mage near your level
+![A drawing with made-up people, not a screenshot: only the White Mages within five levels of you.](media/wayfarers-finder.gif)
+
+*A drawing with made-up people, not a screenshot: only the White Mages within five levels of you.*
 
 ## First steps
 

@@ -4,7 +4,9 @@
 
 > I have used an earlier version (0.1.0) in my own game. This version was tested outside the game only.
 
-GIF: camp-set.gif, setting a camp, and mates walking to their places
+![A drawing with made-up mates, not a screenshot: the camp is set and the mates walk to it.](media/camp-set.gif)
+
+*A drawing with made-up mates, not a screenshot: the camp is set and the mates walk to it.*
 
 ## A first camp
 

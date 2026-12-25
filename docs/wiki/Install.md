@@ -2,7 +2,9 @@
 
 **The download is not public yet.** Updates come only on the 1st and 15th of each month. A fix for a crash may come in between.
 
-GIF: setup-install.gif, the setup with two add-ons switched ON, then Done
+![A drawing of the setup window, not a screenshot: two more add-ons are switched ON and installed. Nothing was installed for it.](media/setup-install.gif)
+
+*A drawing of the setup window, not a screenshot: two more add-ons are switched ON and installed. Nothing was installed for it.*
 
  These steps are for the setup of version 0.1.7 (alpha).
 
@@ -18,7 +20,7 @@ GIF: setup-install.gif, the setup with two add-ons switched ON, then Done
 2. Unpack the whole ZIP. Inside your XI Forever Offline folder is easiest. Any other place works too.
 3. Start **TantaSuite Setup.bat**.
 4. Look at the top of the window. It should say `XI Forever v0.5.0 found`. If it shows no folder or the wrong one, press **Other folder...** and choose the folder that holds `XI Forever Offline.exe`.
-5. Switch the add-ons you want to **ON** and press **Install selected**. Read what it says and confirm.
+5. On a first install all six add-ons stand on **ON**. Switch the ones you do not want to **OFF** and press **Install selected**. Read what it says and confirm.
 6. Wait for **Done**. You can then press **Launch XI Forever** in the same window, or start the launcher yourself.
 7. In the launcher open **OPTIONS**, **Addons**. Press **Refresh** if the launcher was open. Check that **TantaSuite_Core** and the add-ons you want are ticked. If you had unticked TantaSuite before an upgrade, the new entries stay unticked until you tick them.
 8. Start the game. Press the small **TantaSuite** button, or type `/suite`.

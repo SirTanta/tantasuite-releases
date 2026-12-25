@@ -22,11 +22,13 @@ Talk is a page inside [Tactician](Tactician). Your New squad mates answer your o
 
 1. Load **Tactician** and open **More**, then **Talk**.
 2. Press the **Talk** row to ON. This switches XI Forever's own squad chat off, so that only one of them answers.
-3. Ask in party chat, for example "MP?". Begin with a mate's name to ask only that mate.
+3. Ask in party chat, for example "MP?". One mate answers. Begin with a mate's name to ask that mate, or with "everyone" to hear them all.
 
 Talk is off again after every login.
 
-GIF: tactician-talk.gif, asking the squad for MP in party chat
+![A drawing with a made-up squad, not a screenshot: one mate answers "MP?", and "everyone MP?" asks them all.](media/tactician-talk.gif)
+
+*A drawing with a made-up squad, not a screenshot: one mate answers "MP?", and "everyone MP?" asks them all.*
 
 ## Talk: people around you
 
@@ -38,7 +40,9 @@ Off at first. Not tried in the game yet.
 
 That one answers, and only you see it. Quests, trades and invites stay the game's own.
 
-GIF: tactician-people.gif, saying hi to a townsperson
+![A drawing with a made-up townsperson, not a screenshot: say hi, and that one answers.](media/tactician-people.gif)
+
+*A drawing with a made-up townsperson, not a screenshot: say hi, and that one answers.*
 
 ### Ollama on this PC
 

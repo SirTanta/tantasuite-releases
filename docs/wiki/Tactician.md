@@ -4,7 +4,9 @@
 
 > Play in the game has only begun. With an earlier version, a skillchain call-out and mates who speak up were seen. Reading monsters and handing lines to Gambits ran on a test server with version 0.2.1. The rest was tried offline only.
 
-GIF: tactician-lines.gif, putting suggested lines into Gambits and taking them out
+![A drawing with a made-up fight, not a screenshot: lines go into Gambits and come out again.](media/tactician-lines.gif)
+
+*A drawing with a made-up fight, not a screenshot: lines go into Gambits and come out again.*
 
 ## First steps
 

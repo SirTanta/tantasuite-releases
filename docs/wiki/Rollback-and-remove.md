@@ -2,7 +2,9 @@
 
 My goal is that you rarely need this page. There are three ways back, from quick to complete.
 
-GIF: setup-rollback.gif, More actions, Rollback, and the button that takes back everything
+![A drawing of the setup window, not a screenshot: Rollback takes back the last change, the button below takes back everything.](media/setup-rollback.gif)
+
+*A drawing of the setup window, not a screenshot: Rollback takes back the last change, the button below takes back everything.*
 
 | You want | Use |
 |---|---|

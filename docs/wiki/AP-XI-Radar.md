@@ -6,7 +6,9 @@ Radar only looks. It never moves you, targets anything or attacks.
 
 > I have used an earlier version (0.1.2) in my own game. This version was tested outside the game only. What it costs in speed has not been measured.
 
-GIF: radar-map.gif, the map following you, then the whole zone
+![A drawing with an invented map, not a screenshot: the map around you, then the whole zone.](media/radar-map.gif)
+
+*A drawing with an invented map, not a screenshot: the map around you, then the whole zone.*
 
 ## First steps
 

@@ -4,7 +4,9 @@
 
 > This version was tested outside the game only. It was tried offline, and parts of earlier versions ran on a test server without a game window.
 
-GIF: squads-list.gif, calling the squad and reading the line that answers
+![A drawing with made-up mates, not a screenshot: Call all, and the line that answers.](media/squads-list.gif)
+
+*A drawing with made-up mates, not a screenshot: Call all, and the line that answers.*
 
 ## First steps
 

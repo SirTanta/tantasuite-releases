@@ -6,7 +6,9 @@ A gambit is one line: a target, a condition and an action, such as "Ally under 5
 
 > This version was tested outside the game only, on a stand-in for the game.
 
-GIF: gambits-activate.gif, activating the squad and stopping again
+![A drawing with made-up mates, not a screenshot: five mates become active, and are given back to XI Forever.](media/gambits-activate.gif)
+
+*A drawing with made-up mates, not a screenshot: five mates become active, and are given back to XI Forever.*
 
 ## First steps
 

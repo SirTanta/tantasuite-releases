@@ -22,7 +22,9 @@ The last column says if it was tried in the game. This version was tested outsid
 
 ### The setup
 
-GIF: setup-install.gif, the setup with two add-ons switched ON, then Done
+![A drawing of the setup window, not a screenshot: two more add-ons are switched ON and installed. Nothing was installed for it.](media/setup-install.gif)
+
+*A drawing of the setup window, not a screenshot: two more add-ons are switched ON and installed. Nothing was installed for it.*
 
 | Control | What it does | Tried in the game |
 |---|---|---|
@@ -36,7 +38,9 @@ GIF: setup-install.gif, the setup with two add-ons switched ON, then Done
 
 ### The way back in the setup
 
-GIF: setup-rollback.gif, More actions, Rollback, and the button that takes back everything
+![A drawing of the setup window, not a screenshot: Rollback takes back the last change, the button below takes back everything.](media/setup-rollback.gif)
+
+*A drawing of the setup window, not a screenshot: Rollback takes back the last change, the button below takes back everything.*
 
 | Control | What it does | Tried in the game |
 |---|---|---|
@@ -48,7 +52,9 @@ GIF: setup-rollback.gif, More actions, Rollback, and the button that takes back 
 
 ### The window and its tabs
 
-GIF: window-tabs.gif, the button, the window, changing tabs and popping one out
+![A drawing with made-up mates, not a screenshot: the button, the tabs, and Camp popped out and put back.](media/window-tabs.gif)
+
+*A drawing with made-up mates, not a screenshot: the button, the tabs, and Camp popped out and put back.*
 
 | Control | What it does | Tried in the game |
 |---|---|---|
@@ -60,11 +66,13 @@ GIF: window-tabs.gif, the button, the window, changing tabs and popping one out
 
 ### The Add-ons page
 
-GIF: window-addons.gif, loading an add-on, and Safe mode
+![A drawing, not a screenshot: Squads is loaded, then Safe mode unloads everything and Load my list brings it back.](media/window-addons.gif)
+
+*A drawing, not a screenshot: Squads is loaded, then Safe mode unloads everything and Load my list brings it back.*
 
 | Control | What it does | Tried in the game |
 |---|---|---|
-| **Load / Unload** | Starts or stops one add-on. When you unload one, your mates go back to XI Forever. | An earlier version |
+| **Load / Unload** | Starts or stops one add-on. After Load its tab opens by itself. When you unload one, your mates go back to XI Forever. | An earlier version |
 | **Take it off** | Takes an add-on off your list. | Not this version |
 | **Safe mode** | Unloads everything and keeps your list. `/suite safe` does the same. | Not this version |
 | **Load my list** | Ends safe mode and loads your list again. | Not this version |
@@ -73,7 +81,9 @@ GIF: window-addons.gif, loading an add-on, and Safe mode
 
 ### Settings of the window
 
-GIF: window-settings.gif, changing theme and size
+![A drawing, not a screenshot: two themes, then larger and smaller text.](media/window-settings.gif)
+
+*A drawing, not a screenshot: two themes, then larger and smaller text.*
 
 | Control | What it does | Tried in the game |
 |---|---|---|
@@ -89,7 +99,9 @@ GIF: window-settings.gif, changing theme and size
 
 ### Asking for a spell in party chat
 
-GIF: chat-ask-a-spell.gif, asking for a Regen, and the mate who casts it
+![Drawn by hand, not a picture from the game: Mira says that Regen is coming and casts it.](media/chat-ask-a-spell.gif)
+
+*Drawn by hand, not a picture from the game: Mira says that Regen is coming and casts it.*
 
 | Control | What it does | Tried in the game |
 |---|---|---|
