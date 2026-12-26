@@ -47,6 +47,13 @@ TantaSuite is one window inside the game with add-ons as tabs. They help you pla
 
 TantaSuite started because I play XI Forever Offline and wanted to do my own thing, with the freedom and flexibility to build the squad play I had in mind: mates that stand where they should, chain skillchains, sing the right songs and answer when you talk to them, all from one window. I build for my own play first and share it with anyone who wants the same.
 
+## Coming soon
+
+Planned, and not in this version yet. I promise no dates.
+
+- **Relationships:** in Wayfarers and in your squad, the people you play with get to know you and remember what you went through together.
+- **Better screens** across the add-ons.
+
 ## What you need
 
 - XI Forever Offline **v0.5.0** or **v0.5.7**, both the game and the server, on Windows. The setup does not install on another version.
