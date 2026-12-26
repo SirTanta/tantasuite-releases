@@ -26,6 +26,8 @@ TantaSuite is a free, unofficial box of add-ons for XI Forever Offline **v0.5.0*
 | v0.5.7 | ✅ Supported |
 | v0.5.8 | ⏳ Coming. Don't update yet |
 
+**January 1:** I plan for TantaSuite 1.0.0 to support the XI Forever version that is newest on **December 30**. That is my cutoff: anything XI Forever releases after it comes in a later TantaSuite update, on the 1st or 15th. Until 1.0.0 is out, stay on v0.5.0 or v0.5.7.
+
 ## TantaSuite, all in one, and every add-on
 
 **[Download TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases/releases).** One file with all six add-ons, and you choose which ones you install. Its page: [TantaSuite](https://github.com/SirTanta/tantasuite-releases). Help for all of it: [the wiki](https://github.com/SirTanta/tantasuite-releases/wiki).
