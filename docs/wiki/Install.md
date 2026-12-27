@@ -6,7 +6,7 @@ The download is on the [Releases page](https://github.com/SirTanta/tantasuite-re
 
 *A drawing of the setup window, not a screenshot: two more add-ons are switched ON and installed. Nothing was installed for it.*
 
- These steps are for the setup of version 0.1.8 (alpha).
+ These steps are for the setup of version 0.1.8e (alpha).
 
 ## What you need
 
@@ -71,7 +71,7 @@ Your settings and your ticks in the launcher stay.
 
 ## Which version of XI Forever
 
-**Stay on the version you have.** TantaSuite 0.1.8 installs on v0.5.0 and on v0.5.7, and refuses every other one.
+**Stay on the version you have.** TantaSuite 0.1.8e installs on v0.5.0 and on v0.5.7, and refuses every other one.
 
 - **You are on v0.5.0:** stay there. TantaSuite was tested most on it. The Update button of XI Forever's launcher always takes the newest version, v0.5.8 at the moment, and not v0.5.7. **Do not unpack v0.5.7 over your game by hand:** the files would be new, but your database would stay the old one. Only the Update button converts it.
 - **You are on v0.5.7:** do not press Update until I say that a newer version works.

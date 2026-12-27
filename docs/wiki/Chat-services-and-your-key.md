@@ -64,4 +64,4 @@ This is tested outside the game only.
 
 ## Keep your keys safe
 
-If you have a key for some online service, do not type it into the game chat, a TantaSuite settings file or a problem report. TantaSuite 0.1.8 never needs it.
+If you have a key for some online service, do not type it into the game chat, a TantaSuite settings file or a problem report. TantaSuite 0.1.8e never needs it.

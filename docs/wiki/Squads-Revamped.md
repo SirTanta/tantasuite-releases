@@ -1,6 +1,6 @@
 # Squads Revamped
 
-**Who is in your squad: call, dismiss, recall, and saved squads.** Version 0.1.4a in TantaSuite 0.1.8.
+**Who is in your squad: call, dismiss, recall, and saved squads.** Version 0.1.4a in TantaSuite 0.1.8e.
 
 ## Where it comes from
 

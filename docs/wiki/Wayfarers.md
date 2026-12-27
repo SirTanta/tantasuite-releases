@@ -1,6 +1,6 @@
 # Wayfarers (preview)
 
-**Meet the other adventurers of your world, and ask them along.** Version 0.1.8 in TantaSuite 0.1.8.
+**Meet the other adventurers of your world, and ask them along.** Version 0.1.8 in TantaSuite 0.1.8e.
 
 ## Where it comes from
 

@@ -78,5 +78,5 @@ Remove is not the same as going back. It takes TantaSuite out, and it does not s
 
 ## If you already updated XI Forever
 
-- **You are on v0.5.7:** Install, Repair and Check work. If you had an older TantaSuite before the update, install 0.1.8 over it. Rollback to the older one is refused then, because it does not know v0.5.7.
+- **You are on v0.5.7:** Install, Repair and Check work. If you had an older TantaSuite before the update, install 0.1.8e over it. Rollback to the older one is refused then, because it does not know v0.5.7.
 - **You are on another version:** the setup says **Recovery only**. Install and Repair are off. **Remove everything** works, and the ways back work unless they would leave something in the game that does not know your version.

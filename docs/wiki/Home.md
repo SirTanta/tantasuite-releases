@@ -4,7 +4,7 @@
 
 TantaSuite is a free, unofficial box of add-ons for XI Forever Offline. One small button opens one window. Each add-on you load is a tab in it. What you do not load is not there.
 
-> **This is an alpha.** Version 0.1.8 is only for XI Forever Offline **v0.5.0** or **v0.5.7** (TantaSuite 0.1.8 was tried there in the game only briefly). I have used an earlier test build of TantaSuite (0.1.7-alpha1) in my own game. I have tried TantaSuite 0.1.8 in the game only briefly, on v0.5.7. Read [Known issues](Known-issues) before you install. The setup keeps a copy of what it changes; when it refuses a way back stands on [Rollback and remove](Rollback-and-remove).
+> **This is an alpha.** Version 0.1.8e is only for XI Forever Offline **v0.5.0** or **v0.5.7** (TantaSuite 0.1.8 was tried there in the game only briefly). I have used an earlier test build of TantaSuite (0.1.7-alpha1) in my own game. I have tried TantaSuite 0.1.8 in the game only briefly, on v0.5.7. Read [Known issues](Known-issues) before you install. The setup keeps a copy of what it changes; when it refuses a way back stands on [Rollback and remove](Rollback-and-remove).
 
 ![A drawing with made-up mates, not a screenshot: the button, the tabs, and Camp popped out and put back.](media/window-tabs.gif)
 
@@ -43,7 +43,7 @@ TantaSuite is a one-person project. That's why updates come only on the 1st and 
 6. An independent review by ChatGPT models (Astra or Sol).
 7. Then play testing in the game.
 
-What 0.1.8 has really passed is on the page [Verification](Verification). Not every step is done for it yet.
+What 0.1.8e has really passed is on the page [Verification](Verification). Not every step is done for it yet.
 
 ## The add-ons
 

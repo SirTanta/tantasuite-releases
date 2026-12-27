@@ -16,6 +16,15 @@ How I check a release before you get it, and what this one has really passed.
 
 The work itself is built with Claude (Opus and Sonnet 5.6) and directed by me.
 
+## Version 0.1.8e
+
+A hotfix for GambitsRevamped, with the job hats for everybody. The other add-ons are the same as in 0.1.8. I was unable to reproduce some of the issues that were shown, so I am releasing this hotfix with that in mind.
+
+- **Passed:** updating from 0.1.8, Rollback to exactly the files from before, updating again, and Remove everything, on a made-up v0.5.7 game folder with XI Forever's real server files.
+- **Window tests outside the game:** 696 of the tests I chose passed and 34 failed. 11 of those fail the same way on the test version before, 21 compare the shipped lists with an older copy of them, and 2 expected the older words; I corrected those 2 and did not run them again.
+- **Not run:** no test server.
+- **In the game:** I tried the test version before this one (0.1.8d) for a short time: copying a list, saving a new gambit, and the hats. I have not tried 0.1.8e itself yet.
+
 ## Version 0.1.8
 
 | Step | Result |

@@ -1,6 +1,6 @@
 # Camp Revamped
 
-**Pick a spot. Your mates hold it, pull, fight and rest.** Version 0.1.9 in TantaSuite 0.1.8.
+**Pick a spot. Your mates hold it, pull, fight and rest.** Version 0.1.9 in TantaSuite 0.1.8e.
 
 ## Where it comes from
 

@@ -10,10 +10,10 @@ For XI Forever Offline **v0.5.0** and **v0.5.7** (TantaSuite 0.1.8 was tried the
 
 ## 1. Download and check
 
-1. Take `TantaSuite-0.1.8.zip` from the [release page](https://github.com/SirTanta/tantasuite-releases/releases). All six add-ons are in it. You choose later which ones you want.
+1. Take `TantaSuite-0.1.8e.zip` from the [release page](https://github.com/SirTanta/tantasuite-releases/releases). All six add-ons are in it. You choose later which ones you want.
 2. Check that the file arrived whole. Press the Windows key, type `powershell`, press Enter, and type this line with your own folder in it:
 
-   `Get-FileHash "$env:USERPROFILE\Downloads\TantaSuite-0.1.8.zip"`
+   `Get-FileHash "$env:USERPROFILE\Downloads\TantaSuite-0.1.8e.zip"`
 
    The long number has to be the same as the SHA-256 on the release page. Capital or small letters do not matter. If it is another one, delete the file and download it again.
 3. Unpack the **whole** ZIP into a folder of its own, for example `TantaSuite` on your desktop. Keep that folder: the way back is in it.
@@ -25,7 +25,7 @@ For XI Forever Offline **v0.5.0** and **v0.5.7** (TantaSuite 0.1.8 was tried the
 
 ### Which version of XI Forever
 
-**Stay on the version you have.** TantaSuite 0.1.8 installs on v0.5.0 and on v0.5.7, and refuses every other one.
+**Stay on the version you have.** TantaSuite 0.1.8e installs on v0.5.0 and on v0.5.7, and refuses every other one.
 
 - **You are on v0.5.0:** stay there. TantaSuite was tested most on it. The Update button of XI Forever's launcher always takes the newest version, v0.5.8 at the moment, and not v0.5.7. **Do not unpack v0.5.7 over your game by hand:** the files would be new, but your database would stay the old one. Only the Update button converts it.
 - **You are on v0.5.7:** do not press Update until I say that a newer version works.

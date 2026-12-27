@@ -1,13 +1,13 @@
 # Known issues
 
-TantaSuite 0.1.8 is an **alpha**. Please read this before you install. The steps I take before a release are on the page [Verification](Verification).
+TantaSuite 0.1.8e is an **alpha**. Please read this before you install. The steps I take before a release are on the page [Verification](Verification).
 
 ## What has been tried, and what has not
 
 | Part | In the game | On a test server, no game window | Outside the game, offline |
 |---|---|---|---|
 | The box and the setup | An earlier version, 0.1.7-alpha1 | The box: yes. The setup needs none | Yes |
-| GambitsRevamped 0.2.19 | An earlier version, 0.2.8 | Yes | Yes |
+| GambitsRevamped 0.2.19c (tested as 0.2.19) | An earlier version, 0.2.8 | Yes | Yes |
 | Squads 0.1.4a | An earlier version | Yes | Yes |
 | Camp 0.1.9 | An earlier version, 0.1.0 | Yes | Yes |
 | Wayfarers 0.1.8 | An earlier version: the Party Finder. "Fill my alliance" was pressed and nobody joined | Yes | Yes |
@@ -30,6 +30,9 @@ The setup was tried on made-up game folders and on copies of a real one. Not eve
 
 ## Known limits by add-on
 
+- **Windows:** a window you have dragged before keeps its size after the update to 0.1.8e. Drag it taller, or type `/suite reset`.
+- **GambitsRevamped:** when you change the condition of a gambit that comes with GambitsRevamped, your mate uses the new one, but after a reload the list can show the old one. To be repaired in the January 1 version.
+- **AP XI Radar:** the map can look pale or empty when you open it for the first time. Load the radar again. To be repaired in the January 1 version.
 - **Camp:** how your mates behave at a camp still has bugs. I am working on them.
 - **Sneak Attack and Trick Attack:** how they work together still has bugs. I am working on them.
 - **GambitsRevamped:** pull lines have not been tested. Nothing in the Gear tab was checked in the game.
