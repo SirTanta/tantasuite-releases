@@ -6,7 +6,7 @@
 
 [![TantaSuite 0.1.8 walkthrough video](https://img.youtube.com/vi/C7bCVevjods/hqdefault.jpg)](https://youtu.be/C7bCVevjods)
 
-TantaSuite is a free, unofficial box of add-ons for XI Forever Offline **v0.5.0** or **v0.5.7**. Version 0.1.8e, an alpha. One small button opens one window, and each add-on you load is a tab in it.
+TantaSuite is a free, unofficial box of add-ons for XI Forever Offline **v0.5.0** or **v0.5.7**. Version 0.1.8f, an alpha. One small button opens one window, and each add-on you load is a tab in it.
 
 **v0.5.7: do not update past it yet. v0.5.8 is not supported.**
 
@@ -20,7 +20,7 @@ TantaSuite is a free, unofficial box of add-ons for XI Forever Offline **v0.5.0*
 
 ## Supported XI Forever versions
 
-| XI Forever | TantaSuite 0.1.8e |
+| XI Forever | TantaSuite 0.1.8f |
 |---|---|
 | v0.5.0 | ✅ Supported |
 | v0.5.7 | ✅ Supported |
