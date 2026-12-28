@@ -51,10 +51,34 @@ TantaSuite started because I play XI Forever Offline and wanted to do my own thi
 
 ## Coming soon
 
-Planned, and not in this version yet. I promise no dates.
+Planned, and not in this version yet. Dates can move.
 
-- **Relationships:** in Wayfarers and in your squad, the people you play with get to know you and remember what you went through together.
-- **Better screens** across the add-ons.
+**January 1: TantaSuite 0.2.0**
+
+- Easier gambit editing, with Undo and Redo
+- New gambits: **Stop casting** and **Stop everything**
+- A timed **Wait** you can put in a mate's gambits
+- Better walking and positioning for mates in a fight
+- Ask your squad from one place
+- One setup page to choose who answers in Tactician, using your own key, your own sign-in, or AI on your PC
+- CampRevamped reaches 1.0.0. The other add-ons are still early versions.
+- Made for the XI Forever Offline version that is newest on December 30
+
+**January 15**
+
+- A Simple mode for editing gambits, with today's editor kept as Advanced
+- A Camp option to let Gambits decide how to pull
+- Mates noticing when something else attacks them
+- More squad features, including calling one mate or all
+
+**Later**
+
+- Skillchain conditions, and rows that unlock as you level
+- Gear and rules for each Wayfarers character
+- Tactics by monster and zone
+- Alliance events, starting with Limbus and Dynamis
+- Relationships: in Wayfarers and in your squad, the people you play with get to know you and remember what you went through together
+- Better screens across the add-ons
 
 ## What you need
 
