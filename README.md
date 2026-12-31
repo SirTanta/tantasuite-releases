@@ -18,6 +18,18 @@ For XI Forever Offline **v0.5.10**. It also installs on v0.5.0 and v0.5.7. Pleas
 
 *A drawing with made-up mates, not a screenshot: the button, the tabs, and Camp popped out and put back.*
 
+## Video walkthroughs
+
+- [GambitsRevamped](https://youtu.be/baPKn5LuhbU)
+- [Gear](https://youtu.be/Plg3x-jt2A0)
+- [Radar](https://youtu.be/JmuqIFibV3k)
+- [CampRevamped](https://youtu.be/tlVBb5epgLc)
+- [SquadsRevamped](https://youtu.be/cd0RdcYeboI)
+- [Tactician](https://youtu.be/f_oTOxiUB10)
+- [Wayfarers](https://youtu.be/m9Ork32dXW8)
+
+More on [Tanta Studios](https://www.youtube.com/@TantaStudios).
+
 ## In the game
 
 ![The same page with all six loaded, each on its own tab.](docs/img/addons-loaded.webp)
