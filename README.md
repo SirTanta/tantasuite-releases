@@ -2,31 +2,46 @@
 
 **Freedom for your squad: one window in the game, and only the add-ons you want.**
 
-**[Watch the walkthrough video](https://youtu.be/C7bCVevjods)**
+**[Watch the walkthrough video](https://youtu.be/C7bCVevjods)** (made with 0.1.8)
 
 [![TantaSuite 0.1.8 walkthrough video](https://img.youtube.com/vi/C7bCVevjods/hqdefault.jpg)](https://youtu.be/C7bCVevjods)
 
-TantaSuite is a free, unofficial box of add-ons for XI Forever Offline **v0.5.0** or **v0.5.7**. Version 0.1.8f, an alpha. One small button opens one window, and each add-on you load is a tab in it.
+TantaSuite is a free, unofficial box of add-ons for XI Forever Offline. Version 0.2.0. One small button opens one window, and each add-on you load is a tab in it.
 
-**v0.5.7: do not update past it yet. v0.5.8 is not supported.**
+For XI Forever Offline **v0.5.10**. It also installs on v0.5.0 and v0.5.7. Please stay on v0.5.10 for now: on a later version Setup changes nothing and says so.
 
-> **This is an alpha.** I have used an earlier test build (0.1.7-alpha1) in my own game. The setup keeps a copy of what it changes. How to go back, and when it refuses that: [Rollback and remove](https://github.com/SirTanta/tantasuite-releases/wiki/Rollback-and-remove).
+> **TantaSuite 0.2.0.** CampRevamped is 1.0.0. Every other add-on is still a 0.x preview: it works as far as I have been able to check it, and I have seen less of it in the game. Back up your game before you update XI Forever itself. How to go back, and when the setup refuses that: [Rollback and remove](https://github.com/SirTanta/tantasuite-releases/wiki/Rollback-and-remove).
 
-**What ran where.** XI Forever v0.5.0: on a test server, with mates and fights, without the game's window. v0.5.7: the files were compared, the offline tests ran with them, and the server was started with TantaSuite in it. I have tried TantaSuite 0.1.8 in the game only briefly, on v0.5.7.
+**What was tested.** On a test server with v0.5.10 (with the build just before this one, whose server files are the same) the standard check passed with every server add-on: five mates, a fight, a level-up and PNPCs who come back after days away. Nothing of this version was tested on v0.5.0 or v0.5.7. I have played TantaSuite 0.2.0 and fought with it in my game; the pictures here show its menus.
 
 ![A drawing with made-up mates, not a screenshot: the button, the tabs, and Camp popped out and put back.](docs/wiki/media/window-tabs.gif)
 
 *A drawing with made-up mates, not a screenshot: the button, the tabs, and Camp popped out and put back.*
 
+## In the game
+
+![The same page with all six loaded, each on its own tab.](docs/img/addons-loaded.webp)
+
+*The same page with all six loaded, each on its own tab.*
+
+![A Thief mate's list, with all five mates shown as Active.](docs/img/gambits-thief.webp)
+
+*A Thief mate's list, with all five mates shown as Active.*
+
+![The window's own settings: theme, size, spacing and more.](docs/img/themes.webp)
+
+*The window's own settings: theme, size, spacing and more.*
+
 ## Supported XI Forever versions
 
-| XI Forever | TantaSuite 0.1.8f |
+| XI Forever | TantaSuite 0.2.0 |
 |---|---|
-| v0.5.0 | ✅ Supported |
-| v0.5.7 | ✅ Supported |
-| v0.5.8 | ⏳ Coming. Don't update yet |
+| v0.5.0 | Installs; this version was not tested there |
+| v0.5.7 | Installs; this version was not tested there |
+| v0.5.10 | ✅ Made for this |
+| Later | ⏳ Setup changes nothing and says so |
 
-**January 1:** I plan for the January 1 TantaSuite to support the XI Forever version that is newest on **December 30**. That is my cutoff: anything XI Forever releases after it comes in a later TantaSuite update, on the 1st or 15th. Until it is out, stay on v0.5.0 or v0.5.7.
+The next TantaSuite, which moves to newer versions of XI Forever, is planned for January 15.
 
 ## TantaSuite, all in one, and every add-on
 
@@ -53,17 +68,6 @@ TantaSuite started because I play XI Forever Offline and wanted to do my own thi
 
 Planned, and not in this version yet. Dates can move.
 
-**January 1: TantaSuite 0.2.0**
-
-- Easier gambit editing, with Undo and Redo
-- New gambits: **Stop casting** and **Stop everything**
-- A timed **Wait** you can put in a mate's gambits
-- Better walking and positioning for mates in a fight
-- Ask your squad from one place
-- One setup page to choose who answers in Tactician, using your own key, your own sign-in, or AI on your PC
-- CampRevamped reaches 1.0.0. The other add-ons are still early versions.
-- Made for the XI Forever Offline version that is newest on December 30
-
 **January 15**
 
 - A Simple mode for editing gambits, with today's editor kept as Advanced
@@ -82,7 +86,7 @@ Planned, and not in this version yet. Dates can move.
 
 ## What you need
 
-- XI Forever Offline **v0.5.0** or **v0.5.7**, both the game and the server, on Windows. The setup does not install on another version.
+- XI Forever Offline **v0.5.10** (it also installs on v0.5.0 and v0.5.7), both the game and the server, on Windows. The setup does not install on a later version.
 - New squad mates, for the add-ons that play mates. Classic mates and Trusts are left alone.
 
 ## Install
@@ -110,8 +114,8 @@ More: [Rollback and remove](https://github.com/SirTanta/tantasuite-releases/wiki
 ## Known limits
 
 - **Camp:** how your mates behave at a camp still has bugs. I am working on them.
-- **Sneak Attack and Trick Attack:** how they work together still has bugs. I am working on them.
-- Only for XI Forever Offline v0.5.0 and v0.5.7. Update and Repair in the launcher move the game to its newest version, and TantaSuite does not install there.
+- **Sneak Attack and Trick Attack:** a mate who uses them may step to the side and stand in the wrong place. I am working on it.
+- Made for XI Forever Offline v0.5.10. Update and Repair in the launcher move the game to its newest version, and TantaSuite does not install on a later one.
 - Only New mates can be taken.
 - The setup changes no program file of XI Forever. After your yes it writes ticks and start lines in the launcher's lists. The ways back take them out again.
 - Expect rough edges.
@@ -132,7 +136,7 @@ Found a problem? [Open an issue](https://github.com/SirTanta/tantasuite-releases
 6. An independent review.
 7. Then play testing in the game.
 
-What this version has really passed is on the page [Verification](https://github.com/SirTanta/tantasuite-releases/wiki/Verification). Not every step is done for it yet.
+What this version has really passed is on the page [Known issues](https://github.com/SirTanta/tantasuite-releases/wiki/Known-issues).
 
 ## One person
 
