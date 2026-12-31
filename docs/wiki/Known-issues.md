@@ -34,7 +34,6 @@ The setup was tried on made-up game folders and on copies of a real one. Not eve
 - **GambitsRevamped:** when you change the condition of a gambit that comes with GambitsRevamped, your mate uses the new one, but after a reload the list can show the old one. To be repaired in the January 1 version.
 - **AP XI Radar:** the map can look pale or empty when you open it for the first time. Load the radar again. To be repaired in the January 1 version.
 - **Camp:** how your mates behave at a camp still has bugs. I am working on them.
-- **Sneak Attack and Trick Attack:** a mate who uses them may step to the side and stand in the wrong place. I am working on it.
 - **GambitsRevamped:** pull lines have not been tested. Nothing in the Gear tab was checked in the game.
 - **Squads:** Before you change a mate's job: if you have not unlocked the mate's present job yourself, the mate cannot go back to it until you have. That is XI Forever's rule. The job keeps its level and gear. Changing all five mates with a preset takes five clicks. A mate who follows you can stop more than 10 yalms back and comes along when you walk on, as XI Forever's own following works. If a mate walks oddly, switch **Move** off. When XI Forever refuses a new support job, the main job goes back too; if it refuses that as well, the new main job stays, and the list shows it.
 - **Camp:** with Camp alone, healers cure in a fight only. A mate who slept at a camp may be moved by a gambit about ten seconds late after waking.

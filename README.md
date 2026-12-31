@@ -114,7 +114,6 @@ More: [Rollback and remove](https://github.com/SirTanta/tantasuite-releases/wiki
 ## Known limits
 
 - **Camp:** how your mates behave at a camp still has bugs. I am working on them.
-- **Sneak Attack and Trick Attack:** a mate who uses them may step to the side and stand in the wrong place. I am working on it.
 - Made for XI Forever Offline v0.5.10. Update and Repair in the launcher move the game to its newest version, and TantaSuite does not install on a later one.
 - Only New mates can be taken.
 - The setup changes no program file of XI Forever. After your yes it writes ticks and start lines in the launcher's lists. The ways back take them out again.
