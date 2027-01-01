@@ -20,13 +20,15 @@ For XI Forever Offline **v0.5.10**. It also installs on v0.5.0 and v0.5.7. Pleas
 
 ## Video walkthroughs
 
-- [GambitsRevamped](https://youtu.be/baPKn5LuhbU)
-- [Gear](https://youtu.be/Plg3x-jt2A0)
-- [Radar](https://youtu.be/JmuqIFibV3k)
-- [CampRevamped](https://youtu.be/tlVBb5epgLc)
-- [SquadsRevamped](https://youtu.be/cd0RdcYeboI)
-- [Tactician](https://youtu.be/f_oTOxiUB10)
-- [Wayfarers](https://youtu.be/m9Ork32dXW8)
+[All seven in one playlist](https://www.youtube.com/playlist?list=PLfApQYyxvXJA)
+
+- [GambitsRevamped](https://youtu.be/YCH72ZGy98Q)
+- [Gear](https://youtu.be/nX5IwomfyiM)
+- [Radar](https://youtu.be/pyTDGsLsc5I)
+- [CampRevamped](https://youtu.be/0zFj3UQCVjY)
+- [SquadsRevamped](https://youtu.be/VzlqzV9P_V0)
+- [Tactician](https://youtu.be/IsUtDTo1KxQ)
+- [Wayfarers](https://youtu.be/CQgM5Ec-Els)
 
 More on [Tanta Studios](https://www.youtube.com/@TantaStudios).
 
